@@ -9670,7 +9670,8 @@
   "en": "Open the map full screen →",
   "es": "Abrir el mapa a pantalla completa →",
   "files": [
-   "15h/mapa.html"
+   "15h/mapa.html",
+   "15h/nevydana-7n.html"
   ],
   "fr": "Ouvrir la carte en plein écran →",
   "tag": "span"
@@ -28915,5 +28916,1336 @@
   "en": "The detailed statistical analysis of the 15h is based on the author’s records: <strong>24,337 attributed stamps</strong>, of which <strong>9,212 carry a legibly dated cancellation</strong> (as of 6 December 2026). The source is the “Stats 15h” and “Usage Stats 15h” sheets of the record workbook.",
   "es": "El análisis estadístico detallado del 15h se basa en los registros propios: <strong>24 337 sellos atribuidos</strong>, de los cuales <strong>9 212 con matasellos legiblemente fechado</strong> (a 6 de diciembre de 2026). La fuente son las hojas «Stats 15h» y «Usage Stats 15h» del libro de registros.",
   "fr": "L’analyse statistique détaillée du 15h repose sur les relevés de l’auteur : <strong>24 337 timbres attribués</strong>, dont <strong>9 212 avec une oblitération lisiblement datée</strong> (état au 6 décembre 2026). La source est constituée des feuilles « Stats 15h » et « Usage Stats 15h » du classeur de relevés."
+ },
+ "d2cb33cb44": {
+  "cs": "jednotlivá známka",
+  "de": "Einzelmarke",
+  "en": "single stamp",
+  "es": "sello suelto",
+  "fr": "timbre isolé",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "8a1fd01b88": {
+  "cs": "čs. razítko Č.S.P., typ a",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ a",
+  "en": "Czechoslovak cancel Č.S.P., type a",
+  "es": "matasellos checoslovaco Č.S.P., tipo a",
+  "fr": "cachet tchécoslovaque Č.S.P., type a",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "dd27e6af86": {
+  "cs": "svislá dvoupáska",
+  "de": "senkrechtes Paar",
+  "en": "vertical pair",
+  "es": "pareja vertical",
+  "fr": "paire verticale",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "eb9853020e": {
+  "cs": "ZP neurčeno",
+  "de": "Feld nicht bestimmt",
+  "en": "field not determined",
+  "es": "posición no determinada",
+  "fr": "position non déterminée",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "1189bef122": {
+  "cs": "uherské jednokruhové razítko",
+  "de": "ungarischer Einkreisstempel",
+  "en": "Hungarian single-circle cancel",
+  "es": "matasellos húngaro de círculo simple",
+  "fr": "cachet hongrois à simple cercle",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "ea78fa49c7": {
+  "cs": "čs. razítko Č.S.P.",
+  "de": "tschechoslowakischer Stempel Č.S.P.",
+  "en": "Czechoslovak cancel Č.S.P.",
+  "es": "matasellos checoslovaco Č.S.P.",
+  "fr": "cachet tchécoslovaque Č.S.P.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "10133f797b": {
+  "cs": "ks",
+  "de": "St.",
+  "en": "pcs",
+  "es": "ej.",
+  "fr": "ex.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "58c5916911": {
+  "cs": "ZP 21 + 31 / TD V",
+  "de": "Felder 21 + 31 / Platte V",
+  "en": "fields 21 + 31 / plate V",
+  "es": "posiciones 21 + 31 / plancha V",
+  "fr": "positions 21 + 31 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "696942575d": {
+  "cs": "uherské razítko se svatoštěpánskou korunou, typ B",
+  "de": "ungarischer Stempel mit Stephanskrone, Typ B",
+  "en": "Hungarian cancel with St Stephen’s crown, type B",
+  "es": "matasellos húngaro con la corona de San Esteban, tipo B",
+  "fr": "cachet hongrois à la couronne de saint Étienne, type B",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "4f41671fbd": {
+  "cs": "jednotlivá známka, výrazný nedotisk",
+  "de": "Einzelmarke, stark unterfärbter Druck",
+  "en": "single stamp, heavy under-inking",
+  "es": "sello suelto, marcada falta de tinta",
+  "fr": "timbre isolé, forte sous-impression",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "d391a5361f": {
+  "cs": "čs. razítko Č.S.P., typ b",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ b",
+  "en": "Czechoslovak cancel Č.S.P., type b",
+  "es": "matasellos checoslovaco Č.S.P., tipo b",
+  "fr": "cachet tchécoslovaque Č.S.P., type b",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "c355a39959": {
+  "cs": "výstřižek poštovní průvodky",
+  "de": "Paketkarten-Ausschnitt",
+  "en": "parcel-card cutting",
+  "es": "fragmento de boletín de expedición",
+  "fr": "fragment de bulletin d’expédition",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "a5c1912279": {
+  "cs": "datum nečitelné",
+  "de": "Datum unleserlich",
+  "en": "date illegible",
+  "es": "fecha ilegible",
+  "fr": "date illisible",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "0f1c62c009": {
+  "cs": "(dnes Lubeník)",
+  "de": "(heute Lubeník)",
+  "en": "(today Lubeník)",
+  "es": "(hoy Lubeník)",
+  "fr": "(aujourd’hui Lubeník)",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b0cd730b4f": {
+  "cs": "ZP 90 + 100 / TD V",
+  "de": "Felder 90 + 100 / Platte V",
+  "en": "fields 90 + 100 / plate V",
+  "es": "posiciones 90 + 100 / plancha V",
+  "fr": "positions 90 + 100 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b587692bb8": {
+  "cs": "uherské razítko se svatoštěpánskou korunou, slovenské datum",
+  "de": "ungarischer Stempel mit Stephanskrone, slowakisches Datum",
+  "en": "Hungarian cancel with St Stephen’s crown, Slovak date",
+  "es": "matasellos húngaro con la corona de San Esteban, fecha en eslovaco",
+  "fr": "cachet hongrois à la couronne de saint Étienne, date en slovaque",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "66cd7e8e0f": {
+  "cs": "(razítko bez čísla pošty)",
+  "de": "(Stempel ohne Postamtsnummer)",
+  "en": "(cancel without post-office number)",
+  "es": "(matasellos sin número de oficina)",
+  "fr": "(cachet sans numéro de bureau)",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "0f81ce19dd": {
+  "cs": "čs. razítko Č.S.P., typ ch",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ ch",
+  "en": "Czechoslovak cancel Č.S.P., type ch",
+  "es": "matasellos checoslovaco Č.S.P., tipo ch",
+  "fr": "cachet tchécoslovaque Č.S.P., type ch",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b43c8edae5": {
+  "cs": "rozstřižená vodorovná dvoupáska",
+  "de": "waagerechtes Paar, auseinandergeschnitten",
+  "en": "horizontal pair, cut apart",
+  "es": "pareja horizontal cortada",
+  "fr": "paire horizontale séparée aux ciseaux",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b906a89796": {
+  "cs": "ZP 7 + 8 / TD VI",
+  "de": "Felder 7 + 8 / Platte VI",
+  "en": "fields 7 + 8 / plate VI",
+  "es": "posiciones 7 + 8 / plancha VI",
+  "fr": "positions 7 + 8 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "cf1599da30": {
+  "cs": "doporučená celistvost, frankatura Hradčany + Holubice + Osvobozená republika",
+  "de": "Einschreibebrief, Frankatur Hradschin + Tauben + Befreite Republik",
+  "en": "registered cover, franking Hradčany + Doves + Liberated Republic",
+  "es": "carta certificada, franqueo Hradčany + Palomas + República Liberada",
+  "fr": "lettre recommandée, affranchissement Hradčany + Colombes + République libérée",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "5e2dc99830": {
+  "cs": "ústřižek poštovní průvodky, tříbarevná frankatura 6N + 7N + 21",
+  "de": "Paketkarten-Abschnitt, Dreifarbenfrankatur 6N + 7N + 21",
+  "en": "parcel-card section, three-colour franking 6N + 7N + 21",
+  "es": "cupón de boletín de expedición, franqueo tricolor 6N + 7N + 21",
+  "fr": "coupon de bulletin d’expédition, affranchissement tricolore 6N + 7N + 21",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "39b6f05785": {
+  "cs": "čs. razítko Č.S.P., typ c",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ c",
+  "en": "Czechoslovak cancel Č.S.P., type c",
+  "es": "matasellos checoslovaco Č.S.P., tipo c",
+  "fr": "cachet tchécoslovaque Č.S.P., type c",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "cee415bbd7": {
+  "cs": "ústřižek poštovní průvodky, frankatura 20 + 7N",
+  "de": "Paketkarten-Abschnitt, Frankatur 20 + 7N",
+  "en": "parcel-card section, franking 20 + 7N",
+  "es": "cupón de boletín de expedición, franqueo 20 + 7N",
+  "fr": "coupon de bulletin d’expédition, affranchissement 20 + 7N",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "1c1b0ee234": {
+  "cs": "ústřižek poštovní průvodky, frankatura 6N + 7N + 20",
+  "de": "Paketkarten-Abschnitt, Frankatur 6N + 7N + 20",
+  "en": "parcel-card section, franking 6N + 7N + 20",
+  "es": "cupón de boletín de expedición, franqueo 6N + 7N + 20",
+  "fr": "coupon de bulletin d’expédition, affranchissement 6N + 7N + 20",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "21de1e5143": {
+  "cs": "ústřižek poštovní průvodky, frankatura 6N + dvoupáska 7N",
+  "de": "Paketkarten-Abschnitt, Frankatur 6N + Paar 7N",
+  "en": "parcel-card section, franking 6N + pair of 7N",
+  "es": "cupón de boletín de expedición, franqueo 6N + pareja 7N",
+  "fr": "coupon de bulletin d’expédition, affranchissement 6N + paire 7N",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b6f0426d4f": {
+  "cs": "ZP 68 + 78 / TD V",
+  "de": "Felder 68 + 78 / Platte V",
+  "en": "fields 68 + 78 / plate V",
+  "es": "posiciones 68 + 78 / plancha V",
+  "fr": "positions 68 + 78 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "69626df8f6": {
+  "cs": "ústřižek poštovní průvodky, frankatura 6N + 7N + 13B",
+  "de": "Paketkarten-Abschnitt, Frankatur 6N + 7N + 13B",
+  "en": "parcel-card section, franking 6N + 7N + 13B",
+  "es": "cupón de boletín de expedición, franqueo 6N + 7N + 13B",
+  "fr": "coupon de bulletin d’expédition, affranchissement 6N + 7N + 13B",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "df6a5b406f": {
+  "cs": "ZP 66 + 76 / TD V",
+  "de": "Felder 66 + 76 / Platte V",
+  "en": "fields 66 + 76 / plate V",
+  "es": "posiciones 66 + 76 / plancha V",
+  "fr": "positions 66 + 76 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "65ba7ec9a8": {
+  "cs": "čtyřblok",
+  "de": "Viererblock",
+  "en": "block of four",
+  "es": "bloque de cuatro",
+  "fr": "bloc de quatre",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "3e0dd3d7ba": {
+  "cs": "ZP 7 + 8 + 17 + 18 / TD V",
+  "de": "Felder 7 + 8 + 17 + 18 / Platte V",
+  "en": "fields 7 + 8 + 17 + 18 / plate V",
+  "es": "posiciones 7 + 8 + 17 + 18 / plancha V",
+  "fr": "positions 7 + 8 + 17 + 18 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "ceb7664869": {
+  "cs": "čs. razítko Č.S.P., typ h",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ h",
+  "en": "Czechoslovak cancel Č.S.P., type h",
+  "es": "matasellos checoslovaco Č.S.P., tipo h",
+  "fr": "cachet tchécoslovaque Č.S.P., type h",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "3dcbd8932e": {
+  "cs": "trojblok (známka + dvoupáska)",
+  "de": "Dreierblock (Marke + Paar)",
+  "en": "block of three (stamp + pair)",
+  "es": "bloque de tres (sello + pareja)",
+  "fr": "bloc de trois (timbre + paire)",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "f74dee6988": {
+  "cs": "ZP 86 + 95 + 96 / TD V",
+  "de": "Felder 86 + 95 + 96 / Platte V",
+  "en": "fields 86 + 95 + 96 / plate V",
+  "es": "posiciones 86 + 95 + 96 / plancha V",
+  "fr": "positions 86 + 95 + 96 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "ee38fd8f76": {
+  "cs": "poštovní lístek dofrankovaný 7N + 10",
+  "de": "Postkarte, zufrankiert mit 7N + 10",
+  "en": "postal card uprated with 7N + 10",
+  "es": "tarjeta postal con franqueo adicional 7N + 10",
+  "fr": "carte postale complétée par 7N + 10",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "f90d3f81a2": {
+  "cs": "čs. razítko Č.S.P., typ s",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ s",
+  "en": "Czechoslovak cancel Č.S.P., type s",
+  "es": "matasellos checoslovaco Č.S.P., tipo s",
+  "fr": "cachet tchécoslovaque Č.S.P., type s",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "09decf2280": {
+  "cs": "ZP 83 + 84 + 93 + 94 / TD V",
+  "de": "Felder 83 + 84 + 93 + 94 / Platte V",
+  "en": "fields 83 + 84 + 93 + 94 / plate V",
+  "es": "posiciones 83 + 84 + 93 + 94 / plancha V",
+  "fr": "positions 83 + 84 + 93 + 94 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "5e32e1f27b": {
+  "cs": "čs. razítko Č.S.P., typ j",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ j",
+  "en": "Czechoslovak cancel Č.S.P., type j",
+  "es": "matasellos checoslovaco Č.S.P., tipo j",
+  "fr": "cachet tchécoslovaque Č.S.P., type j",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "11a3070bfc": {
+  "cs": "pohlednice, frankatura 7N + 4B",
+  "de": "Ansichtskarte, Frankatur 7N + 4B",
+  "en": "picture postcard, franking 7N + 4B",
+  "es": "tarjeta postal ilustrada, franqueo 7N + 4B",
+  "fr": "carte postale illustrée, affranchissement 7N + 4B",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "7e11a19818": {
+  "cs": "čs. razítko Č.S.P., typ d",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ d",
+  "en": "Czechoslovak cancel Č.S.P., type d",
+  "es": "matasellos checoslovaco Č.S.P., tipo d",
+  "fr": "cachet tchécoslovaque Č.S.P., type d",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "20a28fe205": {
+  "cs": "vodorovná dvoupáska",
+  "de": "waagerechtes Paar",
+  "en": "horizontal pair",
+  "es": "pareja horizontal",
+  "fr": "paire horizontale",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "4b26bbc6bb": {
+  "cs": "ZP 6 + 16 / TD V",
+  "de": "Felder 6 + 16 / Platte V",
+  "en": "fields 6 + 16 / plate V",
+  "es": "posiciones 6 + 16 / plancha V",
+  "fr": "positions 6 + 16 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "e9c06e5925": {
+  "cs": "známka s počítadlem",
+  "de": "Marke mit Zählnummer-Rand",
+  "en": "stamp with counter margin",
+  "es": "sello con margen de numeración",
+  "fr": "timbre avec bord compteur",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "e0aaff68f4": {
+  "cs": "ZP 74 + 75 / TD VI",
+  "de": "Felder 74 + 75 / Platte VI",
+  "en": "fields 74 + 75 / plate VI",
+  "es": "posiciones 74 + 75 / plancha VI",
+  "fr": "positions 74 + 75 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b4acaad732": {
+  "cs": "šestiblok",
+  "de": "Sechserblock",
+  "en": "block of six",
+  "es": "bloque de seis",
+  "fr": "bloc de six",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "32962599ad": {
+  "cs": "ZP 71 + 72 + 73 + 81 + 82 + 83 / TD VI",
+  "de": "Felder 71 + 72 + 73 + 81 + 82 + 83 / Platte VI",
+  "en": "fields 71 + 72 + 73 + 81 + 82 + 83 / plate VI",
+  "es": "posiciones 71 + 72 + 73 + 81 + 82 + 83 / plancha VI",
+  "fr": "positions 71 + 72 + 73 + 81 + 82 + 83 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "58cfef2bca": {
+  "cs": "uherské razítko se svatoštěpánskou korunou",
+  "de": "ungarischer Stempel mit Stephanskrone",
+  "en": "Hungarian cancel with St Stephen’s crown",
+  "es": "matasellos húngaro con la corona de San Esteban",
+  "fr": "cachet hongrois à la couronne de saint Étienne",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "e8a68174ff": {
+  "cs": "ZP 73 + 83 / TD V",
+  "de": "Felder 73 + 83 / Platte V",
+  "en": "fields 73 + 83 / plate V",
+  "es": "posiciones 73 + 83 / plancha V",
+  "fr": "positions 73 + 83 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "c1190e4abd": {
+  "cs": "(dnes Nenince)",
+  "de": "(heute Nenince)",
+  "en": "(today Nenince)",
+  "es": "(hoy Nenince)",
+  "fr": "(aujourd’hui Nenince)",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "81835ae315": {
+  "cs": "ZP 24 + 25 / TD VI",
+  "de": "Felder 24 + 25 / Platte VI",
+  "en": "fields 24 + 25 / plate VI",
+  "es": "posiciones 24 + 25 / plancha VI",
+  "fr": "positions 24 + 25 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "9823a5b928": {
+  "cs": "uherské razítko se svatoštěpánskou korunou, typ É",
+  "de": "ungarischer Stempel mit Stephanskrone, Typ É",
+  "en": "Hungarian cancel with St Stephen’s crown, type É",
+  "es": "matasellos húngaro con la corona de San Esteban, tipo É",
+  "fr": "cachet hongrois à la couronne de saint Étienne, type É",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "9f6cb5db2b": {
+  "cs": "ZP 75 + 76 / TD VI",
+  "de": "Felder 75 + 76 / Platte VI",
+  "en": "fields 75 + 76 / plate VI",
+  "es": "posiciones 75 + 76 / plancha VI",
+  "fr": "positions 75 + 76 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "068233ab52": {
+  "cs": "ústřižek poštovní průvodky, frankatura 7N + 8",
+  "de": "Paketkarten-Abschnitt, Frankatur 7N + 8",
+  "en": "parcel-card section, franking 7N + 8",
+  "es": "cupón de boletín de expedición, franqueo 7N + 8",
+  "fr": "coupon de bulletin d’expédition, affranchissement 7N + 8",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "79f4657036": {
+  "cs": "uherské razítko se svatoštěpánskou korunou, typ N",
+  "de": "ungarischer Stempel mit Stephanskrone, Typ N",
+  "en": "Hungarian cancel with St Stephen’s crown, type N",
+  "es": "matasellos húngaro con la corona de San Esteban, tipo N",
+  "fr": "cachet hongrois à la couronne de saint Étienne, type N",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "2df85431a7": {
+  "cs": "36. V. 1920 — chybně nastavené datum",
+  "de": "36. V. 1920 — falsch eingestelltes Datum",
+  "en": "36. V. 1920 — wrongly set date",
+  "es": "36. V. 1920 — fecha mal ajustada",
+  "fr": "36. V. 1920 — date mal réglée",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "550c739bef": {
+  "cs": "ústřižek poštovní průvodky, vodorovná dvoupáska 7N + 4B",
+  "de": "Paketkarten-Abschnitt, waagerechtes Paar 7N + 4B",
+  "en": "parcel-card section, horizontal pair of 7N + 4B",
+  "es": "cupón de boletín de expedición, pareja horizontal 7N + 4B",
+  "fr": "coupon de bulletin d’expédition, paire horizontale 7N + 4B",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "66a70a7bbe": {
+  "cs": "ZP 2 + 3 / TD VI",
+  "de": "Felder 2 + 3 / Platte VI",
+  "en": "fields 2 + 3 / plate VI",
+  "es": "posiciones 2 + 3 / plancha VI",
+  "fr": "positions 2 + 3 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "0c0d302a75": {
+  "cs": "čs. razítko Č.S.P., typ e",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ e",
+  "en": "Czechoslovak cancel Č.S.P., type e",
+  "es": "matasellos checoslovaco Č.S.P., tipo e",
+  "fr": "cachet tchécoslovaque Č.S.P., type e",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "fd53e12eb2": {
+  "cs": "čs. razítko Č.S.P., typ g",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ g",
+  "en": "Czechoslovak cancel Č.S.P., type g",
+  "es": "matasellos checoslovaco Č.S.P., tipo g",
+  "fr": "cachet tchécoslovaque Č.S.P., type g",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6a30c169eb": {
+  "cs": "ZP 48 + 49 / TD V",
+  "de": "Felder 48 + 49 / Platte V",
+  "en": "fields 48 + 49 / plate V",
+  "es": "posiciones 48 + 49 / plancha V",
+  "fr": "positions 48 + 49 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "68303e614d": {
+  "cs": "ústřižek poštovní průvodky, vodorovná dvoupáska s počítadlem",
+  "de": "Paketkarten-Abschnitt, waagerechtes Paar mit Zählnummer-Rand",
+  "en": "parcel-card section, horizontal pair with counter margin",
+  "es": "cupón de boletín de expedición, pareja horizontal con margen de numeración",
+  "fr": "coupon de bulletin d’expédition, paire horizontale avec bord compteur",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "bb7a035728": {
+  "cs": "ZP 99 + 100 / TD V",
+  "de": "Felder 99 + 100 / Platte V",
+  "en": "fields 99 + 100 / plate V",
+  "es": "posiciones 99 + 100 / plancha V",
+  "fr": "positions 99 + 100 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "2a1b6a076e": {
+  "cs": "ZP 34 + 35 / TD V",
+  "de": "Felder 34 + 35 / Platte V",
+  "en": "fields 34 + 35 / plate V",
+  "es": "posiciones 34 + 35 / plancha V",
+  "fr": "positions 34 + 35 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "50836e1fa8": {
+  "cs": "ZP 38 + 48 / TD V",
+  "de": "Felder 38 + 48 / Platte V",
+  "en": "fields 38 + 48 / plate V",
+  "es": "posiciones 38 + 48 / plancha V",
+  "fr": "positions 38 + 48 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "7625a95cdf": {
+  "cs": "rozstřižená svislá dvoupáska",
+  "de": "senkrechtes Paar, auseinandergeschnitten",
+  "en": "vertical pair, cut apart",
+  "es": "pareja vertical cortada",
+  "fr": "paire verticale séparée aux ciseaux",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "1b72fefc22": {
+  "cs": "ZP 83 + 93 / TD VI",
+  "de": "Felder 83 + 93 / Platte VI",
+  "en": "fields 83 + 93 / plate VI",
+  "es": "posiciones 83 + 93 / plancha VI",
+  "fr": "positions 83 + 93 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "db16fac188": {
+  "cs": "vodorovná dvoupáska na výstřižku poštovní průvodky",
+  "de": "waagerechtes Paar auf Paketkarten-Ausschnitt",
+  "en": "horizontal pair on a parcel-card cutting",
+  "es": "pareja horizontal sobre fragmento de boletín de expedición",
+  "fr": "paire horizontale sur fragment de bulletin d’expédition",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6cf0487294": {
+  "cs": "ZP 19 + 20 / TD V",
+  "de": "Felder 19 + 20 / Platte V",
+  "en": "fields 19 + 20 / plate V",
+  "es": "posiciones 19 + 20 / plancha V",
+  "fr": "positions 19 + 20 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "377a0febec": {
+  "cs": "celistvost se smíšenou frankaturou Hradčany + Osvobozená republika",
+  "de": "Beleg mit Mischfrankatur Hradschin + Befreite Republik",
+  "en": "cover with mixed franking Hradčany + Liberated Republic",
+  "es": "carta con franqueo mixto Hradčany + República Liberada",
+  "fr": "pli à affranchissement mixte Hradčany + République libérée",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "b80ab22590": {
+  "cs": "uherské dvoukruhové razítko s korunou",
+  "de": "ungarischer Zweikreisstempel mit Krone",
+  "en": "Hungarian double-circle cancel with crown",
+  "es": "matasellos húngaro de doble círculo con corona",
+  "fr": "cachet hongrois à double cercle avec couronne",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "59d5be0e78": {
+  "cs": "fragment uherského jednokruhového razítka",
+  "de": "Fragment eines ungarischen Einkreisstempels",
+  "en": "fragment of a Hungarian single-circle cancel",
+  "es": "fragmento de un matasellos húngaro de círculo simple",
+  "fr": "fragment d’un cachet hongrois à simple cercle",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "14ee2eebc8": {
+  "cs": "— železniční stanice",
+  "de": "— Bahnhof",
+  "en": "— railway station",
+  "es": "— estación de ferrocarril",
+  "fr": "— gare",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "9110fa76ff": {
+  "cs": "rohová dvoupáska s počítadlem",
+  "de": "Eckrandpaar mit Zählnummer",
+  "en": "corner pair with counter margin",
+  "es": "pareja de esquina con margen de numeración",
+  "fr": "paire de coin avec bord compteur",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "d0825375c9": {
+  "cs": "řádkové razítko bez data",
+  "de": "Zeilenstempel ohne Datum",
+  "en": "straight-line cancel without date",
+  "es": "matasellos lineal sin fecha",
+  "fr": "cachet linéaire sans date",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "36c9a7d40b": {
+  "cs": "poštovní lístek dofrankovaný 1× 7N",
+  "de": "Postkarte, zufrankiert mit 1× 7N",
+  "en": "postal card uprated with one 7N",
+  "es": "tarjeta postal con franqueo adicional 1× 7N",
+  "fr": "carte postale complétée par 1× 7N",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "a91c783cf4": {
+  "cs": "čs. razítko Č.S.P., typ a, modré",
+  "de": "tschechoslowakischer Stempel Č.S.P., Typ a, blau",
+  "en": "Czechoslovak cancel Č.S.P., type a, blue",
+  "es": "matasellos checoslovaco Č.S.P., tipo a, azul",
+  "fr": "cachet tchécoslovaque Č.S.P., type a, bleu",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "d041a4a6d2": {
+  "cs": "ZP 31 + 32 + 41 + 42 / TD V",
+  "de": "Felder 31 + 32 + 41 + 42 / Platte V",
+  "en": "fields 31 + 32 + 41 + 42 / plate V",
+  "es": "posiciones 31 + 32 + 41 + 42 / plancha V",
+  "fr": "positions 31 + 32 + 41 + 42 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "c55e80341f": {
+  "cs": "fragment uherského razítka se svatoštěpánskou korunou",
+  "de": "Fragment eines ungarischen Stempels mit Stephanskrone",
+  "en": "fragment of a Hungarian cancel with St Stephen’s crown",
+  "es": "fragmento de un matasellos húngaro con la corona de San Esteban",
+  "fr": "fragment d’un cachet hongrois à la couronne de saint Étienne",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "a70c880661": {
+  "cs": "ústřižek poštovní průvodky, frankatura 7N + 14",
+  "de": "Paketkarten-Abschnitt, Frankatur 7N + 14",
+  "en": "parcel-card section, franking 7N + 14",
+  "es": "cupón de boletín de expedición, franqueo 7N + 14",
+  "fr": "coupon de bulletin d’expédition, affranchissement 7N + 14",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "9ec23a6740": {
+  "cs": "uherské dvoukruhové razítko s korunou, typ A",
+  "de": "ungarischer Zweikreisstempel mit Krone, Typ A",
+  "en": "Hungarian double-circle cancel with crown, type A",
+  "es": "matasellos húngaro de doble círculo con corona, tipo A",
+  "fr": "cachet hongrois à double cercle avec couronne, type A",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "adfb0b8ba0": {
+  "cs": "(pri Lučenci)",
+  "de": "(bei Lučenec)",
+  "en": "(near Lučenec)",
+  "es": "(cerca de Lučenec)",
+  "fr": "(près de Lučenec)",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "9db51ecc8f": {
+  "cs": "ZP 49 + 50 + 59 + 60 / TD VI",
+  "de": "Felder 49 + 50 + 59 + 60 / Platte VI",
+  "en": "fields 49 + 50 + 59 + 60 / plate VI",
+  "es": "posiciones 49 + 50 + 59 + 60 / plancha VI",
+  "fr": "positions 49 + 50 + 59 + 60 / planche VI",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6b559be81a": {
+  "cs": "jednořádkové razítko pošty bez data",
+  "de": "einzeiliger Poststempel ohne Datum",
+  "en": "single-line post office cancel without date",
+  "es": "matasellos postal de una línea, sin fecha",
+  "fr": "cachet postal sur une ligne, sans date",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "22e05c4c62": {
+  "cs": "ústřižek poštovní průvodky, svislá dvoupáska",
+  "de": "Paketkarten-Abschnitt, senkrechtes Paar",
+  "en": "parcel-card section, vertical pair",
+  "es": "cupón de boletín de expedición, pareja vertical",
+  "fr": "coupon de bulletin d’expédition, paire verticale",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "4ecb0e39fd": {
+  "cs": "ZP 48 + 58 / TD V",
+  "de": "Felder 48 + 58 / Platte V",
+  "en": "fields 48 + 58 / plate V",
+  "es": "posiciones 48 + 58 / plancha V",
+  "fr": "positions 48 + 58 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6fc4763613": {
+  "cs": "výstřižek poštovní průvodky, svislá dvoupáska",
+  "de": "Paketkarten-Ausschnitt, senkrechtes Paar",
+  "en": "parcel-card cutting, vertical pair",
+  "es": "fragmento de boletín de expedición, pareja vertical",
+  "fr": "fragment de bulletin d’expédition, paire verticale",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "ff3d87a0d7": {
+  "cs": "ZP 80 + 90 / TD V",
+  "de": "Felder 80 + 90 / Platte V",
+  "en": "fields 80 + 90 / plate V",
+  "es": "posiciones 80 + 90 / plancha V",
+  "fr": "positions 80 + 90 / planche V",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "27d7725d75": {
+  "cs": "mimo evidenci — datum čteno z fotografie",
+  "de": "nicht im Verzeichnis — Datum vom Foto gelesen",
+  "en": "not in the register — date read from the photo",
+  "es": "fuera del registro — fecha leída de la foto",
+  "fr": "hors registre — date lue sur la photo",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "bbb06ea892": {
+  "cs": "fragment razítka Č.S.P.",
+  "de": "Fragment eines Č.S.P.-Stempels",
+  "en": "fragment of a Č.S.P. cancel",
+  "es": "fragmento de un matasellos Č.S.P.",
+  "fr": "fragment d’un cachet Č.S.P.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "25782b7078": {
+  "cs": "vlaková pošta 967",
+  "de": "Bahnpost 967",
+  "en": "railway post office 967",
+  "es": "correo ferroviario 967",
+  "fr": "poste ferroviaire 967",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "a3fa37c4fd": {
+  "cs": "poštovní lístek podaný expres",
+  "de": "Postkarte, als Eilsendung aufgegeben",
+  "en": "postal card sent express",
+  "es": "tarjeta postal enviada por expreso",
+  "fr": "carte postale expédiée en exprès",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "f880647d8e": {
+  "cs": "vlaková pošta Košice–Žilina, razítko Č.S.P., typ b",
+  "de": "Bahnpost Košice–Žilina, Stempel Č.S.P., Typ b",
+  "en": "railway post office Košice–Žilina, cancel Č.S.P., type b",
+  "es": "correo ferroviario Košice–Žilina, matasellos Č.S.P., tipo b",
+  "fr": "poste ferroviaire Košice–Žilina, cachet Č.S.P., type b",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "0b05ebdce5": {
+  "cs": "počítadlo",
+  "de": "Zählnummer-Rand",
+  "en": "counter margin",
+  "es": "margen de numeración",
+  "fr": "bord compteur",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "cb26f7b15b": {
+  "cs": "Nevydaná 15h (7N) — poštovní použití — Hradčany 15h",
+  "de": "Nicht verausgabte 15h (7N) — postalische Verwendung — Hradschin 15h",
+  "en": "Unissued 15h (7N) — postal use — 15h Hradčany",
+  "es": "15h no emitido (7N) — uso postal — Hradčany 15h",
+  "fr": "15h non émis (7N) — usage postal — Hradčany 15h",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "eb58f5e103": {
+  "cs": "Nevydaná 15h Hradčany (POFIS 7N) — poštovní použití na Slovensku 1920–1921 po jednotlivých poštách: tabulka, mapa a galerie dokladů z evidence Jozefa Džubáka.",
+  "de": "Die nicht verausgabte 15h Hradschin (POFIS 7N) — postalische Verwendung in der Slowakei 1920–1921 nach Postämtern: Tabelle, Karte und Belegegalerie aus dem Verzeichnis von Jozef Džubák.",
+  "en": "The unissued 15h Hradčany (POFIS 7N) — postal use in Slovakia 1920–1921 office by office: table, map and gallery of pieces from Jozef Džubák’s register.",
+  "es": "El 15h Hradčany no emitido (POFIS 7N) — uso postal en Eslovaquia 1920–1921 oficina por oficina: tabla, mapa y galería de piezas del registro de Jozef Džubák.",
+  "fr": "Le 15h Hradčany non émis (POFIS 7N) — usage postal en Slovaquie 1920–1921 bureau par bureau : tableau, carte et galerie des pièces du registre de Jozef Džubák.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "d1eef73e39": {
+  "cs": "Nevydaná 7N",
+  "de": "Nicht verausgabte 7N",
+  "en": "Unissued 7N",
+  "es": "7N no emitido",
+  "fr": "7N non émis",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "40d238abcc": {
+  "cs": "Podklady a fotografie: Jozef Džubák — evidence poštovního použití nevydané 15h (TD V–VI), kterou pečlivě zpracoval a poskytl ke zveřejnění. Děkuji.",
+  "de": "Unterlagen und Fotos: Jozef Džubák — das von ihm sorgfältig erarbeitete Verzeichnis der postalischen Verwendung der nicht verausgabten 15h (Platten V–VI), zur Veröffentlichung überlassen. Danke.",
+  "en": "Material and photographs: Jozef Džubák — the register of postal use of the unissued 15h (plates V–VI), which he carefully compiled and made available for publication. Thank you.",
+  "es": "Material y fotografías: Jozef Džubák — registro del uso postal del 15h no emitido (planchas V–VI), que elaboró cuidadosamente y facilitó para su publicación. Gracias.",
+  "fr": "Matériel et photographies : Jozef Džubák — registre de l’usage postal du 15h non émis (planches V–VI), qu’il a soigneusement établi et mis à disposition pour publication. Merci.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "592fba27ba": {
+  "cs": "Nevydaná 15h (POFIS 7N) — poštovní použití na Slovensku",
+  "de": "Die nicht verausgabte 15h (POFIS 7N) — postalische Verwendung in der Slowakei",
+  "en": "The unissued 15h (POFIS 7N) — postal use in Slovakia",
+  "es": "El 15h no emitido (POFIS 7N) — uso postal en Eslovaquia",
+  "fr": "Le 15h non émis (POFIS 7N) — usage postal en Slovaquie",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "57112bb8a2": {
+  "cs": "Nevydaná 15h — v katalogu POFIS číslo 7N — je neperforovaná cihlově červená Hradčana z pozdních tiskových desek V a VI. Oficiálně vydána nebyla; část nákladu se však dostala na pošty na Slovensku, kde byla v roce 1920 prodávána a poštovně používána. Doložené použití je známo výhradně ze Slovenska, soustřeďuje se na jeho východní a jižní část (Košice, Spiš, Šariš, Zemplín, Gemer, Novohrad) a pokrývá období od března 1920 do března 1921.",
+  "de": "Die nicht verausgabte 15h — im POFIS-Katalog Nummer 7N — ist die geschnittene ziegelrote Hradschin-Marke von den späten Druckplatten V und VI. Offiziell wurde sie nie ausgegeben; ein Teil der Auflage gelangte jedoch an Postämter in der Slowakei, wo sie 1920 verkauft und postalisch verwendet wurde. Belegte Verwendungen sind ausschließlich aus der Slowakei bekannt, konzentrieren sich auf deren Osten und Süden (Košice, Zips, Scharosch, Semplin, Gemer, Neograd) und umfassen den Zeitraum von März 1920 bis März 1921.",
+  "en": "The unissued 15h — POFIS number 7N — is the imperforate brick-red Hradčany from the late printing plates V and VI. It was never officially issued, but part of the printing reached post offices in Slovakia, where it was sold and postally used in 1920. Documented use is known exclusively from Slovakia, concentrated in its eastern and southern parts (Košice, Spiš, Šariš, Zemplín, Gemer, Novohrad), and spans the period from March 1920 to March 1921.",
+  "es": "El 15h no emitido — número 7N del catálogo POFIS — es el Hradčany rojo ladrillo sin dentar de las planchas tardías V y VI. Nunca se emitió oficialmente; sin embargo, parte de la tirada llegó a oficinas de correos de Eslovaquia, donde se vendió y se usó postalmente en 1920. El uso documentado se conoce exclusivamente de Eslovaquia, se concentra en su parte oriental y meridional (Košice, Spiš, Šariš, Zemplín, Gemer, Novohrad) y abarca el período de marzo de 1920 a marzo de 1921.",
+  "fr": "Le 15h non émis — numéro 7N du catalogue POFIS — est le Hradčany rouge brique non dentelé des planches tardives V et VI. Il n’a jamais été émis officiellement ; une partie du tirage est cependant parvenue dans des bureaux de poste de Slovaquie, où il a été vendu et utilisé postalement en 1920. L’usage attesté est connu exclusivement de Slovaquie, concentré dans l’est et le sud du pays (Košice, Spiš, Šariš, Zemplín, Gemer, Novohrad), et couvre la période de mars 1920 à mars 1921.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "85381a6b9c": {
+  "cs": "Tato stránka shrnuje doložené poštovní použití 7N po jednotlivých poštách: přehlednou tabulku, mapu a galerii dokladů. Jejím základem je materiál, který pečlivě shromáždil a zpracoval slovenský filatelista <strong>Jozef Džubák</strong> — evidence 126 dokladů z 32 pošt a jedné vlakové pošty, s určením data, typu razítka a u většiny kusů i známkového pole a tiskové desky, včetně fotografií. Jozefovi za poskytnutí podkladů i za svolení k jejich zveřejnění srdečně děkuji.",
+  "de": "Diese Seite fasst die belegte postalische Verwendung der 7N nach Postämtern zusammen: Übersichtstabelle, Karte und Belegegalerie. Grundlage ist das Material, das der slowakische Philatelist <strong>Jozef Džubák</strong> sorgfältig gesammelt und aufbereitet hat — ein Verzeichnis von 126 Belegen aus 32 Postämtern und einer Bahnpost, mit Datum, Stempeltyp und bei den meisten Stücken auch Feld und Druckplatte, samt Fotos. Jozef danke ich herzlich für die Unterlagen und die Erlaubnis zur Veröffentlichung.",
+  "en": "This page summarises the documented postal use of the 7N office by office: a summary table, a map and a gallery of the pieces. It is based on material carefully collected and worked up by the Slovak philatelist <strong>Jozef Džubák</strong> — a register of 126 pieces from 32 post offices and one railway post office, with the date, the cancel type and, for most pieces, the sheet position and printing plate, together with photographs. My sincere thanks to Jozef for providing the material and for permission to publish it.",
+  "es": "Esta página resume el uso postal documentado del 7N oficina por oficina: tabla resumen, mapa y galería de piezas. Se basa en el material cuidadosamente recopilado y elaborado por el filatelista eslovaco <strong>Jozef Džubák</strong>: un registro de 126 piezas de 32 oficinas de correos y una oficina de correo ferroviario, con fecha, tipo de matasellos y, en la mayoría de las piezas, posición y plancha, junto con fotografías. Mi sincero agradecimiento a Jozef por facilitar el material y por autorizar su publicación.",
+  "fr": "Cette page résume l’usage postal attesté du 7N bureau par bureau : tableau récapitulatif, carte et galerie des pièces. Elle repose sur le matériel soigneusement rassemblé et mis en forme par le philatéliste slovaque <strong>Jozef Džubák</strong> — un registre de 126 pièces provenant de 32 bureaux de poste et d’une poste ferroviaire, avec la date, le type de cachet et, pour la plupart des pièces, la position et la planche, accompagné de photographies. Mes sincères remerciements à Jozef pour la mise à disposition du matériel et l’autorisation de le publier.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6d60e31f16": {
+  "cs": "Celkem <strong>127 dokladů</strong> (170 známek) z 32 pošt a jedné vlakové pošty. Nejstarší datum: 20.&nbsp;III.&nbsp;1920 (Brezovica), nejmladší: 15.&nbsp;III.&nbsp;1921 (Levoča). Razítka: 96 československá (Č.S.P.), 24 uherská z předpřevratových zásob, 7 fragmenty a razítka bez data. Určení desky: 58 dokladů TD&nbsp;V, 54 TD&nbsp;VI.",
+  "de": "Insgesamt <strong>127 Belege</strong> (170 Marken) aus 32 Postämtern und einer Bahnpost. Frühestes Datum: 20.&nbsp;III.&nbsp;1920 (Brezovica), spätestes: 15.&nbsp;III.&nbsp;1921 (Levoča). Stempel: 96 tschechoslowakische (Č.S.P.), 24 ungarische aus Vorkriegsbeständen, 7 Fragmente und Stempel ohne Datum. Plattenbestimmung: 58 Belege Platte&nbsp;V, 54 Platte&nbsp;VI.",
+  "en": "In all <strong>127 pieces</strong> (170 stamps) from 32 post offices and one railway post office. Earliest date: 20&nbsp;III&nbsp;1920 (Brezovica), latest: 15&nbsp;III&nbsp;1921 (Levoča). Cancels: 96 Czechoslovak (Č.S.P.), 24 Hungarian from pre-1918 stock, 7 fragments and undated cancels. Plate attribution: 58 pieces plate&nbsp;V, 54 plate&nbsp;VI.",
+  "es": "En total <strong>127 piezas</strong> (170 sellos) de 32 oficinas de correos y una oficina de correo ferroviario. Fecha más antigua: 20&nbsp;III&nbsp;1920 (Brezovica); más reciente: 15&nbsp;III&nbsp;1921 (Levoča). Matasellos: 96 checoslovacos (Č.S.P.), 24 húngaros de existencias anteriores a 1918, 7 fragmentos y matasellos sin fecha. Atribución de plancha: 58 piezas plancha&nbsp;V, 54 plancha&nbsp;VI.",
+  "fr": "Au total <strong>127 pièces</strong> (170 timbres) provenant de 32 bureaux de poste et d’une poste ferroviaire. Date la plus ancienne : 20&nbsp;III&nbsp;1920 (Brezovica), la plus récente : 15&nbsp;III&nbsp;1921 (Levoča). Cachets : 96 tchécoslovaques (Č.S.P.), 24 hongrois issus des stocks d’avant 1918, 7 fragments et cachets sans date. Attribution de planche : 58 pièces planche&nbsp;V, 54 planche&nbsp;VI.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "59819a157f": {
+  "cs": "Mapa pošt s doloženým použitím",
+  "de": "Karte der Postämter mit belegter Verwendung",
+  "en": "Map of post offices with documented use",
+  "es": "Mapa de oficinas con uso documentado",
+  "fr": "Carte des bureaux de poste à usage attesté",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "8b29a01774": {
+  "cs": "Mapa zobrazuje pouze pošty s doloženým použitím nezoubkované 15h z TD&nbsp;V–VI, tedy Jozefovu evidenci sloučenou s kusy z mé sbírky. Číslo ve značce udává počet známek; po kliknutí se zobrazí seznam dokladů s daty. Úplnou mapu razítek všech desek a zoubkování najdete na stránce <a href=\"mapa.html\">Mapa razítek</a>.",
+  "de": "Die Karte zeigt nur die Postämter mit belegter Verwendung der geschnittenen 15h von den Platten&nbsp;V–VI, also Jozefs Verzeichnis zusammen mit den Stücken meiner Sammlung. Die Zahl in der Markierung ist die Anzahl der Marken; ein Klick listet die Belege mit Daten auf. Die vollständige Stempelkarte aller Platten und Zähnungen finden Sie auf der Seite <a href=\"mapa.html\">Stempelkarte</a>.",
+  "en": "The map shows only the post offices with documented use of the imperforate 15h from plates&nbsp;V–VI, i.e. Jozef’s register merged with the pieces in my own collection. The number in a marker is the count of stamps; clicking it lists the pieces with their dates. The complete cancellation map of all plates and perforations is on the <a href=\"mapa.html\">Cancel map</a> page.",
+  "es": "El mapa muestra solo las oficinas de correos con uso documentado del 15h sin dentar de las planchas&nbsp;V–VI, es decir, el registro de Jozef fusionado con las piezas de mi colección. El número del marcador indica la cantidad de sellos; al hacer clic se muestra la lista de piezas con sus fechas. El mapa completo de matasellos de todas las planchas y dentados está en la página <a href=\"mapa.html\">Mapa de matasellos</a>.",
+  "fr": "La carte ne montre que les bureaux de poste ayant un usage attesté du 15h non dentelé des planches&nbsp;V–VI, c’est-à-dire le registre de Jozef fusionné avec les pièces de ma collection. Le nombre dans le marqueur indique le nombre de timbres ; un clic affiche la liste des pièces avec leurs dates. La carte complète des oblitérations de toutes les planches et dentelures se trouve sur la page <a href=\"mapa.html\">Carte des oblitérations</a>.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6f44b74ef0": {
+  "cs": "Přehled pošt",
+  "de": "Übersicht der Postämter",
+  "en": "Post offices at a glance",
+  "es": "Resumen de oficinas de correos",
+  "fr": "Aperçu des bureaux de poste",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "d08f88df74": {
+  "cs": "#",
+  "de": "#",
+  "en": "#",
+  "es": "#",
+  "fr": "#",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "7434ac62ab": {
+  "cs": "Pošta",
+  "de": "Postamt",
+  "en": "Post office",
+  "es": "Oficina de correos",
+  "fr": "Bureau de poste",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "6d2015b4c6": {
+  "cs": "Uherský název (do 1918)",
+  "de": "Ungarischer Name (bis 1918)",
+  "en": "Hungarian name (to 1918)",
+  "es": "Nombre húngaro (hasta 1918)",
+  "fr": "Nom hongrois (jusqu’en 1918)",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "416e0cadae": {
+  "cs": "Doklady",
+  "de": "Belege",
+  "en": "Pieces",
+  "es": "Piezas",
+  "fr": "Pièces",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "eba51991aa": {
+  "cs": "Známky",
+  "de": "Marken",
+  "en": "Stamps",
+  "es": "Sellos",
+  "fr": "Timbres",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "3fcfb654ef": {
+  "cs": "Období použití",
+  "de": "Verwendungszeitraum",
+  "en": "Period of use",
+  "es": "Período de uso",
+  "fr": "Période d’usage",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "af0410be66": {
+  "cs": "Razítka",
+  "de": "Stempel",
+  "en": "Cancels",
+  "es": "Matasellos",
+  "fr": "Cachets",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "f6571e162f": {
+  "cs": "TD",
+  "de": "Platte",
+  "en": "Plate",
+  "es": "Plancha",
+  "fr": "Planche",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "8ce50509d7": {
+  "cs": "Galerie dokladů po poštách",
+  "de": "Belegegalerie nach Postämtern",
+  "en": "Gallery of pieces by post office",
+  "es": "Galería de piezas por oficina de correos",
+  "fr": "Galerie des pièces par bureau de poste",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "219a611b51": {
+  "cs": "Pořadí pošt a číslování dokladů (#pošta.doklad) odpovídá Jozefově evidenci; popisky uvádějí druh dokladu, datum razítka, známkové pole a tiskovou desku podle jeho určení a typ razítka. Kliknutím na obrázek se otevře v plné velikosti. Část vyobrazení pochází z aukčních nabídek (Burda Auction, Filatelie Stošek) a nese jejich vodoznak.",
+  "de": "Reihenfolge der Postämter und Nummerierung der Belege (#Postamt.Beleg) folgen Jozefs Verzeichnis; die Bildunterschriften nennen Art des Belegs, Stempeldatum, Feld und Platte nach seiner Bestimmung sowie den Stempeltyp. Ein Klick auf ein Bild öffnet es in voller Größe. Ein Teil der Abbildungen stammt aus Auktionsangeboten (Burda Auction, Filatelie Stošek) und trägt deren Wasserzeichen.",
+  "en": "The order of the post offices and the numbering of the pieces (#office.piece) follow Jozef’s register; the captions give the kind of piece, the cancel date, the sheet position and plate as he determined them, and the cancel type. Click an image to open it at full size. Some of the illustrations come from auction offers (Burda Auction, Filatelie Stošek) and carry their watermark.",
+  "es": "El orden de las oficinas y la numeración de las piezas (#oficina.pieza) siguen el registro de Jozef; los pies indican el tipo de pieza, la fecha del matasellos, la posición y la plancha según su determinación, y el tipo de matasellos. Haga clic en una imagen para abrirla a tamaño completo. Algunas ilustraciones proceden de ofertas de subastas (Burda Auction, Filatelie Stošek) y llevan su marca de agua.",
+  "fr": "L’ordre des bureaux et la numérotation des pièces (#bureau.pièce) suivent le registre de Jozef ; les légendes indiquent le type de pièce, la date du cachet, la position et la planche selon sa détermination, ainsi que le type de cachet. Cliquez sur une image pour l’ouvrir en taille réelle. Certaines illustrations proviennent d’offres de ventes aux enchères (Burda Auction, Filatelie Stošek) et portent leur filigrane.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "afd0e11e7c": {
+  "cs": "Vysvětlivky",
+  "de": "Erläuterungen",
+  "en": "Key to the terms",
+  "es": "Explicación de los términos",
+  "fr": "Légende des termes",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "4c9db6fb5b": {
+  "cs": "československé přechodné razítko s písmeny Č.S.P.; malé písmeno (a, b, c…) rozlišuje jednotlivé typy razítek téže pošty podle Jozefovy evidence",
+  "de": "tschechoslowakischer Übergangsstempel mit den Buchstaben Č.S.P.; der Kleinbuchstabe (a, b, c…) unterscheidet die einzelnen Stempeltypen desselben Postamts nach Jozefs Verzeichnis",
+  "en": "Czechoslovak provisional cancel bearing the letters Č.S.P.; the lower-case letter (a, b, c…) distinguishes the individual cancel types of the same post office according to Jozef’s register",
+  "es": "matasellos provisional checoslovaco con las letras Č.S.P.; la letra minúscula (a, b, c…) distingue los distintos tipos de matasellos de la misma oficina según el registro de Jozef",
+  "fr": "cachet provisoire tchécoslovaque portant les lettres Č.S.P. ; la lettre minuscule (a, b, c…) distingue les différents types de cachets d’un même bureau selon le registre de Jozef",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "7323a3e400": {
+  "cs": "uherské razítko z doby před převratem, používané dále i po roce 1918 — se svatoštěpánskou korunou, jednokruhové nebo dvoukruhové; velké písmeno (A, B, N, É) je rozlišovací značka razítka",
+  "de": "ungarischer Stempel aus der Zeit vor 1918, auch danach weiterverwendet — mit Stephanskrone, Einkreis- oder Zweikreisstempel; der Großbuchstabe (A, B, N, É) ist das Unterscheidungszeichen des Stempels",
+  "en": "Hungarian cancel from before 1918, still in use after the changeover — with St Stephen’s crown, single-circle or double-circle; the capital letter (A, B, N, É) is the cancel’s distinguishing mark",
+  "es": "matasellos húngaro anterior a 1918, usado aún tras el cambio de régimen — con la corona de San Esteban, de círculo simple o doble; la letra mayúscula (A, B, N, É) es la marca distintiva del matasellos",
+  "fr": "cachet hongrois d’avant 1918, encore utilisé après le changement de régime — à la couronne de saint Étienne, à simple ou double cercle ; la lettre majuscule (A, B, N, É) est la marque distinctive du cachet",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "4d7f277afe": {
+  "cs": "v tabulce: fragment razítka nebo razítko bez data",
+  "de": "in der Tabelle: Stempelfragment oder Stempel ohne Datum",
+  "en": "in the table: cancel fragment or undated cancel",
+  "es": "en la tabla: fragmento de matasellos o matasellos sin fecha",
+  "fr": "dans le tableau : fragment de cachet ou cachet sans date",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "0099b15b8b": {
+  "cs": "známkové pole a tisková deska podle určení Jozefa Džubáka",
+  "de": "Feld und Druckplatte nach Bestimmung von Jozef Džubák",
+  "en": "sheet position and printing plate as determined by Jozef Džubák",
+  "es": "posición y plancha según la determinación de Jozef Džubák",
+  "fr": "position et planche selon la détermination de Jozef Džubák",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "539c50c73e": {
+  "cs": "katalogová čísla POFIS známek ve frankatuře (N = nevydaná, B = zoubkování B): 6N = 10h nevydaná, 7N = 15h nevydaná, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
+  "de": "POFIS-Katalognummern der Marken in der Frankatur (N = nicht verausgabt, B = Zähnung B): 6N = 10h nicht verausgabt, 7N = 15h nicht verausgabt, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
+  "en": "POFIS catalogue numbers of the stamps in the franking (N = unissued, B = perforation B): 6N = unissued 10h, 7N = unissued 15h, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
+  "es": "números del catálogo POFIS de los sellos del franqueo (N = no emitido, B = dentado B): 6N = 10h no emitido, 7N = 15h no emitido, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
+  "fr": "numéros du catalogue POFIS des timbres de l’affranchissement (N = non émis, B = dentelure B) : 6N = 10h non émis, 7N = 15h non émis, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "01504c1eb0": {
+  "cs": "okraj archu s počítacím číslem",
+  "de": "Bogenrand mit Zählnummer",
+  "en": "sheet margin with the counting number",
+  "es": "margen de pliego con el número de cuenta",
+  "fr": "bord de feuille portant le numéro compteur",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
  }
 }
