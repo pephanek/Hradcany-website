@@ -29536,7 +29536,8 @@
   "es": "36. V. 1920 — fecha mal ajustada",
   "fr": "36. V. 1920 — date mal réglée",
   "files": [
-   "15h/nevydana-7n.html"
+   "15h/nevydana-7n.html",
+   "15h/posta.html"
   ],
   "tag": "span"
  },
@@ -30244,17 +30245,6 @@
   ],
   "tag": "span"
  },
- "539c50c73e": {
-  "cs": "katalogová čísla POFIS známek ve frankatuře (N = nevydaná, B = zoubkování B): 6N = 10h nevydaná, 7N = 15h nevydaná, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
-  "de": "POFIS-Katalognummern der Marken in der Frankatur (N = nicht verausgabt, B = Zähnung B): 6N = 10h nicht verausgabt, 7N = 15h nicht verausgabt, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
-  "en": "POFIS catalogue numbers of the stamps in the franking (N = unissued, B = perforation B): 6N = unissued 10h, 7N = unissued 15h, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
-  "es": "números del catálogo POFIS de los sellos del franqueo (N = no emitido, B = dentado B): 6N = 10h no emitido, 7N = 15h no emitido, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
-  "fr": "numéros du catalogue POFIS des timbres de l’affranchissement (N = non émis, B = dentelure B) : 6N = 10h non émis, 7N = 15h non émis, 4B = 5h, 8 = 20h, 10 = 25h, 13B = 50h, 14 = 60h, 20 = 400h, 21 = 500h",
-  "files": [
-   "15h/nevydana-7n.html"
-  ],
-  "tag": "span"
- },
  "01504c1eb0": {
   "cs": "okraj archu s počítacím číslem",
   "de": "Bogenrand mit Zählnummer",
@@ -30672,5 +30662,27 @@
    "15h/posta.html"
   ],
   "tag": "span"
+ },
+ "8e9b8cc8eb": {
+  "cs": "katalogová čísla POFIS známek ve frankatuře (N = nevydaná, B = zoubkování B): 6N = 10h nevydaná, 7N = 15h nevydaná, 4B = 5h modrozelená, 8 = 20h modrozelená, 10 = 25h modrá, 13B = 30h fialová, 14 = 40h oranžová, 20 = 100h hnědá, 21 = 120h šedá",
+  "de": "POFIS-Katalognummern der Marken in der Frankatur (N = nicht verausgabt, B = Zähnung B): 6N = 10h nicht verausgabt, 7N = 15h nicht verausgabt, 4B = 5h blaugrün, 8 = 20h blaugrün, 10 = 25h blau, 13B = 30h violett, 14 = 40h orange, 20 = 100h braun, 21 = 120h grau",
+  "en": "POFIS catalogue numbers of the stamps in the franking (N = unissued, B = perforation B): 6N = unissued 10h, 7N = unissued 15h, 4B = 5h blue-green, 8 = 20h blue-green, 10 = 25h blue, 13B = 30h violet, 14 = 40h orange, 20 = 100h brown, 21 = 120h grey",
+  "es": "números del catálogo POFIS de los sellos del franqueo (N = no emitido, B = dentado B): 6N = 10h no emitido, 7N = 15h no emitido, 4B = 5h verde azulado, 8 = 20h verde azulado, 10 = 25h azul, 13B = 30h violeta, 14 = 40h naranja, 20 = 100h marrón, 21 = 120h gris",
+  "fr": "numéros du catalogue POFIS des timbres de l’affranchissement (N = non émis, B = dentelure B) : 6N = 10h non émis, 7N = 15h non émis, 4B = 5h vert-bleu, 8 = 20h vert-bleu, 10 = 25h bleu, 13B = 30h violet, 14 = 40h orange, 20 = 100h brun, 21 = 120h gris",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "968beba698": {
+  "cs": "ČVC + SRP + ŘÍJ 1920",
+  "en": "JUL + AUG + OCT 1920",
+  "de": "JUL + AUG + OKT 1920",
+  "fr": "JUIL + AOÛT + OCT 1920",
+  "es": "JUL + AGO + OCT 1920",
+  "files": [
+   "15h/statistiky.html"
+  ],
+  "tag": "month"
  }
 }
