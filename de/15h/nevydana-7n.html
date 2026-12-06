@@ -391,8 +391,8 @@
 <script>
 (function(){
   function sync(){
-    var l = document.body.classList.contains('lang-en') ? 'en' : 'cs';
-    var src = 'assets/cancel_map.html?only=IMP&lang=' + l;
+    var l = "de";
+    var src = '../../15h/assets/cancel_map.html?only=IMP&lang=' + l;
     var f = document.getElementById('cancelMapFrame');
     var a = document.getElementById('cancelMapFull');
     if (f && f.getAttribute('src') !== src) f.setAttribute('src', src);

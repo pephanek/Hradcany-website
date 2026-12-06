@@ -196,9 +196,9 @@ def mapa_js(s,page,lang):
     srcdir=os.path.dirname(page) or '.'
     target=os.path.normpath(os.path.join(srcdir,'assets/cancel_map.html')).replace('\\','/')
     rel=os.path.relpath(target,outdir).replace('\\','/')
-    b="var src = 'assets/cancel_map.html?lang=' + l;"
+    b="var src = 'assets/cancel_map.html?"
     assert b in s,'mapa: cesta k cancel_map nenalezena'
-    return s.replace(b,"var src = '%s?lang=' + l;"%rel)
+    return s.replace(b,"var src = '%s?"%rel)
 
 # ------------------------------------------------------------------ stranka
 META=[('<title data-cs="','"',' data-en="'),]
@@ -207,7 +207,7 @@ def build_page(page,lang,cat):
     where='%s [%s]'%(page,lang)
     s=src
     if page=='15h/komparator.html': s=komparator_js(s,lang,cat)
-    if page=='15h/mapa.html':       s=mapa_js(s,page,lang)
+    if page in ('15h/mapa.html','15h/nevydana-7n.html'): s=mapa_js(s,page,lang)
     s=swap_pairs(s,lang,cat,where)
     # jazykove verze PDF (az po prekladu, aby odkazy v prelozenych odstavcich odpovidaly katalogu): assets/downloads/<name>.pdf -> <name>-<lang>.pdf, pokud existuje
     if lang!='cs':
