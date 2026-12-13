@@ -24855,17 +24855,6 @@
   ],
   "tag": "span"
  },
- "d14e13cf67": {
-  "cs": "Každou <strong>středu od 15:30</strong>",
-  "en": "Every <strong>Wednesday from 15:30</strong>",
-  "de": "Jeden <strong>Mittwoch ab 15:30</strong>",
-  "fr": "Chaque <strong>mercredi à partir de 15 h 30</strong>",
-  "es": "Cada <strong>miércoles desde las 15:30</strong>",
-  "files": [
-   "odkazy.html"
-  ],
-  "tag": "span"
- },
  "1c44f3202b": {
   "cs": "– měsíčník, nejstarší český filatelistický časopis",
   "en": "– monthly, the oldest Czech philatelic journal",
@@ -24894,6 +24883,17 @@
   "de": "– Gesellschaft der Sammler tschechoslowakischer Buchdruckmarken beim SČF",
   "fr": "– Société des collectionneurs de timbres typographiques tchécoslovaques (au sein de l’Union des philatélistes tchèques)",
   "es": "– Sociedad de Coleccionistas de Sellos Tipográficos Checoslovacos (dentro de la Unión de Filatelistas Checos)",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "7da5cc960c": {
+  "cs": "Každou <strong>středu od 15:00 do 17:00</strong> (mimo červenec a srpen)",
+  "en": "Every <strong>Wednesday from 15:00 to 17:00</strong> (except July and August)",
+  "de": "Jeden <strong>Mittwoch von 15:00 bis 17:00</strong> (außer Juli und August)",
+  "fr": "Chaque <strong>mercredi de 15 h à 17 h</strong> (sauf juillet et août)",
+  "es": "Cada <strong>miércoles de 15:00 a 17:00</strong> (excepto julio y agosto)",
   "files": [
    "odkazy.html"
   ],
