@@ -17526,17 +17526,6 @@
   "es": "campos 1 y 11 / plancha III · dentado A · el 5h dentado C",
   "fr": "champs 1 et 11 / planche III · dentelure A · le 5h dentelure C"
  },
- "ce57b6a401": {
-  "cs": "Každou <strong>středu od 15:30</strong> a každou <strong>neděli od 7:30</strong>",
-  "de": "Jeden <strong>Mittwoch ab 15:30</strong> und jeden <strong>Sonntag ab 7:30</strong>",
-  "en": "Every <strong>Wednesday from 15:30</strong> and every <strong>Sunday from 7:30</strong>",
-  "es": "Todos los <strong>miércoles desde las 15:30</strong> y todos los <strong>domingos desde las 7:30</strong>",
-  "files": [
-   "odkazy.html"
-  ],
-  "fr": "Chaque <strong>mercredi à partir de 15h30</strong> et chaque <strong>dimanche à partir de 7h30</strong>",
-  "tag": "span"
- },
  "ce6eba30b3": {
   "cs": "černošedá",
   "de": "schwarzgrau",
@@ -24641,6 +24630,259 @@
   "de": "– Shop mit Hradčany nach Zähnung geordnet, Sammlungsverzeichnis nach Feldern der Druckplatten",
   "fr": "– boutique de Hradčany classés par dentelure, registre de collection par case des planches",
   "es": "– tienda de Hradčany ordenados por dentado, registro de la colección por casilla de plancha",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "d340a87e79": {
+  "cs": "– web o knihtiskových emisích ČSR, česky i anglicky",
+  "en": "– site on the letterpress issues of Czechoslovakia, in Czech and English",
+  "de": "– Website zu den Buchdruckausgaben der ČSR, tschechisch und englisch",
+  "fr": "– site sur les émissions typographiques de la Tchécoslovaquie, en tchèque et en anglais",
+  "es": "– sitio sobre las emisiones tipográficas de Checoslovaquia, en checo e inglés",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "183b81b135": {
+  "cs": "– online katalog známek ČSR s katalogovými cenami",
+  "en": "– online catalogue of Czechoslovak stamps with catalogue prices",
+  "de": "– Online-Katalog der ČSR-Briefmarken mit Katalogpreisen",
+  "fr": "– catalogue en ligne des timbres tchécoslovaques avec cotes",
+  "es": "– catálogo en línea de sellos checoslovacos con precios de catálogo",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "df0ea0aeda": {
+  "cs": "– Svaz českých filatelistů",
+  "en": "– Union of Czech Philatelists",
+  "de": "– Verband der tschechischen Philatelisten",
+  "fr": "– Union des philatélistes tchèques",
+  "es": "– Unión de Filatelistas Checos",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "b226353293": {
+  "cs": "– portál pro filatelisty: katalogy, knihovna, inzerce",
+  "en": "– portal for philatelists: catalogues, library, classified ads",
+  "de": "– Portal für Philatelisten: Kataloge, Bibliothek, Kleinanzeigen",
+  "fr": "– portail pour philatélistes : catalogues, bibliothèque, petites annonces",
+  "es": "– portal para filatelistas: catálogos, biblioteca, anuncios",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "33969dfb28": {
+  "cs": "– diskusní fórum sběratelů",
+  "en": "– collectors’ discussion forum",
+  "de": "– Diskussionsforum für Sammler",
+  "fr": "– forum de discussion des collectionneurs",
+  "es": "– foro de discusión de coleccionistas",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "a13f87bd90": {
+  "cs": "– e-shop a online aukce, Praha",
+  "en": "– e-shop and online auctions, Prague",
+  "de": "– E-Shop und Online-Auktionen, Prag",
+  "fr": "– boutique en ligne et enchères en ligne, Prague",
+  "es": "– tienda en línea y subastas en línea, Praga",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "6ce0da33d0": {
+  "cs": "– Aukce Jiří Majer, písemné a online aukce",
+  "en": "– Aukce Jiří Majer, mail-bid and online auctions",
+  "de": "– Aukce Jiří Majer, schriftliche und Online-Auktionen",
+  "fr": "– Aukce Jiří Majer, ventes sur offres et enchères en ligne",
+  "es": "– Aukce Jiří Majer, subastas por correo y en línea",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "a4ab3e81cc": {
+  "cs": "– aukce, prodej a ocenění známek",
+  "en": "– auctions, sales and valuation of stamps",
+  "de": "– Auktionen, Verkauf und Bewertung von Briefmarken",
+  "fr": "– enchères, vente et expertise de timbres",
+  "es": "– subastas, venta y tasación de sellos",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "efc373bbc9": {
+  "cs": "– e-shop a výkup známek, ČSR, ČR a SR",
+  "en": "– e-shop and stamp buying, Czechoslovakia, Czech Republic and Slovakia",
+  "de": "– E-Shop und Ankauf von Briefmarken, ČSR, Tschechien und Slowakei",
+  "fr": "– boutique en ligne et achat de timbres, Tchécoslovaquie, Tchéquie et Slovaquie",
+  "es": "– tienda en línea y compra de sellos, Checoslovaquia, Chequia y Eslovaquia",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "726608a0c2": {
+  "cs": "– aukční dům, online i sálové aukce",
+  "en": "– auction house, online and floor auctions",
+  "de": "– Auktionshaus, Online- und Saalauktionen",
+  "fr": "– maison de ventes, enchères en ligne et en salle",
+  "es": "– casa de subastas, subastas en línea y en sala",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "f00a860f80": {
+  "cs": "– Roman Valenta, obchod a aukce známek",
+  "en": "– Roman Valenta, stamp shop and auctions",
+  "de": "– Roman Valenta, Briefmarkenhandel und Auktionen",
+  "fr": "– Roman Valenta, négoce et enchères de timbres",
+  "es": "– Roman Valenta, comercio y subastas de sellos",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "ff52587949": {
+  "cs": "– e-shop se známkami a sběratelskými potřebami",
+  "en": "– e-shop with stamps and collecting supplies",
+  "de": "– E-Shop mit Briefmarken und Sammlerbedarf",
+  "fr": "– boutique en ligne de timbres et de matériel pour collectionneurs",
+  "es": "– tienda en línea de sellos y material para coleccionistas",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "2332dcf776": {
+  "cs": "– obecný aukční a bazarový portál",
+  "en": "– general auction and marketplace portal",
+  "de": "– allgemeines Auktions- und Kleinanzeigenportal",
+  "fr": "– portail généraliste d’enchères et de petites annonces",
+  "es": "– portal general de subastas y compraventa",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "a8d9d9ab99": {
+  "cs": "– nabídkové aukce s vyvolávací cenou 100/300/500 Kč",
+  "en": "– mail-bid auctions with starting prices of 100/300/500 CZK",
+  "de": "– Angebotsauktionen mit Ausrufpreisen von 100/300/500 CZK",
+  "fr": "– ventes sur offres à prix de départ 100/300/500 CZK",
+  "es": "– subastas por ofertas con precios de salida de 100/300/500 CZK",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "5551c10659": {
+  "cs": "– online aukce a obchod, specializace ČSR",
+  "en": "– online auctions and shop, specialising in Czechoslovakia",
+  "de": "– Online-Auktionen und Shop, Spezialgebiet ČSR",
+  "fr": "– enchères en ligne et boutique, spécialité Tchécoslovaquie",
+  "es": "– subastas en línea y tienda, especialidad Checoslovaquia",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "3b328d4b31": {
+  "cs": "– prodej, výkup a aukce známek a mincí",
+  "en": "– sales, buying and auctions of stamps and coins",
+  "de": "– Verkauf, Ankauf und Auktionen von Briefmarken und Münzen",
+  "fr": "– vente, achat et enchères de timbres et de monnaies",
+  "es": "– venta, compra y subastas de sellos y monedas",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "9ff1b51e04": {
+  "cs": "– Czechoslovak Philatelic Society of Great Britain",
+  "en": "– Czechoslovak Philatelic Society of Great Britain",
+  "de": "– Czechoslovak Philatelic Society of Great Britain",
+  "fr": "– Czechoslovak Philatelic Society of Great Britain",
+  "es": "– Czechoslovak Philatelic Society of Great Britain",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "775647a532": {
+  "cs": "– německá pracovní skupina sběratelů ČSR (BDPh)",
+  "en": "– German study group of Czechoslovakia collectors (BDPh)",
+  "de": "– Arbeitsgemeinschaft Tschechoslowakei im BDPh",
+  "fr": "– groupe d’étude allemand des collectionneurs de Tchécoslovaquie (BDPh)",
+  "es": "– grupo de estudio alemán de coleccionistas de Checoslovaquia (BDPh)",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "bac167d752": {
+  "cs": "v Kulturním domě barikádníků, Saratovská 20, 100&nbsp;00 Praha 10.",
+  "en": "at the Kulturní dům barikádníků, Saratovská 20, 100&nbsp;00 Praha 10.",
+  "de": "im Kulturní dům barikádníků, Saratovská 20, 100&nbsp;00 Praha 10.",
+  "fr": "au Kulturní dům barikádníků, Saratovská 20, 100&nbsp;00 Praha 10.",
+  "es": "en el Kulturní dům barikádníků, Saratovská 20, 100&nbsp;00 Praha 10.",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "fb33037018": {
+  "cs": "Více informací: <a href=\"https://www.kf0010.cz/burzy-kf-00-10-kotva/\">Burzy KF 00-10 Kotva</a>.",
+  "en": "More information: <a href=\"https://www.kf0010.cz/burzy-kf-00-10-kotva/\">Burzy KF 00-10 Kotva</a>.",
+  "de": "Weitere Informationen: <a href=\"https://www.kf0010.cz/burzy-kf-00-10-kotva/\">Burzy KF 00-10 Kotva</a>.",
+  "fr": "Plus d’informations : <a href=\"https://www.kf0010.cz/burzy-kf-00-10-kotva/\">Burzy KF 00-10 Kotva</a>.",
+  "es": "Más información: <a href=\"https://www.kf0010.cz/burzy-kf-00-10-kotva/\">Burzy KF 00-10 Kotva</a>.",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "d14e13cf67": {
+  "cs": "Každou <strong>středu od 15:30</strong>",
+  "en": "Every <strong>Wednesday from 15:30</strong>",
+  "de": "Jeden <strong>Mittwoch ab 15:30</strong>",
+  "fr": "Chaque <strong>mercredi à partir de 15 h 30</strong>",
+  "es": "Cada <strong>miércoles desde las 15:30</strong>",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "1c44f3202b": {
+  "cs": "– měsíčník, nejstarší český filatelistický časopis",
+  "en": "– monthly, the oldest Czech philatelic journal",
+  "de": "– Monatszeitschrift, die älteste tschechische philatelistische Zeitschrift",
+  "fr": "– mensuel, la plus ancienne revue philatélique tchèque",
+  "es": "– mensual, la revista filatélica checa más antigua",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
+ },
+ "680274447e": {
+  "cs": "– odborný časopis pro filatelii a numismatiku",
+  "en": "– specialist journal for philately and numismatics",
+  "de": "– Fachzeitschrift für Philatelie und Numismatik",
+  "fr": "– revue spécialisée de philatélie et de numismatique",
+  "es": "– revista especializada en filatelia y numismática",
   "files": [
    "odkazy.html"
   ],
