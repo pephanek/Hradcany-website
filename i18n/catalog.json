@@ -24634,5 +24634,16 @@
    "15h/nevydana-7n.html"
   ],
   "tag": "span"
+ },
+ "bf07add723": {
+  "cs": "– obchod s Hradčany členěnými podle zoubkování, evidence sbírky po polích tiskových desek",
+  "en": "– shop with Hradčany sorted by perforation, collection register by printing-plate field",
+  "de": "– Shop mit Hradčany nach Zähnung geordnet, Sammlungsverzeichnis nach Feldern der Druckplatten",
+  "fr": "– boutique de Hradčany classés par dentelure, registre de collection par case des planches",
+  "es": "– tienda de Hradčany ordenados por dentado, registro de la colección por casilla de plancha",
+  "files": [
+   "odkazy.html"
+  ],
+  "tag": "span"
  }
 }
