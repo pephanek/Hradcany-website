@@ -25052,5 +25052,511 @@
    "novinky.html"
   ],
   "tag": "span"
+ },
+ "01b4a2068d": {
+  "cs": "Střed obrazu",
+  "de": "Mitte des Bildes",
+  "en": "Centre of the picture",
+  "es": "Centro de la imagen",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Centre de l’image",
+  "tag": "span"
+ },
+ "03d9ce0504": {
+  "cs": "Schéma obrazu známky 15h s místy světlin",
+  "de": "Schema des Markenbildes der 15h mit den Stellen der Lichtstellen",
+  "en": "Diagram of the 15h stamp design with the places of white spots",
+  "es": "Esquema del diseño del sello de 15h con los lugares de las claras",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Schéma du dessin du timbre de 15h avec les emplacements des éclaircies",
+  "tag": "alt"
+ },
+ "0d6ebd80a2": {
+  "cs": "Vývojová řada — od kusu bez světliny po největší",
+  "de": "Entwicklungsreihe — vom Stück ohne Lichtstelle bis zur größten",
+  "en": "Development series — from a copy without the white spot to the largest",
+  "es": "Serie de evolución — del ejemplar sin clara a la mayor",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Série d’évolution — de l’exemplaire sans éclaircie à la plus grande",
+  "tag": "span"
+ },
+ "12a95eaa1c": {
+  "cs": "světlina doložena, zatím bez zakreslení",
+  "de": "Lichtstelle belegt, noch nicht eingezeichnet",
+  "en": "white spot documented, not yet marked",
+  "es": "clara documentada, aún sin marcar",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "éclaircie attestée, pas encore reportée",
+  "tag": "span"
+ },
+ "14c466e65c": {
+  "cs": "Kusů se světlinou",
+  "de": "Stücke mit Lichtstelle",
+  "en": "Copies with the white spot",
+  "es": "Ejemplares con la clara",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Exemplaires avec l’éclaircie",
+  "tag": "span"
+ },
+ "1ef5052e3c": {
+  "cs": "srovnávacích kusů téhož pole",
+  "de": "Vergleichsstücke desselben Feldes",
+  "en": "comparison copies of the same field",
+  "es": "ejemplares de comparación de la misma posición",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "exemplaires de comparaison de la même position",
+  "tag": "span"
+ },
+ "2d29366bf4": {
+  "cs": "Bez světliny",
+  "de": "Ohne Lichtstelle",
+  "en": "No white spot",
+  "es": "Sin clara",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Sans éclaircie",
+  "tag": "span"
+ },
+ "2e844fcc96": {
+  "cs": "Pravý ornamentální pás, u konce nápisu SLOVENSKÁ",
+  "de": "Rechte Ornamentleiste, am Ende der Inschrift SLOVENSKÁ",
+  "en": "Right ornamental border, by the end of the inscription SLOVENSKÁ",
+  "es": "Banda ornamental derecha, junto al final de la inscripción SLOVENSKÁ",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Bande ornementale droite, à la fin de l’inscription SLOVENSKÁ",
+  "tag": "span"
+ },
+ "35c0e16200": {
+  "cs": "Příčina zůstává na desce, a proto se světlina opakuje arch za archem na tomtéž známkovém poli. Během tisku se ale mění. Kusy téhož pole tak lze seřadit od zdravého tisku po největší světlinu. Tisk emise podrobně popisuje stránka <a href=\"knihtisk.html\">Knihtisk</a>, ostatní vady tisku stránka <a href=\"vyrobni-vady.html\">Výrobní vady</a>.",
+  "de": "Die Ursache bleibt auf der Platte, deshalb wiederholt sich die Lichtstelle Bogen für Bogen auf demselben Markenfeld. Während des Drucks verändert sie sich jedoch. Stücke desselben Feldes lassen sich so vom einwandfreien Druck bis zur größten Lichtstelle ordnen. Den Druck der Ausgabe beschreibt ausführlich die Seite <a href=\"knihtisk.html\">Buchdruck</a>, die übrigen Druckfehler die Seite <a href=\"vyrobni-vady.html\">Herstellungsfehler</a>.",
+  "en": "The cause stays on the plate, so the white spot repeats sheet after sheet on the same stamp field. During printing, however, it changes. Copies of one field can therefore be arranged from a healthy print to the largest white spot. The printing of the issue is described in detail on the <a href=\"knihtisk.html\">Letterpress</a> page, other print flaws on the <a href=\"vyrobni-vady.html\">Production flaws</a> page.",
+  "es": "La causa permanece en la plancha, por lo que la clara se repite pliego tras pliego en la misma posición. Durante la tirada, sin embargo, cambia. Los ejemplares de una misma posición pueden así ordenarse desde la impresión sana hasta la mayor clara. La impresión de la emisión se describe en detalle en la página <a href=\"knihtisk.html\">Tipografía</a>, los demás defectos de impresión en la página <a href=\"vyrobni-vady.html\">Defectos de fabricación</a>.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "La cause reste sur la planche ; l’éclaircie se répète donc feuille après feuille sur la même position. Elle évolue toutefois au cours du tirage. Les exemplaires d’une même position peuvent ainsi être classés de l’impression saine à la plus grande éclaircie. L’impression de l’émission est décrite en détail sur la page <a href=\"knihtisk.html\">Typographie</a>, les autres défauts d’impression sur la page <a href=\"vyrobni-vady.html\">Défauts de fabrication</a>.",
+  "tag": "span"
+ },
+ "3616348489": {
+  "cs": "plocha",
+  "de": "Fläche",
+  "en": "area",
+  "es": "superficie",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "surface",
+  "tag": "span"
+ },
+ "3908daeb6a": {
+  "cs": "Doloženo, zatím bez zakreslení: ZP 7, 19, 23, 28, 41, 62, 63, 72, 81 a 95.",
+  "de": "Belegt, noch nicht eingezeichnet: Felder 7, 19, 23, 28, 41, 62, 63, 72, 81 und 95.",
+  "en": "Documented, not yet marked: fields 7, 19, 23, 28, 41, 62, 63, 72, 81 and 95.",
+  "es": "Documentadas, aún sin marcar: posiciones 7, 19, 23, 28, 41, 62, 63, 72, 81 y 95.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Attestées, pas encore reportées : positions 7, 19, 23, 28, 41, 62, 63, 72, 81 et 95.",
+  "tag": "span"
+ },
+ "3ac6dac2e7": {
+  "cs": "větší",
+  "de": "größer",
+  "en": "larger",
+  "es": "mayor",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "plus grande",
+  "tag": "span"
+ },
+ "3f7775924f": {
+  "cs": "vybrané pole",
+  "de": "gewähltes Feld",
+  "en": "selected field",
+  "es": "posición elegida",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "position choisie",
+  "tag": "span"
+ },
+ "45fbf39b3e": {
+  "cs": "<strong>15h</strong> — Nová stránka <a href=\"15h/svetliny.html\">Světliny</a>: jak světlina při tisku vzniká, schéma známky s místy světlin na 26 polích desky I a vývojové řady od kusu bez světliny po největší doložený rozsah, seřazené podle plochy světliny. Stránka je nově i samostatnou položkou menu.",
+  "de": "<strong>15h</strong> — Neue Seite <a href=\"15h/svetliny.html\">Lichtstellen</a>: wie eine Lichtstelle beim Druck entsteht, ein Schema der Marke mit den Stellen der Lichtstellen auf 26 Feldern der Platte I und Entwicklungsreihen vom Stück ohne Lichtstelle bis zum größten belegten Ausmaß, geordnet nach der Fläche der Lichtstelle. Die Seite ist jetzt auch ein eigener Menüpunkt.",
+  "en": "<strong>15h</strong> — A new page, <a href=\"15h/svetliny.html\">White spots</a>: how a white spot arises in printing, a diagram of the stamp with the places of white spots on 26 fields of plate I, and development series from a copy without the white spot to the largest documented extent, ordered by the area of the spot. The page is now also a separate menu item.",
+  "es": "<strong>15h</strong> — Nueva página <a href=\"15h/svetliny.html\">Claras</a>: cómo surge una clara en la impresión, un esquema del sello con los lugares de las claras en 26 posiciones de la plancha I y series de evolución desde el ejemplar sin clara hasta la mayor extensión documentada, ordenadas según la superficie de la clara. La página es ahora también un apartado propio del menú.",
+  "files": [
+   "novinky.html"
+  ],
+  "fr": "<strong>15h</strong> — Nouvelle page <a href=\"15h/svetliny.html\">Éclaircies</a> : comment une éclaircie naît à l’impression, un schéma du timbre avec les emplacements des éclaircies sur 26 positions de la planche I et des séries d’évolution, de l’exemplaire sans éclaircie à la plus grande étendue attestée, classées selon la surface de l’éclaircie. La page est désormais aussi une rubrique à part du menu.",
+  "tag": "span"
+ },
+ "4a57117f26": {
+  "cs": "Kde na známce světliny jsou",
+  "de": "Wo auf der Marke die Lichtstellen liegen",
+  "en": "Where on the stamp the white spots are",
+  "es": "Dónde están las claras en el sello",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Où se trouvent les éclaircies sur le timbre",
+  "tag": "span"
+ },
+ "4c49a0bda0": {
+  "cs": "menší",
+  "de": "kleiner",
+  "en": "smaller",
+  "es": "menor",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "plus petite",
+  "tag": "span"
+ },
+ "4d2b25adf3": {
+  "cs": "Levá strana obrazu, dole",
+  "de": "Linke Seite des Bildes, unten",
+  "en": "Left side of the picture, lower part",
+  "es": "Lado izquierdo de la imagen, abajo",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Côté gauche de l’image, en bas",
+  "tag": "span"
+ },
+ "4e6304aee4": {
+  "cs": "Levý ornamentální pás, nahoře",
+  "de": "Linke Ornamentleiste, oben",
+  "en": "Left ornamental border, upper part",
+  "es": "Banda ornamental izquierda, arriba",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Bande ornementale gauche, en haut",
+  "tag": "span"
+ },
+ "51c5051c4d": {
+  "cs": "Pravý okraj, vedle konce nápisu SLOVENSKÁ",
+  "de": "Rechter Rand, neben dem Ende der Inschrift SLOVENSKÁ",
+  "en": "Right edge, beside the end of the inscription SLOVENSKÁ",
+  "es": "Borde derecho, junto al final de la inscripción SLOVENSKÁ",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Bord droit, à côté de la fin de l’inscription SLOVENSKÁ",
+  "tag": "span"
+ },
+ "5425a3b61b": {
+  "cs": "obrazu známky",
+  "de": "des Markenbildes",
+  "en": "of the stamp design",
+  "es": "del diseño del sello",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "du dessin du timbre",
+  "tag": "span"
+ },
+ "6442c960a3": {
+  "cs": "Stupeň",
+  "de": "Stufe",
+  "en": "Step",
+  "es": "Grado",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Stade",
+  "tag": "span"
+ },
+ "679ff15efb": {
+  "cs": "světlina zakreslena ve schématu",
+  "de": "Lichtstelle im Schema eingezeichnet",
+  "en": "white spot marked in the diagram",
+  "es": "clara marcada en el esquema",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "éclaircie reportée sur le schéma",
+  "tag": "span"
+ },
+ "68d9bfa418": {
+  "cs": "Levý horní roh rámu",
+  "de": "Linke obere Rahmenecke",
+  "en": "Top-left corner of the frame",
+  "es": "Ángulo superior izquierdo del marco",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Angle supérieur gauche du cadre",
+  "tag": "span"
+ },
+ "6b0e06895b": {
+  "cs": "Jak světlina vzniká",
+  "de": "Wie eine Lichtstelle entsteht",
+  "en": "How a white spot arises",
+  "es": "Cómo surge una clara",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Comment naît une éclaircie",
+  "tag": "span"
+ },
+ "811f5173c8": {
+  "cs": "Na desce II je světlina doložena na polích 52 a 81, na každém jedním kusem.",
+  "de": "Auf Platte II ist eine Lichtstelle auf den Feldern 52 und 81 belegt, jeweils durch ein Stück.",
+  "en": "On plate II a white spot is documented on fields 52 and 81, by one copy each.",
+  "es": "En la plancha II hay una clara documentada en las posiciones 52 y 81, con un ejemplar en cada una.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Sur la planche II, une éclaircie est attestée sur les positions 52 et 81, par un exemplaire chacune.",
+  "tag": "span"
+ },
+ "83d7723a48": {
+  "cs": "ve vývojové řadě",
+  "de": "in der Entwicklungsreihe",
+  "en": "in the development series",
+  "es": "en la serie de evolución",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "dans la série d’évolution",
+  "tag": "span"
+ },
+ "86c1954588": {
+  "cs": "Na desce I je světlina doložena na 26 polích, celkem na 91 kusech.",
+  "de": "Auf Platte I ist eine Lichtstelle auf 26 Feldern belegt, insgesamt auf 91 Stücken.",
+  "en": "On plate I a white spot is documented on 26 fields, 91 copies in all.",
+  "es": "En la plancha I hay una clara documentada en 26 posiciones, 91 ejemplares en total.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Sur la planche I, une éclaircie est attestée sur 26 positions, soit 91 exemplaires au total.",
+  "tag": "span"
+ },
+ "8e7cb93ba2": {
+  "cs": "Ukázat měřenou plochu obrysem",
+  "de": "Gemessene Fläche umranden",
+  "en": "Outline the measured area",
+  "es": "Contornear la superficie medida",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Entourer la surface mesurée",
+  "tag": "span"
+ },
+ "93563a001f": {
+  "cs": "Levý ornamentální pás, u začátku nápisu ČESKO",
+  "de": "Linke Ornamentleiste, am Anfang der Inschrift ČESKO",
+  "en": "Left ornamental border, by the start of the inscription ČESKO",
+  "es": "Banda ornamental izquierda, junto al inicio de la inscripción ČESKO",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Bande ornementale gauche, au début de l’inscription ČESKO",
+  "tag": "span"
+ },
+ "97c156472d": {
+  "cs": "srovnávací kus",
+  "de": "Vergleichsstück",
+  "en": "comparison copy",
+  "es": "ejemplar de comparación",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "exemplaire de comparaison",
+  "tag": "span"
+ },
+ "99b33955d7": {
+  "cs": "Světlina je slabá, pod prahem měření.",
+  "de": "Die Lichtstelle ist schwach, unter der Messschwelle.",
+  "en": "The white spot is faint, below the measuring threshold.",
+  "es": "La clara es débil, por debajo del umbral de medida.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "L’éclaircie est faible, sous le seuil de mesure.",
+  "tag": "span"
+ },
+ "a0589ae323": {
+  "cs": "Na desce V je světlina doložena na poli 20, v pravém dolním rohu rámu. Vývojovou řadu sedmnácti kusů popisuje článek <a href=\"clanky/15h-svetlina-20-5.html\">15h — světlina na 20/V</a>.",
+  "de": "Auf Platte V ist eine Lichtstelle auf Feld 20 belegt, in der rechten unteren Rahmenecke. Die Entwicklungsreihe von siebzehn Stücken beschreibt der Artikel <a href=\"clanky/15h-svetlina-20-5.html\">15h — Lichtstelle auf 20/V</a>.",
+  "en": "On plate V a white spot is documented on field 20, at the bottom-right corner of the frame. The development series of seventeen copies is described in the article <a href=\"clanky/15h-svetlina-20-5.html\">15h — a white spot at 20/V</a>.",
+  "es": "En la plancha V hay una clara documentada en la posición 20, en el ángulo inferior derecho del marco. La serie de evolución de diecisiete ejemplares se describe en el artículo <a href=\"clanky/15h-svetlina-20-5.html\">15h — clara en 20/V</a>.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Sur la planche V, une éclaircie est attestée sur la position 20, à l’angle inférieur droit du cadre. La série d’évolution de dix-sept exemplaires est décrite dans l’article <a href=\"clanky/15h-svetlina-20-5.html\">15h — éclaircie sur 20/V</a>.",
+  "tag": "span"
+ },
+ "a06bb38496": {
+  "cs": "Pod koncem nápisu SLOVENSKÁ",
+  "de": "Unter dem Ende der Inschrift SLOVENSKÁ",
+  "en": "Below the end of the inscription SLOVENSKÁ",
+  "es": "Bajo el final de la inscripción SLOVENSKÁ",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Sous la fin de l’inscription SLOVENSKÁ",
+  "tag": "span"
+ },
+ "a2635dec70": {
+  "cs": "Světlina je místo, kde je tisk zeslabený nebo úplně chybí. Není to stálá desková vada: vzniká během tisku, mění se a obvykle se zvětšuje. Vždy ale sedí na stejném místě téhož známkového pole. Stránka ukazuje, kde na známce se světliny vyskytují, na kterých polích jsou doloženy a jak se vyvíjely.",
+  "de": "Eine Lichtstelle ist eine Stelle, an der der Druck abgeschwächt ist oder ganz fehlt. Sie ist kein konstanter Plattenfehler: Sie entsteht während des Drucks, verändert sich und wird meist größer. Sie sitzt aber immer an derselben Stelle desselben Markenfeldes. Diese Seite zeigt, wo auf der Marke Lichtstellen vorkommen, auf welchen Feldern sie belegt sind und wie sie sich entwickelt haben.",
+  "en": "A white spot is a place where the print is weakened or missing altogether. It is not a constant plate flaw: it arises during printing, changes and usually grows. Yet it always sits in the same place of the same stamp field. This page shows where on the stamp white spots occur, on which fields they are documented and how they developed.",
+  "es": "Una clara es un lugar donde la impresión está debilitada o falta por completo. No es un defecto de plancha constante: surge durante la tirada, cambia y normalmente aumenta. Sin embargo, siempre se encuentra en el mismo lugar de la misma posición. Esta página muestra dónde aparecen las claras en el sello, en qué posiciones están documentadas y cómo evolucionaron.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Une éclaircie est un endroit où l’impression est affaiblie ou manque complètement. Ce n’est pas un défaut de planche constant : elle apparaît pendant le tirage, évolue et, le plus souvent, s’agrandit. Elle se trouve pourtant toujours au même endroit de la même position. Cette page montre où les éclaircies se situent sur le timbre, sur quelles positions elles sont attestées et comment elles ont évolué.",
+  "tag": "span"
+ },
+ "a746fe9259": {
+  "cs": "Pravá dolní část obrazu",
+  "de": "Rechter unterer Teil des Bildes",
+  "en": "Lower right part of the picture",
+  "es": "Parte inferior derecha de la imagen",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Partie inférieure droite de l’image",
+  "tag": "span"
+ },
+ "ab3a1e9d8f": {
+  "cs": "Levý horní roh, ornament vedle nápisu POŠTA",
+  "de": "Linke obere Ecke, Ornament neben der Inschrift POŠTA",
+  "en": "Top-left corner, the ornament beside the inscription POŠTA",
+  "es": "Ángulo superior izquierdo, ornamento junto a la inscripción POŠTA",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Angle supérieur gauche, ornement à côté de l’inscription POŠTA",
+  "tag": "span"
+ },
+ "acc0807676": {
+  "cs": "Hradčany se tiskly knihtiskem: barvu nese vyvýšená kresba tiskové formy a přítlak ji přenese na papír. O výsledku rozhoduje nabarvení formy. Dostane-li se na některé místo barvy málo — protože je zanesené zaschlou barvou nebo je kresba v tom místě poškozená — otisk zeslábne, nebo chybí úplně.",
+  "de": "Die Hradschin-Marken wurden im Buchdruck gedruckt: Das erhabene Bild der Druckform trägt die Farbe, und der Anpressdruck überträgt sie auf das Papier. Über das Ergebnis entscheidet das Einfärben der Form. Erhält eine Stelle zu wenig Farbe — weil sie mit eingetrockneter Farbe zugesetzt oder das Bild dort beschädigt ist —, wird der Abdruck schwächer oder fehlt ganz.",
+  "en": "The Hradčany stamps were printed by letterpress: the raised design of the forme carries the ink and the impression transfers it to the paper. The inking of the forme decides the outcome. If a place receives too little ink — because it is clogged with dried ink or the design is damaged there — the print weakens or is missing altogether.",
+  "es": "Los Hradčany se imprimieron en tipografía: el dibujo en relieve de la forma lleva la tinta y la presión la transfiere al papel. El entintado de la forma decide el resultado. Si un lugar recibe poca tinta — porque está obstruido con tinta seca o el dibujo está dañado allí —, la impresión se debilita o falta por completo.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Les Hradčany ont été imprimés en typographie : le dessin en relief de la forme porte l’encre et la pression la transfère sur le papier. C’est l’encrage de la forme qui décide du résultat. Si un endroit reçoit trop peu d’encre — parce qu’il est encrassé d’encre séchée ou que le dessin y est endommagé — l’impression s’affaiblit ou manque complètement.",
+  "tag": "span"
+ },
+ "aeff4d2f7b": {
+  "cs": "Levá strana obrazu",
+  "de": "Linke Seite des Bildes",
+  "en": "Left side of the picture",
+  "es": "Lado izquierdo de la imagen",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Côté gauche de l’image",
+  "tag": "span"
+ },
+ "bbaff00220": {
+  "cs": "Na této desce zatím není světlina doložena.",
+  "de": "Auf dieser Platte ist bisher keine Lichtstelle belegt.",
+  "en": "No white spot is documented on this plate so far.",
+  "es": "En esta plancha no hay por ahora ninguna clara documentada.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Aucune éclaircie n’est attestée sur cette planche pour l’instant.",
+  "tag": "span"
+ },
+ "bdf1f7956a": {
+  "cs": "Pravá horní část obrazu",
+  "de": "Rechter oberer Teil des Bildes",
+  "en": "Upper right part of the picture",
+  "es": "Parte superior derecha de la imagen",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Partie supérieure droite de l’image",
+  "tag": "span"
+ },
+ "beb2b22a15": {
+  "cs": "Kusy jsou seřazené podle plochy, kterou světlina v obrazu známky zabírá. Do plochy se počítá místo, kde proti zdravému tisku téhož pole chybí víc než třetina barvy. Řada má nejvýše deset stupňů. Pořadí ukazuje velikost, ne čas — časový vývoj doloží až data razítek.",
+  "de": "Die Stücke sind nach der Fläche geordnet, die die Lichtstelle im Markenbild einnimmt. Zur Fläche zählt die Stelle, an der gegenüber einem einwandfreien Druck desselben Feldes mehr als ein Drittel der Farbe fehlt. Eine Reihe hat höchstens zehn Stufen. Die Reihenfolge zeigt die Größe, nicht die Zeit — die zeitliche Entwicklung lässt sich erst anhand der Stempeldaten belegen.",
+  "en": "The copies are ordered by the area the white spot occupies in the stamp design. The area counts the place where more than a third of the ink is missing compared with a healthy print of the same field. A series has at most ten steps. The order shows size, not time — the development in time can only be established from cancellation dates.",
+  "es": "Los ejemplares están ordenados según la superficie que la clara ocupa en el diseño del sello. En la superficie se cuenta el lugar donde falta más de un tercio de la tinta respecto a una impresión sana de la misma posición. Una serie tiene como máximo diez grados. El orden indica el tamaño, no el tiempo — la evolución en el tiempo solo podrá establecerse con las fechas de los matasellos.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Les exemplaires sont classés selon la surface que l’éclaircie occupe dans le dessin du timbre. On compte dans la surface l’endroit où il manque plus d’un tiers de l’encre par rapport à une impression saine de la même position. Une série compte au plus dix stades. L’ordre indique la taille, non le temps — seules les dates des oblitérations permettront d’établir l’évolution dans le temps.",
+  "tag": "span"
+ },
+ "de506e3aaf": {
+  "cs": "pod 0,1 mm²",
+  "de": "unter 0,1 mm²",
+  "en": "under 0.1 mm²",
+  "es": "menos de 0,1 mm²",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "moins de 0,1 mm²",
+  "tag": "span"
+ },
+ "e1305901e9": {
+  "cs": "Tiskový arch — 100 známkových polí",
+  "de": "Der Bogen — 100 Markenfelder",
+  "en": "The sheet — 100 stamp fields",
+  "es": "El pliego — 100 posiciones",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "La feuille — 100 positions",
+  "tag": "span"
+ },
+ "f16d8ca202": {
+  "cs": "Pravý ornamentální pás, v polovině výšky",
+  "de": "Rechte Ornamentleiste, auf halber Höhe",
+  "en": "Right ornamental border, at mid-height",
+  "es": "Banda ornamental derecha, a media altura",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Bande ornementale droite, à mi-hauteur",
+  "tag": "span"
+ },
+ "f62820fb72": {
+  "cs": "Stejné pole, stejný výřez.",
+  "de": "Dasselbe Feld, derselbe Ausschnitt.",
+  "en": "Same field, same detail.",
+  "es": "Misma posición, mismo detalle.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Même position, même détail.",
+  "tag": "span"
+ },
+ "fc85255e2d": {
+  "cs": "Schéma ukazuje obraz známky. Každý bod označuje místo světliny a nese číslo známkového pole. Vedle schématu je arch se sto poli. Vyberte bod ve schématu nebo pole v archu — pod nimi se zobrazí vývojová řada vybraného pole.",
+  "de": "Das Schema zeigt das Markenbild. Jeder Punkt bezeichnet die Stelle einer Lichtstelle und trägt die Nummer des Markenfeldes. Neben dem Schema steht der Bogen mit hundert Feldern. Wählen Sie einen Punkt im Schema oder ein Feld im Bogen — darunter erscheint die Entwicklungsreihe des gewählten Feldes.",
+  "en": "The diagram shows the stamp design. Each dot marks the place of a white spot and carries the number of the stamp field. Next to the diagram is the sheet of one hundred fields. Select a dot in the diagram or a field in the sheet — the development series of the selected field appears below.",
+  "es": "El esquema muestra el diseño del sello. Cada punto marca el lugar de una clara y lleva el número de la posición. Junto al esquema está el pliego de cien posiciones. Elija un punto en el esquema o una posición en el pliego — debajo aparece la serie de evolución de la posición elegida.",
+  "files": [
+   "15h/svetliny.html"
+  ],
+  "fr": "Le schéma montre le dessin du timbre. Chaque point marque l’emplacement d’une éclaircie et porte le numéro de la position. À côté du schéma se trouve la feuille de cent positions. Choisissez un point dans le schéma ou une position dans la feuille — la série d’évolution de la position choisie s’affiche en dessous.",
+  "tag": "span"
  }
 }
