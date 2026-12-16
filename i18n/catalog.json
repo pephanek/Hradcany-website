@@ -25636,17 +25636,6 @@
   "fr": "15h — les rayons du ciel qui disparaissent sur 47/VI",
   "tag": "span"
  },
- "40cae61c91": {
-  "cs": "Na desce VI je světlina doložena na 5 polích, celkem na 33 kusech.",
-  "en": "On plate VI a white spot is documented on 5 fields, 33 copies in all.",
-  "fr": "Sur la planche VI, une éclaircie est attestée sur 5 positions, soit 33 exemplaires au total.",
-  "de": "Auf Platte VI ist eine Lichtstelle auf 5 Feldern belegt, insgesamt auf 33 Stücken.",
-  "es": "En la plancha VI hay una clara documentada en 5 posiciones, 33 ejemplares en total.",
-  "files": [
-   "15h/svetliny.html"
-  ],
-  "tag": "span"
- },
  "d0ad0fbd50": {
   "cs": "Horní pás, mezi písmeny O a S nápisu POŠTA",
   "en": "Top band, between the letters O and S of the inscription POŠTA",
@@ -25744,6 +25733,17 @@
    "clanky.html"
   ],
   "fr": "16 décembre 2026",
+  "tag": "span"
+ },
+ "c833172801": {
+  "cs": "Na desce VI je světlina doložena na 5 polích, celkem na 31 kusech.",
+  "en": "On plate VI a white spot is documented on 5 fields, 31 copies in all.",
+  "fr": "Sur la planche VI, une éclaircie est attestée sur 5 positions, soit 31 exemplaires au total.",
+  "de": "Auf Platte VI ist eine Lichtstelle auf 5 Feldern belegt, insgesamt auf 31 Stücken.",
+  "es": "En la plancha VI hay una clara documentada en 5 posiciones, 31 ejemplares en total.",
+  "files": [
+   "15h/svetliny.html"
+  ],
   "tag": "span"
  }
 }
