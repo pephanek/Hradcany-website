@@ -25847,17 +25847,6 @@
   "fr": "Sur 9 868 oblitérations lisiblement datées ; pour chaque groupe est indiquée la date la plus ancienne lue avec certitude. Sur les planches I–II, toutes les dentelures précoces apparaissent en quelques semaines de l’été 1919 — la dentelure en ligne D fin juin, la dentelure en peigne A et la dentelure en ligne E dans la seconde moitié de juillet, C mi-août et F en septembre ; B n’atteint les planches I–II qu’au tournant de l’année, et à partir de février 1920 les planches 3–7 prennent le relais.",
   "tag": "span"
  },
- "a3478a0a95": {
-  "cs": "Na desce VI je světlina doložena na 6 polích, celkem na 48 kusech.",
-  "en": "On plate VI a white spot is documented on 6 fields, 48 copies in all.",
-  "fr": "Sur la planche VI, une éclaircie est attestée sur 6 positions, soit 48 exemplaires au total.",
-  "de": "Auf Platte VI ist eine Lichtstelle auf 6 Feldern belegt, insgesamt auf 48 Stücken.",
-  "es": "En la plancha VI hay una clara documentada en 6 posiciones, 48 ejemplares en total.",
-  "files": [
-   "15h/svetliny.html"
-  ],
-  "tag": "span"
- },
  "c3a3f4488f": {
   "cs": "Levý ornamentální pás, v polovině výšky",
   "en": "Left ornamental border, at mid-height",
@@ -25885,6 +25874,17 @@
    "novinky.html"
   ],
   "fr": "<strong>15h</strong> — Nouvelle paire horizontale avec la dentelure E de la planche I (positions 13 et 14), oblitérée Rochlice / Röchlitz b. Reichenberg le 10&nbsp;mai&nbsp;1920 ; Rochlice u Liberce est un nouveau bureau attesté sur la dentelure E (<a href=\"15h/posta.html\">liste des bureaux</a>, <a href=\"15h/assets/cancel_map.html\">carte</a>). Les <a href=\"15h/statistiky.html\">statistiques</a> recensent désormais 24 349 timbres attribués et 9 868 oblitérations datées. La page <a href=\"15h/svetliny.html\">Éclaircies</a> comprend désormais la position 88 de la planche VI, avec une éclaircie dans la bande ornementale gauche.",
+  "tag": "span"
+ },
+ "9081d82522": {
+  "cs": "Na desce VI je světlina doložena na 6 polích, celkem na 49 kusech.",
+  "en": "On plate VI a white spot is documented on 6 fields, 49 copies in all.",
+  "fr": "Sur la planche VI, une éclaircie est attestée sur 6 positions, soit 49 exemplaires au total.",
+  "de": "Auf Platte VI ist eine Lichtstelle auf 6 Feldern belegt, insgesamt auf 49 Stücken.",
+  "es": "En la plancha VI hay una clara documentada en 6 posiciones, 49 ejemplares en total.",
+  "files": [
+   "15h/svetliny.html"
+  ],
   "tag": "span"
  }
 }
