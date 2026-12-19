@@ -24595,28 +24595,6 @@
   ],
   "tag": "span"
  },
- "8ffb372f42": {
-  "cs": "Podklady a fotografie: Jozef Džubák — evidence poštovního použití nevydané 15h (TD V–VI), kterou pečlivě zpracoval a poskytl ke zveřejnění. Děkuji. Část vyobrazení pochází ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera.",
-  "de": "Unterlagen und Fotos: Jozef Džubák — das von ihm sorgfältig erarbeitete Verzeichnis der postalischen Verwendung der nicht verausgabten 15h (Platten V–VI), zur Veröffentlichung überlassen. Danke. Ein Teil der Abbildungen stammt aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer.",
-  "en": "Material and photographs: Jozef Džubák — the register of postal use of the unissued 15h (plates V–VI), which he carefully compiled and made available for publication. Thank you. Some of the illustrations come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer.",
-  "es": "Material y fotografías: Jozef Džubák — registro del uso postal del 15h no emitido (planchas V–VI), que elaboró cuidadosamente y facilitó para su publicación. Gracias. Parte de las ilustraciones procede de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer.",
-  "fr": "Matériel et photographies : Jozef Džubák — registre de l’usage postal du 15h non émis (planches V–VI), qu’il a soigneusement établi et mis à disposition pour publication. Merci. Une partie des illustrations provient des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer.",
-  "files": [
-   "15h/nevydana-7n.html"
-  ],
-  "tag": "span"
- },
- "fd16624afe": {
-  "cs": "Pořadí pošt a číslování dokladů (#pošta.doklad) odpovídá Jozefově evidenci; popisky uvádějí druh dokladu, datum razítka, známkové pole a tiskovou desku podle jeho určení a typ razítka. Kliknutím na obrázek se otevře v plné velikosti. Část vyobrazení pochází také ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera a z aukčních nabídek (Burda Auction, Filatelie Stošek); položky z aukcí nesou jejich vodoznak.",
-  "de": "Reihenfolge der Postämter und Nummerierung der Belege (#Postamt.Beleg) folgen Jozefs Verzeichnis; die Bildunterschriften nennen Art des Belegs, Stempeldatum, Feld und Platte nach seiner Bestimmung sowie den Stempeltyp. Ein Klick auf ein Bild öffnet es in voller Größe. Ein Teil der Abbildungen stammt auch aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer sowie aus Auktionsangeboten (Burda Auction, Filatelie Stošek); die Auktionsstücke tragen deren Wasserzeichen.",
-  "en": "The order of the post offices and the numbering of the pieces (#office.piece) follow Jozef’s register; the captions give the kind of piece, the cancel date, the sheet position and plate as he determined them, and the cancel type. Click an image to open it at full size. Some of the illustrations also come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer and from auction offers (Burda Auction, Filatelie Stošek); the auction items carry their watermark.",
-  "es": "El orden de las oficinas y la numeración de las piezas (#oficina.pieza) siguen el registro de Jozef; los pies indican el tipo de pieza, la fecha del matasellos, la posición y la plancha según su determinación, y el tipo de matasellos. Haga clic en una imagen para abrirla a tamaño completo. Parte de las ilustraciones procede también de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer y de ofertas de subastas (Burda Auction, Filatelie Stošek); las piezas de subasta llevan su marca de agua.",
-  "fr": "L’ordre des bureaux et la numérotation des pièces (#bureau.pièce) suivent le registre de Jozef ; les légendes indiquent le type de pièce, la date du cachet, la position et la planche selon sa détermination, ainsi que le type de cachet. Cliquez sur une image pour l’ouvrir en taille réelle. Une partie des illustrations provient également des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer et d’offres de ventes aux enchères (Burda Auction, Filatelie Stošek) ; les pièces issues des enchères portent leur filigrane.",
-  "files": [
-   "15h/nevydana-7n.html"
-  ],
-  "tag": "span"
- },
  "bf07add723": {
   "cs": "– obchod s Hradčany členěnými podle zoubkování, evidence sbírky po polích tiskových desek",
   "en": "– shop with Hradčany sorted by perforation, collection register by printing-plate field",
@@ -25928,6 +25906,28 @@
   "es": "<strong>15h</strong> — Nueva pareja horizontal con dentado E de la plancha I (posiciones 13 y 14), con matasellos Rochlice / Röchlitz b. Reichenberg del 10&nbsp;de mayo de&nbsp;1920; Rochlice u Liberce es una nueva oficina documentada en el dentado E (<a href=\"15h/posta.html\">lista de oficinas</a>, <a href=\"15h/assets/cancel_map.html\">mapa</a>). Las <a href=\"15h/statistiky.html\">estadísticas</a> registran ahora 24 349 sellos atribuidos y 9 868 matasellos fechados. La página <a href=\"15h/svetliny.html\">Claras</a> incluye ahora la posición 88 de la plancha VI (banda ornamental izquierda) y las posiciones 2, 3 y 5 de la plancha II (banda superior entre las letras S y T, bandas ornamentales derecha e izquierda).",
   "files": [
    "novinky.html"
+  ],
+  "tag": "span"
+ },
+ "8ffb372f42": {
+  "cs": "Podklady a fotografie: Jozef Džubák — evidence poštovního použití nevydané 15h (TD V–VI), kterou pečlivě zpracoval a poskytl ke zveřejnění. Děkuji. Část vyobrazení pochází ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera.",
+  "de": "Unterlagen und Fotos: Jozef Džubák — das von ihm sorgfältig erarbeitete Verzeichnis der postalischen Verwendung der nicht verausgabten 15h (Platten V–VI), zur Veröffentlichung überlassen. Danke. Ein Teil der Abbildungen stammt aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer.",
+  "en": "Material and photographs: Jozef Džubák — the register of postal use of the unissued 15h (plates V–VI), which he carefully compiled and made available for publication. Thank you. Some of the illustrations come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer.",
+  "es": "Material y fotografías: Jozef Džubák — registro del uso postal del 15h no emitido (planchas V–VI), que elaboró cuidadosamente y facilitó para su publicación. Gracias. Parte de las ilustraciones procede de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer.",
+  "fr": "Matériel et photographies : Jozef Džubák — registre de l’usage postal du 15h non émis (planches V–VI), qu’il a soigneusement établi et mis à disposition pour publication. Merci. Une partie des illustrations provient des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "fd16624afe": {
+  "cs": "Pořadí pošt a číslování dokladů (#pošta.doklad) odpovídá Jozefově evidenci; popisky uvádějí druh dokladu, datum razítka, známkové pole a tiskovou desku podle jeho určení a typ razítka. Kliknutím na obrázek se otevře v plné velikosti. Část vyobrazení pochází také ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera a z aukčních nabídek (Burda Auction, Filatelie Stošek); položky z aukcí nesou jejich vodoznak.",
+  "de": "Reihenfolge der Postämter und Nummerierung der Belege (#Postamt.Beleg) folgen Jozefs Verzeichnis; die Bildunterschriften nennen Art des Belegs, Stempeldatum, Feld und Platte nach seiner Bestimmung sowie den Stempeltyp. Ein Klick auf ein Bild öffnet es in voller Größe. Ein Teil der Abbildungen stammt auch aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer sowie aus Auktionsangeboten (Burda Auction, Filatelie Stošek); die Auktionsstücke tragen deren Wasserzeichen.",
+  "en": "The order of the post offices and the numbering of the pieces (#office.piece) follow Jozef’s register; the captions give the kind of piece, the cancel date, the sheet position and plate as he determined them, and the cancel type. Click an image to open it at full size. Some of the illustrations also come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer and from auction offers (Burda Auction, Filatelie Stošek); the auction items carry their watermark.",
+  "es": "El orden de las oficinas y la numeración de las piezas (#oficina.pieza) siguen el registro de Jozef; los pies indican el tipo de pieza, la fecha del matasellos, la posición y la plancha según su determinación, y el tipo de matasellos. Haga clic en una imagen para abrirla a tamaño completo. Parte de las ilustraciones procede también de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer y de ofertas de subastas (Burda Auction, Filatelie Stošek); las piezas de subasta llevan su marca de agua.",
+  "fr": "L’ordre des bureaux et la numérotation des pièces (#bureau.pièce) suivent le registre de Jozef ; les légendes indiquent le type de pièce, la date du cachet, la position et la planche selon sa détermination, ainsi que le type de cachet. Cliquez sur une image pour l’ouvrir en taille réelle. Une partie des illustrations provient également des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer et d’offres de ventes aux enchères (Burda Auction, Filatelie Stošek) ; les pièces issues des enchères portent leur filigrane.",
+  "files": [
+   "15h/nevydana-7n.html"
   ],
   "tag": "span"
  }
