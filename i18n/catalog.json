@@ -24080,17 +24080,6 @@
   ],
   "tag": "span"
  },
- "f344007d2e": {
-  "cs": "Celkem <strong>127 dokladů</strong> (170 známek) z 32 pošt a jedné vlakové pošty. Nejstarší datum: 20.&nbsp;III.&nbsp;1920 (Brezovica), nejmladší: 15.&nbsp;III.&nbsp;1921 (Levoča). Razítka: 96 československá (Č.S.P.), 24 uherská z předpřevratových zásob, 7 fragmentů a razítek bez data. Určení desky: 58 dokladů TD&nbsp;V, 54 TD&nbsp;VI.",
-  "de": "Insgesamt <strong>127 Belege</strong> (170 Marken) aus 32 Postämtern und einer Bahnpost. Frühestes Datum: 20.&nbsp;III.&nbsp;1920 (Brezovica), spätestes: 15.&nbsp;III.&nbsp;1921 (Levoča). Stempel: 96 tschechoslowakische (Č.S.P.), 24 ungarische aus Vorkriegsbeständen, 7 Fragmente und Stempel ohne Datum. Plattenbestimmung: 58 Belege Platte&nbsp;V, 54 Platte&nbsp;VI.",
-  "en": "In all <strong>127 pieces</strong> (170 stamps) from 32 post offices and one railway post office. Earliest date: 20&nbsp;III&nbsp;1920 (Brezovica), latest: 15&nbsp;III&nbsp;1921 (Levoča). Cancels: 96 Czechoslovak (Č.S.P.), 24 Hungarian from pre-1918 stock, 7 fragments and undated cancels. Plate attribution: 58 pieces plate&nbsp;V, 54 plate&nbsp;VI.",
-  "es": "En total <strong>127 piezas</strong> (170 sellos) de 32 oficinas de correos y una oficina de correo ferroviario. Fecha más antigua: 20&nbsp;III&nbsp;1920 (Brezovica); más reciente: 15&nbsp;III&nbsp;1921 (Levoča). Matasellos: 96 checoslovacos (Č.S.P.), 24 húngaros de existencias anteriores a 1918, 7 fragmentos y matasellos sin fecha. Atribución de plancha: 58 piezas plancha&nbsp;V, 54 plancha&nbsp;VI.",
-  "fr": "Au total <strong>127 pièces</strong> (170 timbres) provenant de 32 bureaux de poste et d’une poste ferroviaire. Date la plus ancienne : 20&nbsp;III&nbsp;1920 (Brezovica), la plus récente : 15&nbsp;III&nbsp;1921 (Levoča). Cachets : 96 tchécoslovaques (Č.S.P.), 24 hongrois issus des stocks d’avant 1918, 7 fragments et cachets sans date. Attribution de planche : 58 pièces planche&nbsp;V, 54 planche&nbsp;VI.",
-  "files": [
-   "15h/nevydana-7n.html"
-  ],
-  "tag": "span"
- },
  "d6623e1bc8": {
   "cs": "→ Nevydaná 15h (7N): poštovní použití na Slovensku po jednotlivých poštách — tabulka, mapa a galerie dokladů z evidence Jozefa Džubáka",
   "de": "→ Die nicht verausgabte 15h (7N): postalische Verwendung in der Slowakei nach Postämtern — Tabelle, Karte und Belegegalerie aus dem Verzeichnis von Jozef Džubák",
@@ -24592,6 +24581,28 @@
   "es": "<strong>15h</strong> — Una relectura de los matasellos en las hojas de archivo de la plancha II (posiciones 41–50) añadió 75 piezas fechadas de los dentados A, D, F, H y sin dentar. La revisión de las hojas aportó tres hallazgos nuevos de dentados raros: la pieza 42/II es dentado H con matasellos del 15 X 1919 (el H más temprano documentado hasta ahora), la pieza 43/II es dentado E con matasellos Měšice u Tábora 10 XI 1919 (nueva oficina en la lista E) y la pieza 49/II se reclasificó de F a A. Entre los sellos sueltos nuevos hay un G 83/I, un 83/I sin dentar con picado en puntos privado por todos los lados (añadido al capítulo <a href=\"15h/zoubkovani.html#prusek\">Picado en líneas y picado en puntos privados</a>), un ejemplar de dentado B de la posición 11/II con la <a href=\"15h/vyrobni-vady.html#praskla-deska\">grieta de plancha en fase 3</a> (en B solo se conocía la fase 4) y una impresión muy <a href=\"15h/vyrobni-vady.html#slity-tisk\">empastada</a> 82/II con matasellos Kostelec nad Orlicí 28 VII 1919. Las <a href=\"15h/statistiky.html\">estadísticas</a> registran 24 347 sellos atribuidos y 9 384 matasellos fechados.",
   "files": [
    "novinky.html"
+  ],
+  "tag": "span"
+ },
+ "8ffb372f42": {
+  "cs": "Podklady a fotografie: Jozef Džubák — evidence poštovního použití nevydané 15h (TD V–VI), kterou pečlivě zpracoval a poskytl ke zveřejnění. Děkuji. Část vyobrazení pochází ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera.",
+  "de": "Unterlagen und Fotos: Jozef Džubák — das von ihm sorgfältig erarbeitete Verzeichnis der postalischen Verwendung der nicht verausgabten 15h (Platten V–VI), zur Veröffentlichung überlassen. Danke. Ein Teil der Abbildungen stammt aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer.",
+  "en": "Material and photographs: Jozef Džubák — the register of postal use of the unissued 15h (plates V–VI), which he carefully compiled and made available for publication. Thank you. Some of the illustrations come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer.",
+  "es": "Material y fotografías: Jozef Džubák — registro del uso postal del 15h no emitido (planchas V–VI), que elaboró cuidadosamente y facilitó para su publicación. Gracias. Parte de las ilustraciones procede de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer.",
+  "fr": "Matériel et photographies : Jozef Džubák — registre de l’usage postal du 15h non émis (planches V–VI), qu’il a soigneusement établi et mis à disposition pour publication. Merci. Une partie des illustrations provient des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer.",
+  "files": [
+   "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "fd16624afe": {
+  "cs": "Pořadí pošt a číslování dokladů (#pošta.doklad) odpovídá Jozefově evidenci; popisky uvádějí druh dokladu, datum razítka, známkové pole a tiskovou desku podle jeho určení a typ razítka. Kliknutím na obrázek se otevře v plné velikosti. Část vyobrazení pochází také ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera a z aukčních nabídek (Burda Auction, Filatelie Stošek); položky z aukcí nesou jejich vodoznak.",
+  "de": "Reihenfolge der Postämter und Nummerierung der Belege (#Postamt.Beleg) folgen Jozefs Verzeichnis; die Bildunterschriften nennen Art des Belegs, Stempeldatum, Feld und Platte nach seiner Bestimmung sowie den Stempeltyp. Ein Klick auf ein Bild öffnet es in voller Größe. Ein Teil der Abbildungen stammt auch aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer sowie aus Auktionsangeboten (Burda Auction, Filatelie Stošek); die Auktionsstücke tragen deren Wasserzeichen.",
+  "en": "The order of the post offices and the numbering of the pieces (#office.piece) follow Jozef’s register; the captions give the kind of piece, the cancel date, the sheet position and plate as he determined them, and the cancel type. Click an image to open it at full size. Some of the illustrations also come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer and from auction offers (Burda Auction, Filatelie Stošek); the auction items carry their watermark.",
+  "es": "El orden de las oficinas y la numeración de las piezas (#oficina.pieza) siguen el registro de Jozef; los pies indican el tipo de pieza, la fecha del matasellos, la posición y la plancha según su determinación, y el tipo de matasellos. Haga clic en una imagen para abrirla a tamaño completo. Parte de las ilustraciones procede también de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer y de ofertas de subastas (Burda Auction, Filatelie Stošek); las piezas de subasta llevan su marca de agua.",
+  "fr": "L’ordre des bureaux et la numérotation des pièces (#bureau.pièce) suivent le registre de Jozef ; les légendes indiquent le type de pièce, la date du cachet, la position et la planche selon sa détermination, ainsi que le type de cachet. Cliquez sur une image pour l’ouvrir en taille réelle. Une partie des illustrations provient également des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer et d’offres de ventes aux enchères (Burda Auction, Filatelie Stošek) ; les pièces issues des enchères portent leur filigrane.",
+  "files": [
+   "15h/nevydana-7n.html"
   ],
   "tag": "span"
  },
@@ -25909,25 +25920,54 @@
   ],
   "tag": "span"
  },
- "8ffb372f42": {
-  "cs": "Podklady a fotografie: Jozef Džubák — evidence poštovního použití nevydané 15h (TD V–VI), kterou pečlivě zpracoval a poskytl ke zveřejnění. Děkuji. Část vyobrazení pochází ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera.",
-  "de": "Unterlagen und Fotos: Jozef Džubák — das von ihm sorgfältig erarbeitete Verzeichnis der postalischen Verwendung der nicht verausgabten 15h (Platten V–VI), zur Veröffentlichung überlassen. Danke. Ein Teil der Abbildungen stammt aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer.",
-  "en": "Material and photographs: Jozef Džubák — the register of postal use of the unissued 15h (plates V–VI), which he carefully compiled and made available for publication. Thank you. Some of the illustrations come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer.",
-  "es": "Material y fotografías: Jozef Džubák — registro del uso postal del 15h no emitido (planchas V–VI), que elaboró cuidadosamente y facilitó para su publicación. Gracias. Parte de las ilustraciones procede de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer.",
-  "fr": "Matériel et photographies : Jozef Džubák — registre de l’usage postal du 15h non émis (planches V–VI), qu’il a soigneusement établi et mis à disposition pour publication. Merci. Une partie des illustrations provient des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer.",
+ "22ff0685c2": {
+  "cs": "mimo Jozefovu evidenci — pole a deska podle mého určení",
+  "de": "nicht in Jozefs Verzeichnis — Feld und Platte nach meiner Bestimmung",
+  "en": "not in Jozef’s register — position and plate as determined by me",
+  "es": "fuera del registro de Jozef — posición y plancha según mi determinación",
+  "fr": "hors du registre de Jozef — position et planche selon ma détermination",
   "files": [
    "15h/nevydana-7n.html"
   ],
   "tag": "span"
  },
- "fd16624afe": {
-  "cs": "Pořadí pošt a číslování dokladů (#pošta.doklad) odpovídá Jozefově evidenci; popisky uvádějí druh dokladu, datum razítka, známkové pole a tiskovou desku podle jeho určení a typ razítka. Kliknutím na obrázek se otevře v plné velikosti. Část vyobrazení pochází také ze sbírek J. Chudoby, P. Lexmanna, V. Renče a J. Springera a z aukčních nabídek (Burda Auction, Filatelie Stošek); položky z aukcí nesou jejich vodoznak.",
-  "de": "Reihenfolge der Postämter und Nummerierung der Belege (#Postamt.Beleg) folgen Jozefs Verzeichnis; die Bildunterschriften nennen Art des Belegs, Stempeldatum, Feld und Platte nach seiner Bestimmung sowie den Stempeltyp. Ein Klick auf ein Bild öffnet es in voller Größe. Ein Teil der Abbildungen stammt auch aus den Sammlungen von J. Chudoba, P. Lexmann, V. Renč und J. Springer sowie aus Auktionsangeboten (Burda Auction, Filatelie Stošek); die Auktionsstücke tragen deren Wasserzeichen.",
-  "en": "The order of the post offices and the numbering of the pieces (#office.piece) follow Jozef’s register; the captions give the kind of piece, the cancel date, the sheet position and plate as he determined them, and the cancel type. Click an image to open it at full size. Some of the illustrations also come from the collections of J. Chudoba, P. Lexmann, V. Renč and J. Springer and from auction offers (Burda Auction, Filatelie Stošek); the auction items carry their watermark.",
-  "es": "El orden de las oficinas y la numeración de las piezas (#oficina.pieza) siguen el registro de Jozef; los pies indican el tipo de pieza, la fecha del matasellos, la posición y la plancha según su determinación, y el tipo de matasellos. Haga clic en una imagen para abrirla a tamaño completo. Parte de las ilustraciones procede también de las colecciones de J. Chudoba, P. Lexmann, V. Renč y J. Springer y de ofertas de subastas (Burda Auction, Filatelie Stošek); las piezas de subasta llevan su marca de agua.",
-  "fr": "L’ordre des bureaux et la numérotation des pièces (#bureau.pièce) suivent le registre de Jozef ; les légendes indiquent le type de pièce, la date du cachet, la position et la planche selon sa détermination, ainsi que le type de cachet. Cliquez sur une image pour l’ouvrir en taille réelle. Une partie des illustrations provient également des collections de J. Chudoba, P. Lexmann, V. Renč et J. Springer et d’offres de ventes aux enchères (Burda Auction, Filatelie Stošek) ; les pièces issues des enchères portent leur filigrane.",
+ "cc5f05c064": {
+  "cs": "Celkem <strong>128 dokladů</strong> (171 známek) z 32 pošt a jedné vlakové pošty. Nejstarší datum: 20.&nbsp;III.&nbsp;1920 (Brezovica), nejmladší: 15.&nbsp;III.&nbsp;1921 (Levoča). Razítka: 97 československá (Č.S.P.), 24 uherská z předpřevratových zásob, 7 fragmentů a razítek bez data. Určení desky: 58 dokladů TD&nbsp;V, 55 TD&nbsp;VI.",
+  "de": "Insgesamt <strong>128 Belege</strong> (171 Marken) aus 32 Postämtern und einer Bahnpost. Frühestes Datum: 20.&nbsp;III.&nbsp;1920 (Brezovica), spätestes: 15.&nbsp;III.&nbsp;1921 (Levoča). Stempel: 97 tschechoslowakische (Č.S.P.), 24 ungarische aus Vorkriegsbeständen, 7 Fragmente und Stempel ohne Datum. Plattenbestimmung: 58 Belege Platte&nbsp;V, 55 Platte&nbsp;VI.",
+  "en": "In all <strong>128 pieces</strong> (171 stamps) from 32 post offices and one railway post office. Earliest date: 20&nbsp;III&nbsp;1920 (Brezovica), latest: 15&nbsp;III&nbsp;1921 (Levoča). Cancels: 97 Czechoslovak (Č.S.P.), 24 Hungarian from pre-1918 stock, 7 fragments and undated cancels. Plate attribution: 58 pieces plate&nbsp;V, 55 plate&nbsp;VI.",
+  "es": "En total <strong>128 piezas</strong> (171 sellos) de 32 oficinas de correos y una oficina de correo ferroviario. Fecha más antigua: 20&nbsp;III&nbsp;1920 (Brezovica); más reciente: 15&nbsp;III&nbsp;1921 (Levoča). Matasellos: 97 checoslovacos (Č.S.P.), 24 húngaros de existencias anteriores a 1918, 7 fragmentos y matasellos sin fecha. Atribución de plancha: 58 piezas plancha&nbsp;V, 55 plancha&nbsp;VI.",
+  "fr": "Au total <strong>128 pièces</strong> (171 timbres) provenant de 32 bureaux de poste et d’une poste ferroviaire. Date la plus ancienne : 20&nbsp;III&nbsp;1920 (Brezovica), la plus récente : 15&nbsp;III&nbsp;1921 (Levoča). Cachets : 97 tchécoslovaques (Č.S.P.), 24 hongrois issus des stocks d’avant 1918, 7 fragments et cachets sans date. Attribution de planche : 58 pièces planche&nbsp;V, 55 planche&nbsp;VI.",
   "files": [
    "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "f6ca3a31fc": {
+  "cs": "Z 9 869 čitelně datovaných razítek; u každé skupiny je uvedeno nejstarší spolehlivě přečtené datum. Na deskách I–II se všechna raná zoubkování objevují během několika týdnů léta 1919 — řádkové D koncem června, hřebenové A a řádkové E ve druhé polovině července, C v polovině srpna a F v září; B přichází na desky I–II až na přelomu roku a od února 1920 nastupují desky 3–7.",
+  "de": "Von 9.869 lesbar datierten Stempeln; für jede Gruppe ist das früheste sicher gelesene Datum angegeben. Auf den Platten I–II erscheinen alle frühen Zähnungen innerhalb weniger Wochen im Sommer 1919 — die Linienzähnung D Ende Juni, die Kammzähnung A und die Linienzähnung E in der zweiten Julihälfte, C Mitte August und F im September; B kommt auf die Platten I–II erst zum Jahreswechsel, und ab Februar 1920 übernehmen die Platten 3–7.",
+  "en": "From 9,869 legibly dated cancellations; for each group the earliest reliably read date is given. On plates I–II all the early perforations appear within a few weeks of the summer of 1919 — line perforation D at the end of June, comb perforation A and line perforation E in the second half of July, C in mid-August and F in September; B reaches plates I–II only at the turn of the year, and from February 1920 plates 3–7 take over.",
+  "es": "De 9.869 matasellos legiblemente fechados; para cada grupo se indica la fecha más antigua leída con seguridad. En las planchas I–II todos los dentados tempranos aparecen en unas pocas semanas del verano de 1919 — el dentado lineal D a finales de junio, el dentado de peine A y el lineal E en la segunda mitad de julio, C a mediados de agosto y F en septiembre; B llega a las planchas I–II solo en el cambio de año, y desde febrero de 1920 toman el relevo las planchas 3–7.",
+  "files": [
+   "15h/zoubkovani.html"
+  ],
+  "fr": "Sur 9 869 oblitérations lisiblement datées ; pour chaque groupe est indiquée la date la plus ancienne lue avec certitude. Sur les planches I–II, toutes les dentelures précoces apparaissent en quelques semaines de l’été 1919 — la dentelure en ligne D fin juin, la dentelure en peigne A et la dentelure en ligne E dans la seconde moitié de juillet, C mi-août et F en septembre ; B n’atteint les planches I–II qu’au tournant de l’année, et à partir de février 1920 les planches 3–7 prennent le relais.",
+  "tag": "span"
+ },
+ "c8bda9fe12": {
+  "cs": "Podrobný statistický rozbor hodnoty 15h vychází z vlastní evidence: <strong>24 350 určených známek</strong>, z toho <strong>9 869 s čitelně datovaným razítkem</strong> (stav 19. 12. 2026). Zdrojem jsou listy „Stats 15h“ a „Usage Stats 15h“ evidenčního sešitu.",
+  "de": "Die ausführliche statistische Auswertung der 15h beruht auf der eigenen Erfassung: <strong>24 350 bestimmte Marken</strong>, davon <strong>9 869 mit lesbar datiertem Stempel</strong> (Stand 19. 12. 2026). Quelle sind die Blätter „Stats 15h“ und „Usage Stats 15h“ der Erfassungsdatei.",
+  "en": "The detailed statistical analysis of the 15h is based on the author’s records: <strong>24,350 attributed stamps</strong>, of which <strong>9,869 carry a legibly dated cancellation</strong> (as of 19 December 2026). The source is the “Stats 15h” and “Usage Stats 15h” sheets of the record workbook.",
+  "es": "El análisis estadístico detallado del 15h se basa en los registros propios: <strong>24 350 sellos atribuidos</strong>, de los cuales <strong>9 869 con matasellos legiblemente fechado</strong> (a 19 de diciembre de 2026). La fuente son las hojas «Stats 15h» y «Usage Stats 15h» del libro de registros.",
+  "fr": "L’analyse statistique détaillée du 15h repose sur les relevés de l’auteur : <strong>24 350 timbres attribués</strong>, dont <strong>9 869 avec une oblitération lisiblement datée</strong> (état au 19 décembre 2026). La source est constituée des feuilles « Stats 15h » et « Usage Stats 15h » du classeur de relevés."
+ },
+ "5007bb538b": {
+  "cs": "<strong>15h</strong> — Nový doklad poštovního použití nevydané 15h (7N): nezoubkovaná známka z desky VI (ZP 41) s razítkem Košice z 31.&nbsp;5.&nbsp;1920. Je doplněna na stránce <a href=\"15h/nevydana-7n.html\">Nevydaná 7N</a>, v <a href=\"15h/posta.html\">seznamu pošt</a> a v <a href=\"15h/assets/cancel_map.html\">mapě</a>. <a href=\"15h/statistiky.html\">Statistika</a> eviduje 24 350 určených známek a 9 869 datovaných razítek.",
+  "en": "<strong>15h</strong> — A new piece documenting postal use of the unissued 15h (7N): an imperforate stamp from plate VI (field 41), cancelled Košice on 31&nbsp;May&nbsp;1920. It has been added to the <a href=\"15h/nevydana-7n.html\">Unissued 7N</a> page, the <a href=\"15h/posta.html\">office list</a> and the <a href=\"15h/assets/cancel_map.html\">map</a>. The <a href=\"15h/statistiky.html\">statistics</a> now cover 24,350 identified stamps and 9,869 dated cancels.",
+  "fr": "<strong>15h</strong> — Nouvelle pièce attestant l’usage postal du 15h non émis (7N) : un timbre non dentelé de la planche VI (position 41), oblitéré Košice le 31&nbsp;mai&nbsp;1920. Elle est ajoutée à la page <a href=\"15h/nevydana-7n.html\">7N non émis</a>, à la <a href=\"15h/posta.html\">liste des bureaux</a> et à la <a href=\"15h/assets/cancel_map.html\">carte</a>. Les <a href=\"15h/statistiky.html\">statistiques</a> recensent désormais 24 350 timbres attribués et 9 869 oblitérations datées.",
+  "de": "<strong>15h</strong> — Neuer Beleg für die postalische Verwendung der nicht verausgabten 15h (7N): eine geschnittene Marke von Platte VI (Feld 41) mit Stempel Košice vom 31.&nbsp;5.&nbsp;1920. Sie ist auf der Seite <a href=\"15h/nevydana-7n.html\">Nicht verausgabte 7N</a>, in der <a href=\"15h/posta.html\">Postamtsliste</a> und in der <a href=\"15h/assets/cancel_map.html\">Karte</a> ergänzt. Die <a href=\"15h/statistiky.html\">Statistik</a> umfasst nun 24 350 bestimmte Marken und 9 869 datierte Stempel.",
+  "es": "<strong>15h</strong> — Nueva pieza que documenta el uso postal del 15h no emitido (7N): un sello sin dentar de la plancha VI (posición 41), con matasellos de Košice del 31&nbsp;de mayo de&nbsp;1920. Se ha añadido a la página <a href=\"15h/nevydana-7n.html\">7N no emitido</a>, a la <a href=\"15h/posta.html\">lista de oficinas</a> y al <a href=\"15h/assets/cancel_map.html\">mapa</a>. Las <a href=\"15h/statistiky.html\">estadísticas</a> registran ahora 24 350 sellos atribuidos y 9 869 matasellos fechados.",
+  "files": [
+   "novinky.html"
   ],
   "tag": "span"
  }
