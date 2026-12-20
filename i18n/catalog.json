@@ -26753,5 +26753,159 @@
    "15h/galerie-td7.html"
   ],
   "tag": "span"
+ },
+ "a2c06690cf": {
+  "cs": "Zkušební otisky z tiskové formy — barevné i černé, celý arch s kontrolními čísly a makulatura.",
+  "en": "Proofs pulled from the forme — in colours and in black, a full pane with control numbers, and waste prints.",
+  "fr": "Épreuves tirées de la forme — en couleurs et en noir, une feuille complète avec chiffres de contrôle et tirages de macule.",
+  "de": "Probedrucke von der Druckform — farbig und schwarz, ein vollständiger Bogen mit Kontrollzahlen und Makulaturdrucke.",
+  "es": "Pruebas tiradas de la forma — en colores y en negro, una hoja completa con cifras de control e impresiones de maculatura.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "cfd25a6844": {
+  "cs": "Pět katalogových odstínů 7–7d, jejich vazba na tiskové desky a rozlišení pod UV lampou.",
+  "en": "The five catalogued shades 7–7d, their link to the plates and how to tell them apart under a UV lamp.",
+  "fr": "Les cinq nuances cataloguées 7–7d, leur lien avec les planches et leur distinction sous la lampe UV.",
+  "de": "Die fünf katalogisierten Farbtöne 7–7d, ihre Bindung an die Platten und ihre Unterscheidung unter der UV-Lampe.",
+  "es": "Los cinco matices catalogados 7–7d, su relación con las planchas y cómo distinguirlos bajo la lámpara UV.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "67e592b69f": {
+  "cs": "700 obrazů — všech 100 známkových polí každé ze 7 desek; značky u polí ukazují typy, světliny a poškození desky.",
+  "en": "700 images — all 100 stamp fields of each of the 7 plates; markers on the fields show types, white spots and plate damage.",
+  "fr": "700 images — les 100 positions de chacune des 7 planches ; des repères signalent les types, les éclaircies et les dégâts de planche.",
+  "de": "700 Abbildungen — alle 100 Markenfelder jeder der 7 Platten; Markierungen zeigen Typen, Lichtstellen und Plattenschäden.",
+  "es": "700 imágenes — las 100 posiciones de cada una de las 7 planchas; las marcas señalan tipos, claras y daños de plancha.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "536b927a1a": {
+  "cs": "Jedno známkové pole na všech sedmi deskách vedle sebe — tak se u známky určuje deska.",
+  "en": "One stamp field on all seven plates side by side — the way a stamp’s plate is determined.",
+  "fr": "Une même position sur les sept planches côte à côte — c’est ainsi que l’on détermine la planche d’un timbre.",
+  "de": "Ein Markenfeld auf allen sieben Platten nebeneinander — so wird die Platte einer Marke bestimmt.",
+  "es": "Una misma posición en las siete planchas, una junto a otra — así se determina la plancha de un sello.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "d4e9803243": {
+  "cs": "Místa, kde forma přestala tisknout — poloha na známce a vývojové řady po deskách a polích.",
+  "en": "Places where the forme stopped printing — their position on the stamp and development series by plate and field.",
+  "fr": "Les endroits où la forme a cessé d’imprimer — leur emplacement sur le timbre et les séries d’évolution par planche et par position.",
+  "de": "Stellen, an denen die Druckform nicht mehr druckte — ihre Lage auf der Marke und Entwicklungsreihen nach Platten und Feldern.",
+  "es": "Lugares donde la forma dejó de imprimir — su situación en el sello y las series de evolución por plancha y posición.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "b03f226b2d": {
+  "cs": "Interaktivní grafy z vlastní evidence — desky, zoubkování a datovaná razítka v čase.",
+  "en": "Interactive charts from my own records — plates, perforations and dated cancels over time.",
+  "fr": "Graphiques interactifs tirés de mes propres relevés — planches, dentelures et oblitérations datées dans le temps.",
+  "de": "Interaktive Grafiken aus der eigenen Erfassung — Platten, Zähnungen und datierte Stempel im Zeitverlauf.",
+  "es": "Gráficos interactivos de mi propio registro — planchas, dentados y matasellos fechados a lo largo del tiempo.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "c53fe8b327": {
+  "cs": "Prasklá deska 11/II, poškozený rám 60/VI, světlina 20/V, mizející paprsky oblohy 47/VI, poklad za babku…",
+  "en": "Cracked plate 11/II, damaged frame 60/VI, white spot 20/V, the vanishing sky rays at 47/VI, a bargain treasure…",
+  "fr": "Planche fissurée 11/II, cadre endommagé 60/VI, éclaircie 20/V, les rayons du ciel qui disparaissent sur 47/VI, un trésor pour une bouchée de pain…",
+  "de": "Gesprungene Platte 11/II, beschädigter Rahmen 60/VI, Lichtstelle 20/V, die schwindenden Himmelsstrahlen auf 47/VI, ein Schatz für einen Pappenstiel…",
+  "es": "Plancha agrietada 11/II, marco dañado 60/VI, clara 20/V, los rayos del cielo que desaparecen en 47/VI, un tesoro por cuatro perras…",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "6cd3cea8aa": {
+  "cs": "Sazby, pošty doložené na vzácnějších zoubkováních, vlaková pošta a nejranější doložené použití.",
+  "en": "Rates, the post offices recorded on the scarcer perforations, the railway post and the earliest recorded use.",
+  "fr": "Tarifs, bureaux de poste attestés sur les dentelures plus rares, poste ambulante et premier usage attesté.",
+  "de": "Tarife, auf den selteneren Zähnungen belegte Postämter, Bahnpost und die früheste belegte Verwendung.",
+  "es": "Tarifas, oficinas de correos documentadas en los dentados más escasos, correo ferroviario y el uso más temprano documentado.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "45ad39b890": {
+  "cs": "Dopisy, pohlednice a poštovní doklady frankované známkou 15 h.",
+  "en": "Letters, postcards and postal documents franked with the 15 h stamp.",
+  "fr": "Lettres, cartes postales et documents postaux affranchis avec le timbre de 15 h.",
+  "de": "Briefe, Ansichtskarten und Postbelege, frankiert mit der 15-h-Marke.",
+  "es": "Cartas, tarjetas postales y documentos postales franqueados con el sello de 15 h.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "fd4a563e19": {
+  "cs": "Místa použití vzácnějších kombinací desek a zoubkování na interaktivní mapě.",
+  "en": "Where the scarcer plate and perforation combinations were used — on an interactive map.",
+  "fr": "Les lieux d’utilisation des combinaisons plus rares de planches et de dentelures, sur une carte interactive.",
+  "de": "Verwendungsorte der selteneren Kombinationen von Platten und Zähnungen auf einer interaktiven Karte.",
+  "es": "Los lugares de uso de las combinaciones más escasas de planchas y dentados, en un mapa interactivo.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "6eab49d989": {
+  "cs": "Neperforovaná 15h z desek V a VI a její poštovní použití na Slovensku v roce 1920.",
+  "en": "The imperforate 15h from plates V and VI and its postal use in Slovakia in 1920.",
+  "fr": "Le 15h non dentelé des planches V et VI et son usage postal en Slovaquie en 1920.",
+  "de": "Die ungezähnte 15h von den Platten V und VI und ihre postalische Verwendung in der Slowakei 1920.",
+  "es": "El 15h sin dentar de las planchas V y VI y su uso postal en Eslovaquia en 1920.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "57a523e119": {
+  "cs": "Známková pole, která mi ve sbírce ještě chybějí.",
+  "en": "The stamp fields still missing from my collection.",
+  "fr": "Les positions qui manquent encore à ma collection.",
+  "de": "Markenfelder, die in meiner Sammlung noch fehlen.",
+  "es": "Las posiciones que aún faltan en mi colección.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "5a96bd132b": {
+  "cs": "červen 1919 – duben 1921 (podle datovaných razítek ve statistice)",
+  "en": "June 1919 – April 1921 (based on the dated cancellations in the statistics)",
+  "fr": "juin 1919 – avril 1921 (d’après les oblitérations datées de la statistique)",
+  "de": "Juni 1919 – April 1921 (nach den datierten Stempeln der Statistik)",
+  "es": "junio de 1919 – abril de 1921 (según los matasellos fechados de la estadística)",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "0ae4dedaf1": {
+  "cs": "<strong>15h</strong> — Stránka <a href=\"15h/nevydana-7n.html\">Nevydaná 7N</a> má dva nové doklady z evidence Jozefa Džubáka: ústřižky poštovních průvodek z Humenného z 30.&nbsp;3.&nbsp;1920 s uherským razítkem Homonna, celkem tři známky z desky VI (ZP 91, 31 a 24). Doplněny jsou i v <a href=\"15h/posta.html\">seznamu pošt</a> a v <a href=\"15h/assets/cancel_map.html\">mapě</a>. Na stránce <a href=\"15h/svetliny.html\">Světliny</a> přibylo na desce I jedenáct polí se zakreslenou polohou světliny (7, 10, 19, 23, 28, 41, 62, 63, 72, 81 a 95) a na šesti dalších polích nové kusy; světlina je teď na desce I doložena na 27 polích a 108 kusech. <a href=\"15h/statistiky.html\">Statistika</a> eviduje 24 384 určených známek a 9 876 datovaných razítek. Ve <a href=\"15h/vyrobni-vady.html\">Výrobních vadách</a> přibyl mezi „bludnými kroužky“ otisk vlasu na známce z pole 35/I. Nová kapitola <a href=\"15h/vyrobni-vady.html#zanesena-forma\">Zanesené místo formy</a> ukazuje barevnou tečku v písmenu T na poli 23/III a její vývoj. Deska V má na stránce Světliny nově dvanáct zakreslených polí (1, 8, 9, 10, 14, 20, 22, 24, 25, 28, 86 a 100). Nově je světlina doložena i na desce VII: na poli 93, v horním pásu mezi písmeny S a T nápisu POŠTA. V <a href=\"15h/galerie.html\">Galerii pozic</a> mají pole nově značky: typy páté kresby, světliny a poškození desky; kliknutím na značku v legendě se zvýrazní jen tato pole.",
+  "en": "<strong>15h</strong> — The <a href=\"15h/nevydana-7n.html\">Unissued 7N</a> page has two new pieces from Jozef Džubák’s register: parcel-card sections from Humenné dated 30&nbsp;March&nbsp;1920 with the Hungarian cancel Homonna, three stamps from plate VI in all (fields 91, 31 and 24). They have also been added to the <a href=\"15h/posta.html\">office list</a> and the <a href=\"15h/assets/cancel_map.html\">map</a>. On the <a href=\"15h/svetliny.html\">White spots</a> page, plate I has eleven more fields with the position of the white spot marked (7, 10, 19, 23, 28, 41, 62, 63, 72, 81 and 95) and new pieces on six other fields; white spots are now recorded on 27 fields and 108 pieces of plate I. The <a href=\"15h/statistiky.html\">statistics</a> now cover 24,384 identified stamps and 9,876 dated cancels. In <a href=\"15h/vyrobni-vady.html\">Production flaws</a>, the print of a hair on a stamp from field 35/I has been added to the “wandering rings”. A new chapter, <a href=\"15h/vyrobni-vady.html#zanesena-forma\">A clogged spot on the forme</a>, shows a coloured dot in the letter T on field 23/III and how it developed. Plate V now has twelve fields marked on the White spots page (1, 8, 9, 10, 14, 20, 22, 24, 25, 28, 86 and 100). A white spot is now also recorded on plate VII: on field 93, in the top band between the letters S and T of POŠTA. In the <a href=\"15h/galerie.html\">Position gallery</a> the fields now carry markers: fifth-design types, white spots and plate damage; clicking a marker in the legend highlights only those fields.",
+  "fr": "<strong>15h</strong> — La page <a href=\"15h/nevydana-7n.html\">7N non émis</a> compte deux nouvelles pièces du registre de Jozef Džubák : des coupons de bulletins d’expédition de Humenné du 30&nbsp;mars&nbsp;1920 avec le cachet hongrois Homonna, soit trois timbres de la planche VI (positions 91, 31 et 24). Elles sont aussi ajoutées à la <a href=\"15h/posta.html\">liste des bureaux</a> et à la <a href=\"15h/assets/cancel_map.html\">carte</a>. Sur la page <a href=\"15h/svetliny.html\">Éclaircies</a>, la planche I compte onze positions de plus avec l’emplacement de l’éclaircie indiqué (7, 10, 19, 23, 28, 41, 62, 63, 72, 81 et 95) et de nouvelles pièces sur six autres positions ; l’éclaircie est désormais attestée sur 27 positions et 108 pièces de la planche I. Les <a href=\"15h/statistiky.html\">statistiques</a> recensent désormais 24 384 timbres attribués et 9 876 oblitérations datées. Dans les <a href=\"15h/vyrobni-vady.html\">Défauts de fabrication</a>, l’empreinte d’un cheveu sur un timbre de la position 35/I a été ajoutée aux « anneaux errants ». Un nouveau chapitre, <a href=\"15h/vyrobni-vady.html#zanesena-forma\">Un endroit encrassé de la forme</a>, montre un point de couleur dans la lettre T sur la position 23/III et son évolution. La planche V compte désormais douze positions reportées sur la page Éclaircies (1, 8, 9, 10, 14, 20, 22, 24, 25, 28, 86 et 100). Une éclaircie est désormais attestée aussi sur la planche VII : position 93, dans la bande supérieure entre les lettres S et T de POŠTA. Dans la <a href=\"15h/galerie.html\">Galerie des positions</a>, les positions portent désormais des repères : types du cinquième dessin, éclaircies et dégâts de planche ; un clic sur un repère de la légende ne met en évidence que ces positions.",
+  "de": "<strong>15h</strong> — Die Seite <a href=\"15h/nevydana-7n.html\">Nicht verausgabte 7N</a> hat zwei neue Belege aus dem Verzeichnis von Jozef Džubák: Paketkarten-Abschnitte aus Humenné vom 30.&nbsp;3.&nbsp;1920 mit dem ungarischen Stempel Homonna, insgesamt drei Marken von Platte VI (Felder 91, 31 und 24). Sie sind auch in der <a href=\"15h/posta.html\">Postamtsliste</a> und in der <a href=\"15h/assets/cancel_map.html\">Karte</a> ergänzt. Auf der Seite <a href=\"15h/svetliny.html\">Lichtstellen</a> hat Platte I elf weitere Felder mit eingezeichneter Lage der Lichtstelle (7, 10, 19, 23, 28, 41, 62, 63, 72, 81 und 95) und neue Stücke auf sechs weiteren Feldern; die Lichtstelle ist nun auf 27 Feldern und 108 Stücken der Platte I belegt. Die <a href=\"15h/statistiky.html\">Statistik</a> umfasst nun 24 384 bestimmte Marken und 9 876 datierte Stempel. In den <a href=\"15h/vyrobni-vady.html\">Herstellungsfehlern</a> kam bei den „wandernden Ringen“ der Abdruck eines Haares auf einer Marke von Feld 35/I hinzu. Ein neues Kapitel, <a href=\"15h/vyrobni-vady.html#zanesena-forma\">Verschmutzte Stelle der Druckform</a>, zeigt einen farbigen Punkt im Buchstaben T auf Feld 23/III und seine Entwicklung. Platte V hat auf der Seite Lichtstellen nun zwölf eingezeichnete Felder (1, 8, 9, 10, 14, 20, 22, 24, 25, 28, 86 und 100). Neu ist eine Lichtstelle auch auf Platte VII belegt: auf Feld 93, in der oberen Leiste zwischen den Buchstaben S und T von POŠTA. In der <a href=\"15h/galerie.html\">Positionsgalerie</a> tragen die Felder nun Markierungen: Typen der fünften Zeichnung, Lichtstellen und Plattenschäden; ein Klick auf eine Markierung in der Legende hebt nur diese Felder hervor.",
+  "es": "<strong>15h</strong> — La página <a href=\"15h/nevydana-7n.html\">7N no emitido</a> tiene dos nuevas piezas del registro de Jozef Džubák: cupones de boletines de expedición de Humenné del 30&nbsp;de marzo de&nbsp;1920 con el matasellos húngaro Homonna, tres sellos de la plancha VI en total (posiciones 91, 31 y 24). También se han añadido a la <a href=\"15h/posta.html\">lista de oficinas</a> y al <a href=\"15h/assets/cancel_map.html\">mapa</a>. En la página <a href=\"15h/svetliny.html\">Claras</a>, la plancha I tiene once posiciones más con la situación de la clara señalada (7, 10, 19, 23, 28, 41, 62, 63, 72, 81 y 95) y nuevas piezas en otras seis posiciones; la clara está ahora documentada en 27 posiciones y 108 piezas de la plancha I. Las <a href=\"15h/statistiky.html\">estadísticas</a> registran ahora 24 384 sellos atribuidos y 9 876 matasellos fechados. En <a href=\"15h/vyrobni-vady.html\">Defectos de fabricación</a> se ha añadido a los «anillos errantes» la impresión de un pelo en un sello de la posición 35/I. Un nuevo capítulo, <a href=\"15h/vyrobni-vady.html#zanesena-forma\">Un punto obstruido de la forma</a>, muestra un punto de color en la letra T en la posición 23/III y su evolución. La plancha V tiene ahora doce posiciones señaladas en la página Claras (1, 8, 9, 10, 14, 20, 22, 24, 25, 28, 86 y 100). También hay ahora una clara documentada en la plancha VII: en la posición 93, en la banda superior entre las letras S y T de POŠTA. En la <a href=\"15h/galerie.html\">Galería de posiciones</a> las posiciones llevan ahora marcas: tipos del quinto dibujo, claras y daños de plancha; al hacer clic en una marca de la leyenda se resaltan solo esas posiciones.",
+  "files": [
+   "novinky.html"
+  ],
+  "tag": "span"
  }
 }
