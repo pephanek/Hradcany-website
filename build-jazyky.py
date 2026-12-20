@@ -83,7 +83,7 @@ def collapse(raw,lang,tag='span'):
         buf.append(raw[last:]); raw=''.join(buf)
 
 # ---------------------------------------------------------------- preklad
-FORM=re.compile(r'^(ZP\s*\d+(\s*/+\s*(TD\s*)?[IVX]+)?|\d+\s*/+\s*[IVX]+|TD\s*[IVX]+)$')
+FORM=re.compile(r'^(ZP\s*\d+[ab]?(\s*/+\s*(TD\s*)?[IVX]+)?|\d+\s*/+\s*[IVX]+|TD\s*[IVX]+)$')
 def formula(cs,lang):
     """Oznaceni poli a desek: v cizich jazycich se drzi ceska zkratka ZP/TD,
     jen anglictina je rozepisuje. Ciste ciselne popisky se nepreklada."""
