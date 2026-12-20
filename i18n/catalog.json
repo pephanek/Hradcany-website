@@ -26591,5 +26591,38 @@
    "novinky.html"
   ],
   "tag": "span"
+ },
+ "3fd28d6c2f": {
+  "cs": "Drobná ostrá skvrna v horním pásu, mezi spirálami vlevo od nápisu POŠTA — viz detail níže. Pole 71/IV, zoubkování A.",
+  "en": "A small sharp spot in the top band, between the spirals to the left of the inscription POŠTA — see the detail below. Field 71/IV, perforation A.",
+  "de": "Ein kleiner, scharf begrenzter Fleck in der oberen Leiste, zwischen den Spiralen links von der Inschrift POŠTA — siehe Detail unten. Feld 71/IV, Zähnung A.",
+  "fr": "Une petite tache nette dans la bande supérieure, entre les spirales à gauche de l’inscription POŠTA — voir le détail ci-dessous. Case 71/IV, dentelure A.",
+  "es": "Una pequeña mancha nítida en la banda superior, entre las espirales a la izquierda de la inscripción POŠTA — véase el detalle abajo. Posición 71/IV, dentado A.",
+  "files": [
+   "15h/vyrobni-vady.html"
+  ],
+  "tag": "span"
+ },
+ "b9e4887d96": {
+  "cs": "Kus 5 — Drobná ostrá skvrna v horním pásu, mezi spirálami vlevo od nápisu POŠTA — viz detail níže. Pole 71/IV, zoubkování A.",
+  "en": "Item 5 — A small sharp spot in the top band, between the spirals to the left of the inscription POŠTA — see the detail below. Field 71/IV, perforation A.",
+  "de": "Stück 5 — Ein kleiner, scharf begrenzter Fleck in der oberen Leiste, zwischen den Spiralen links von der Inschrift POŠTA — siehe Detail unten. Feld 71/IV, Zähnung A.",
+  "fr": "Pièce 5 — Une petite tache nette dans la bande supérieure, entre les spirales à gauche de l’inscription POŠTA — voir le détail ci-dessous. Case 71/IV, dentelure A.",
+  "es": "Pieza 5 — Una pequeña mancha nítida en la banda superior, entre las espirales a la izquierda de la inscripción POŠTA — véase el detalle abajo. Posición 71/IV, dentado A.",
+  "files": [
+   "15h/vyrobni-vady.html"
+  ],
+  "tag": "span"
+ },
+ "a02aa8a549": {
+  "cs": "Detail kusu 5 — bílá tečka nad vlnovkou mezi spirálami; okraj je ostrý a okolní tisk je plně sytý.",
+  "en": "Detail of item 5 — a white dot above the wavy line between the spirals; its edge is sharp and the print around it is fully saturated.",
+  "de": "Detail von Stück 5 — ein weißer Punkt über der Wellenlinie zwischen den Spiralen; der Rand ist scharf und der Druck ringsum voll gesättigt.",
+  "fr": "Détail de la pièce 5 — un point blanc au-dessus de la ligne ondulée entre les spirales ; son bord est net et l’impression alentour est pleinement saturée.",
+  "es": "Detalle de la pieza 5 — un punto blanco sobre la línea ondulada entre las espirales; su borde es nítido y la impresión de alrededor está plenamente saturada.",
+  "files": [
+   "15h/vyrobni-vady.html"
+  ],
+  "tag": "span"
  }
 }
