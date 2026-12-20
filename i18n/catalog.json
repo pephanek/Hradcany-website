@@ -26668,5 +26668,90 @@
    "novinky.html"
   ],
   "tag": "span"
+ },
+ "c771e1d6c7": {
+  "cs": "Značky u polí:",
+  "en": "Markers on the fields:",
+  "fr": "Repères sur les positions :",
+  "de": "Markierungen an den Feldern:",
+  "es": "Marcas en las posiciones:",
+  "files": [
+   "15h/galerie-td1.html",
+   "15h/galerie-td2.html",
+   "15h/galerie-td3.html",
+   "15h/galerie-td4.html",
+   "15h/galerie-td5.html",
+   "15h/galerie-td6.html",
+   "15h/galerie-td7.html"
+  ],
+  "tag": "span"
+ },
+ "aea814f15f": {
+  "cs": "světlina",
+  "en": "white spot",
+  "fr": "éclaircie",
+  "de": "Lichtstelle",
+  "es": "clara",
+  "files": [
+   "15h/galerie-td1.html",
+   "15h/galerie-td2.html",
+   "15h/galerie-td3.html",
+   "15h/galerie-td4.html",
+   "15h/galerie-td5.html",
+   "15h/galerie-td6.html",
+   "15h/galerie-td7.html"
+  ],
+  "tag": "span"
+ },
+ "1b05d0d0e9": {
+  "cs": "zanesené místo formy",
+  "en": "clogged spot on the forme",
+  "fr": "endroit encrassé de la forme",
+  "de": "verschmutzte Stelle der Druckform",
+  "es": "punto obstruido de la forma",
+  "files": [
+   "15h/galerie-td1.html",
+   "15h/galerie-td2.html",
+   "15h/galerie-td3.html",
+   "15h/galerie-td4.html",
+   "15h/galerie-td5.html",
+   "15h/galerie-td6.html",
+   "15h/galerie-td7.html"
+  ],
+  "tag": "span"
+ },
+ "a0584f67ce": {
+  "cs": "Kliknutím na značku zvýrazníte jen tato pole.",
+  "en": "Click a marker to highlight only those fields.",
+  "fr": "Cliquez sur un repère pour ne mettre en évidence que ces positions.",
+  "de": "Ein Klick auf eine Markierung hebt nur diese Felder hervor.",
+  "es": "Haga clic en una marca para resaltar solo esas posiciones.",
+  "files": [
+   "15h/galerie-td1.html",
+   "15h/galerie-td2.html",
+   "15h/galerie-td3.html",
+   "15h/galerie-td4.html",
+   "15h/galerie-td5.html",
+   "15h/galerie-td6.html",
+   "15h/galerie-td7.html"
+  ],
+  "tag": "span"
+ },
+ "7ed3d297dc": {
+  "cs": "Raná deska; prasklá deska na ZP 11.",
+  "en": "Early plate; plate crack at field 11.",
+  "fr": "Planche précoce ; planche fissurée sur la position 11.",
+  "de": "Frühe Platte; Plattensprung auf Feld 11.",
+  "es": "Plancha temprana; plancha agrietada en la posición 11.",
+  "files": [
+   "15h/galerie-td1.html",
+   "15h/galerie-td2.html",
+   "15h/galerie-td3.html",
+   "15h/galerie-td4.html",
+   "15h/galerie-td5.html",
+   "15h/galerie-td6.html",
+   "15h/galerie-td7.html"
+  ],
+  "tag": "span"
  }
 }

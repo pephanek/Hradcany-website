@@ -106,3 +106,21 @@
     }
   }
 })();
+
+// galerie pozic: filtr podle znacek v legende
+(function () {
+  var lg = document.querySelector('.gal-legend'), g = document.querySelector('.gallery');
+  if (!lg || !g) return;
+  var bs = lg.querySelectorAll('button[data-k]');
+  bs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      bs.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      g.classList.toggle('filt', on);
+      g.querySelectorAll('.cell').forEach(function (c) {
+        c.classList.toggle('hit', on && c.classList.contains('k-' + b.getAttribute('data-k')));
+      });
+    });
+  });
+})();

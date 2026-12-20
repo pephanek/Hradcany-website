@@ -286,3 +286,20 @@ a.t7:hover{filter:brightness(1.12);text-decoration:none}
 .imggrid img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .imggrid figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem}
 @media (max-width:640px){.imggrid{grid-template-columns:repeat(2,1fr)!important}}
+
+/* galerie pozic: znacky systematickych znaku u poli */
+.gallery .cell .mk{position:absolute;left:3px;top:3px;display:flex;gap:2px;flex-wrap:wrap;max-width:calc(100% - 6px);pointer-events:none;z-index:1}
+.mk i,.gal-legend i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;height:15px;min-width:15px;padding:0 4px;border-radius:8px;font:700 9.5px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 0 0 1.5px rgba(255,255,255,.9);box-sizing:border-box}
+.m-is{background:#1f6b70;color:#fff}.m-iip{background:#2e7d4f;color:#fff}.m-iiap{background:#8a6d1a;color:#fff}
+.mk i.m-sv,.gal-legend i.m-sv{background:#a63a24;padding:0}.m-sv::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
+.mk i.m-dmg,.gal-legend i.m-dmg{background:#2b2420;padding:0 2px}
+.mk i.m-zan,.gal-legend i.m-zan{background:#fff;padding:0;box-shadow:0 0 0 1.5px #a63a24}.m-zan::before{content:"";width:7px;height:7px;border-radius:50%;background:#a63a24}
+.gal-legend{display:flex;flex-wrap:wrap;gap:.45rem .7rem;margin:.2rem 0 .9rem;align-items:center;font-size:.86rem}
+.gal-legend button{font:inherit;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;padding:.2rem .6rem;border:1px solid var(--line);border-radius:99px;background:#fff}
+.gal-legend button:hover{border-color:var(--brick)}
+.gal-legend button[aria-pressed="true"]{background:#f4e9e0;border-color:var(--brick)}
+.gal-legend button b{font-weight:600;color:var(--muted)}
+.gal-legend .h{color:var(--muted)}
+.gallery.filt .cell:not(.hit){opacity:.22}
+.lightbox .cap a.badge{text-decoration:none}
+.lightbox .cap a.badge:hover{filter:brightness(1.08)}
