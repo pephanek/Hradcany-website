@@ -27791,17 +27791,6 @@
   ],
   "tag": "span"
  },
- "1d71fb9fff": {
-  "cs": "Vada není na celém nákladu: ze 7 čitelných kusů ve sbírce chybí na jednom. Ukazuje ho druhý snímek.",
-  "en": "The flaw is not present on the whole printing: it is missing on one of the 7 legible copies in the collection, shown in the second picture.",
-  "fr": "Le défaut ne concerne pas tout le tirage : il manque sur l’un des 7 exemplaires lisibles de la collection, montré par la seconde image.",
-  "de": "Der Fehler betrifft nicht die ganze Auflage: Auf einem der 7 lesbaren Stücke der Sammlung fehlt er. Dieses zeigt das zweite Bild.",
-  "es": "El defecto no está en toda la tirada: falta en uno de los 7 ejemplares legibles de la colección, que muestra la segunda imagen.",
-  "files": [
-   "15h/deskove-vady.html"
-  ],
-  "tag": "span"
- },
  "0142f6d97c": {
   "cs": "Na žádném ze 7 čitelných kusů ve sbírce ani na obraze z referenční knihovny bod není. Čárkovaná značka ukazuje, kde má být.",
   "en": "Neither the 7 legible copies in the collection nor the image in the reference library shows the dot. The dashed marker shows where it should be.",
@@ -27870,6 +27859,17 @@
   "es": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Estadísticas</a> de uso: se han leído 19 parejas de las planchas V y VI con dentado C, es decir, 38 nuevos matasellos fechados, todos de abril (18 parejas de 1920 y una de 1921). Los matasellos fechados son ya 9 916. También es nueva una pareja vertical de la plancha III (posiciones 61 y 71) con dentado A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">mapa</a>), con lo que los sellos atribuidos son 24 388. La nueva página <a href=\"15h/deskove-vady.html\">Defectos de plancha de la Monografía</a> muestra los 62 defectos de las planchas I–VI que recoge la Monografía: dónde están en el sello y qué aspecto tienen. En la <a href=\"15h/galerie.html\">galería de posiciones</a> estas posiciones llevan la marca DV.",
   "files": [
    "novinky.html"
+  ],
+  "tag": "span"
+ },
+ "e0ee074773": {
+  "cs": "Vada není na celém nákladu: z 9 čitelných kusů ve sbírce chybí na 3. Vznikla tedy až během tisku, ne při výrobě desky. Druhý snímek ukazuje kus bez vady.",
+  "en": "The flaw is not present on the whole printing: it is missing on 3 of the 9 legible copies in the collection. It therefore arose during printing, not when the plate was made. The second picture shows a copy without it.",
+  "fr": "Le défaut ne concerne pas tout le tirage : il manque sur 3 des 9 exemplaires lisibles de la collection. Il est donc apparu pendant l’impression et non lors de la fabrication de la planche. La seconde image montre un exemplaire sans défaut.",
+  "de": "Der Fehler betrifft nicht die ganze Auflage: Auf 3 von 9 lesbaren Stücken der Sammlung fehlt er. Er entstand also erst während des Drucks, nicht bei der Plattenherstellung. Das zweite Bild zeigt ein Stück ohne Fehler.",
+  "es": "El defecto no está en toda la tirada: falta en 3 de los 9 ejemplares legibles de la colección. Surgió, por tanto, durante la impresión y no al fabricar la plancha. La segunda imagen muestra un ejemplar sin él.",
+  "files": [
+   "15h/deskove-vady.html"
   ],
   "tag": "span"
  }
