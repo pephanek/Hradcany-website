@@ -27538,17 +27538,6 @@
   ],
   "tag": "span"
  },
- "03e0420764": {
-  "cs": "Zúžení nožky P je různě silné, od náznaku po úplné přerušení.",
-  "en": "The narrowing of the P varies in strength, from a hint to a complete break.",
-  "fr": "Le rétrécissement du P est plus ou moins marqué, de la simple trace à l’interruption complète.",
-  "de": "Die Verengung des P ist unterschiedlich stark, von der Andeutung bis zur völligen Unterbrechung.",
-  "es": "El estrechamiento de la P varía, desde un indicio hasta la interrupción completa.",
-  "files": [
-   "15h/deskove-vady.html"
-  ],
-  "tag": "span"
- },
  "326934304b": {
   "cs": "Dva bílé body mezi N a S (SLOVENSKÁ).",
   "en": "Two white dots between the N and the S (SLOVENSKÁ).",
@@ -27747,17 +27736,6 @@
   ],
   "tag": "span"
  },
- "bd71b08603": {
-  "cs": "Vada se během tisku vyvíjela, druhý snímek ukazuje pozdější stav. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Celý článek</a>",
-  "en": "The flaw developed during printing; the second picture shows a later state. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Full article</a>",
-  "fr": "Le défaut a évolué au cours de l’impression ; la seconde image montre un état plus tardif. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Article complet</a>",
-  "de": "Der Fehler hat sich während des Drucks entwickelt, das zweite Bild zeigt einen späteren Zustand. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Zum Artikel</a>",
-  "es": "El defecto evolucionó durante la impresión; la segunda imagen muestra un estado posterior. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Artículo completo</a>",
-  "files": [
-   "15h/deskove-vady.html"
-  ],
-  "tag": "span"
- },
  "e4ea82d399": {
   "cs": "Nápadné vady vybrané Monografií mají vlastní stránku <a href=\"deskove-vady.html\">Monografické deskové vady</a>.",
   "en": "The conspicuous ones singled out by the Monograph have their own page, <a href=\"deskove-vady.html\">Monograph plate flaws</a>.",
@@ -27829,17 +27807,6 @@
   ],
   "tag": "span"
  },
- "4b0f67e0fa": {
-  "cs": "Na hodnotě 15h jich Monografie uvádí 62, všechny na deskách I–VI; pro desku VII žádnou nemá. V něčem je ale už překonaná: některé vady nejsou na celém nákladu známky, takže nevznikly při výrobě tiskové desky, ale až během tisku, nebo se vůbec nepotvrdily. V přehledu zůstávají, jsou ale označené jako neplatné deskové vady.",
-  "en": "For the 15h value the Monograph lists 62 of them, all on plates I–VI; it has none for plate VII. In some respects, however, it has been superseded: some flaws are not present on the whole printing of the stamp, so they did not arise when the plate was made but only during printing, or they have not been confirmed at all. They stay in this overview but are marked as invalid plate flaws.",
-  "fr": "Pour la valeur de 15h, la Monographie en cite 62, tous sur les planches I à VI ; elle n’en donne aucun pour la planche VII. Sur certains points, elle est toutefois dépassée : certains défauts ne concernent pas tout le tirage du timbre ; ils ne sont donc pas nés lors de la fabrication de la planche, mais seulement pendant l’impression, ou n’ont pas été confirmés du tout. Ils restent dans cet aperçu, mais sont signalés comme défauts de planche non valables.",
-  "de": "Beim Wert 15h führt die Monographie 62 davon auf, alle auf den Platten I–VI; für die Platte VII nennt sie keinen. In manchem ist sie jedoch überholt: Einige Fehler betreffen nicht die ganze Auflage der Marke, entstanden also nicht bei der Herstellung der Druckplatte, sondern erst während des Drucks, oder sie haben sich gar nicht bestätigt. In der Übersicht bleiben sie, sind aber als ungültige Plattenfehler gekennzeichnet.",
-  "es": "Para el valor de 15h la Monografía recoge 62, todos en las planchas I–VI; para la plancha VII no indica ninguno. En algunos puntos, sin embargo, ha quedado superada: ciertos defectos no están en toda la tirada del sello, de modo que no surgieron al fabricar la plancha, sino durante la impresión, o no se han confirmado en absoluto. Siguen en este resumen, pero marcados como defectos de plancha no válidos.",
-  "files": [
-   "15h/deskove-vady.html"
-  ],
-  "tag": "span"
- },
  "e5d430cacb": {
   "cs": "neplatná desková vada",
   "en": "invalid plate flaw",
@@ -27871,18 +27838,8 @@
   "files": [
    "15h/galerie-td3.html",
    "15h/galerie-td4.html",
+   "15h/galerie-td5.html",
    "15h/galerie-td6.html"
-  ],
-  "tag": "span"
- },
- "70a211e1d5": {
-  "cs": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Statistika</a> používání: přečteno 19 dvojic z desek V a VI se zoubkováním C, tedy 38 nových datovaných razítek, vesměs z dubna (18 dvojic 1920, jedna 1921). Datovaných razítek je nyní 9 916. Nově je v evidenci i svislá dvojice z desky III (ZP 61 a 71) se zoubkováním A z Litomyšle (<a href=\"15h/assets/cancel_map.html\">mapa</a>); určených známek je tak 24 388. Nová stránka <a href=\"15h/deskove-vady.html\">Monografické deskové vady</a> ukazuje všech 62 vad z desek I–VI, které uvádí Monografie: kde na známce jsou a jak vypadají. V <a href=\"15h/galerie.html\">galerii pozic</a> mají tato pole značku DV. Tři z těchto vad jsou označené jako neplatné, protože nejsou na celém nákladu nebo se nepotvrdily. Na stránce <a href=\"15h/nevydana-7n.html\">Nevydaná 7N</a> přibyla rozstřižená svislá třípáska z Rovňan ze 14. srpna 1920 (ZP 80, 90 a 100 desky VI).",
-  "en": "<strong>15h</strong> — Usage <a href=\"15h/statistiky.html\">statistics</a>: 19 pairs from plates V and VI with perforation C have been read, adding 38 dated cancels, all from April (18 pairs in 1920, one in 1921). There are now 9,916 dated cancels. Also new is a vertical pair from plate III (fields 61 and 71) with perforation A used in Litomyšl (<a href=\"15h/assets/cancel_map.html\">map</a>), bringing the identified stamps to 24,388. A new page, <a href=\"15h/deskove-vady.html\">Monograph plate flaws</a>, shows all 62 flaws from plates I–VI listed by the Monograph: where they are on the stamp and what they look like. In the <a href=\"15h/galerie.html\">position gallery</a> these fields carry the marker DV. Three of these flaws are marked as invalid because they are not present on the whole printing or have not been confirmed. The <a href=\"15h/nevydana-7n.html\">Unissued 7N</a> page now includes a vertical strip of three, cut apart, from Rovňany, 14 August 1920 (fields 80, 90 and 100 of plate VI).",
-  "fr": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Statistiques</a> d’utilisation : 19 paires des planches V et VI à dentelure C ont été lues, soit 38 nouvelles oblitérations datées, toutes d’avril (18 paires en 1920, une en 1921). On compte désormais 9 916 oblitérations datées. S’y ajoute une paire verticale de la planche III (positions 61 et 71) à dentelure A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">carte</a>), ce qui porte le total à 24 388 timbres attribués. Une nouvelle page, <a href=\"15h/deskove-vady.html\">Défauts de planche de la Monographie</a>, montre les 62 défauts des planches I à VI cités par la Monographie : leur emplacement sur le timbre et leur aspect. Dans la <a href=\"15h/galerie.html\">galerie des positions</a>, ces positions portent le repère DV. Trois de ces défauts sont signalés comme non valables, car ils ne concernent pas tout le tirage ou n’ont pas été confirmés. La page <a href=\"15h/nevydana-7n.html\">7N non émis</a> s’enrichit d’une bande verticale de trois, séparée aux ciseaux, de Rovňany, 14 août 1920 (positions 80, 90 et 100 de la planche VI).",
-  "de": "<strong>15h</strong> — Verwendungs-<a href=\"15h/statistiky.html\">Statistik</a>: 19 Paare der Platten V und VI mit Zähnung C wurden abgelesen, das sind 38 neue datierte Stempel, alle vom April (18 Paare 1920, eines 1921). Damit liegen 9 916 datierte Stempel vor. Neu erfasst ist auch ein senkrechtes Paar von Platte III (Felder 61 und 71) mit Zähnung A aus Litomyšl (<a href=\"15h/assets/cancel_map.html\">Karte</a>); damit sind 24 388 Marken bestimmt. Die neue Seite <a href=\"15h/deskove-vady.html\">Plattenfehler nach der Monographie</a> zeigt alle 62 in der Monographie aufgeführten Fehler der Platten I–VI: wo sie auf der Marke sitzen und wie sie aussehen. In der <a href=\"15h/galerie.html\">Positionsgalerie</a> tragen diese Felder die Markierung DV. Drei dieser Fehler sind als ungültig gekennzeichnet, weil sie nicht die ganze Auflage betreffen oder sich nicht bestätigt haben. Auf der Seite <a href=\"15h/nevydana-7n.html\">Nicht verausgabte 7N</a> ist ein auseinandergeschnittener senkrechter Dreierstreifen aus Rovňany vom 14. August 1920 hinzugekommen (Felder 80, 90 und 100 der Platte VI).",
-  "es": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Estadísticas</a> de uso: se han leído 19 parejas de las planchas V y VI con dentado C, es decir, 38 nuevos matasellos fechados, todos de abril (18 parejas de 1920 y una de 1921). Los matasellos fechados son ya 9 916. También es nueva una pareja vertical de la plancha III (posiciones 61 y 71) con dentado A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">mapa</a>), con lo que los sellos atribuidos son 24 388. La nueva página <a href=\"15h/deskove-vady.html\">Defectos de plancha de la Monografía</a> muestra los 62 defectos de las planchas I–VI que recoge la Monografía: dónde están en el sello y qué aspecto tienen. En la <a href=\"15h/galerie.html\">galería de posiciones</a> estas posiciones llevan la marca DV. Tres de estos defectos están marcados como no válidos porque no están en toda la tirada o no se han confirmado. En la página <a href=\"15h/nevydana-7n.html\">7N no emitido</a> se ha añadido una tira vertical de tres, cortada, de Rovňany, 14 de agosto de 1920 (posiciones 80, 90 y 100 de la plancha VI).",
-  "files": [
-   "novinky.html"
   ],
   "tag": "span"
  },
@@ -27905,6 +27862,50 @@
   "fr": "L’ordre des bureaux et la numérotation des pièces (#bureau.pièce) suivent le registre de Jozef ; les légendes indiquent le type de pièce, la date du cachet, la position et la planche selon sa détermination, ainsi que le type de cachet. Cliquez sur une image pour l’ouvrir en taille réelle. Une partie des illustrations provient également des collections de J. Chudoba, P. Lexmann, V. Renč, J. Sevenhuijsen et J. Springer et d’offres de ventes aux enchères (Burda Auction, Filatelie Stošek) ; les pièces issues des enchères portent leur filigrane.",
   "files": [
    "15h/nevydana-7n.html"
+  ],
+  "tag": "span"
+ },
+ "3f7830aac4": {
+  "cs": "Na hodnotě 15h jich Monografie uvádí 62, všechny na deskách I–VI; pro desku VII žádnou nemá. V něčem je ale už překonaná: některé vady nejsou stálé na celém nákladu známky, takže nevznikly při výrobě tiskové desky, ale až během tisku, nebo se vůbec nepotvrdily. V přehledu zůstávají, jsou ale označené jako neplatné deskové vady.",
+  "en": "For the 15h value the Monograph lists 62 of them, all on plates I–VI; it has none for plate VII. In some respects, however, it has been superseded: some flaws are not constant across the whole printing of the stamp, so they did not arise when the plate was made but only during printing, or they have not been confirmed at all. They stay in this overview but are marked as invalid plate flaws.",
+  "fr": "Pour la valeur de 15h, la Monographie en cite 62, tous sur les planches I à VI ; elle n’en donne aucun pour la planche VII. Sur certains points, elle est toutefois dépassée : certains défauts ne sont pas constants sur tout le tirage du timbre ; ils ne sont donc pas nés lors de la fabrication de la planche, mais seulement pendant l’impression, ou n’ont pas été confirmés du tout. Ils restent dans cet aperçu, mais sont signalés comme défauts de planche non valables.",
+  "de": "Beim Wert 15h führt die Monographie 62 davon auf, alle auf den Platten I–VI; für die Platte VII nennt sie keinen. In manchem ist sie jedoch überholt: Einige Fehler sind nicht über die ganze Auflage der Marke konstant, entstanden also nicht bei der Herstellung der Druckplatte, sondern erst während des Drucks, oder sie haben sich gar nicht bestätigt. In der Übersicht bleiben sie, sind aber als ungültige Plattenfehler gekennzeichnet.",
+  "es": "Para el valor de 15h la Monografía recoge 62, todos en las planchas I–VI; para la plancha VII no indica ninguno. En algunos puntos, sin embargo, ha quedado superada: ciertos defectos no son constantes en toda la tirada del sello, de modo que no surgieron al fabricar la plancha, sino durante la impresión, o no se han confirmado en absoluto. Siguen en este resumen, pero marcados como defectos de plancha no válidos.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "8b9c928986": {
+  "cs": "Zúžení nožky P kolísá od náznaku po úplné přerušení, nejde tedy o stálou deskovou vadu. Seříznutý podpis MUCHA mají všechny kusy stejně.",
+  "en": "The narrowing of the P fluctuates from a hint to a complete break, so it is not a constant plate flaw. The trimmed MUCHA signature is the same on all copies.",
+  "fr": "Le rétrécissement du P varie de la simple trace à l’interruption complète ; il ne s’agit donc pas d’un défaut de planche constant. La signature MUCHA rognée est identique sur tous les exemplaires.",
+  "de": "Die Verengung des P schwankt von der Andeutung bis zur völligen Unterbrechung, es handelt sich also nicht um einen konstanten Plattenfehler. Die beschnittene Signatur MUCHA ist bei allen Stücken gleich.",
+  "es": "El estrechamiento de la P varía desde un indicio hasta la interrupción completa, de modo que no es un defecto de plancha constante. La firma MUCHA recortada es igual en todos los ejemplares.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "425de69e49": {
+  "cs": "Vada byla během tisku pozměněna mechanickým poškozením tiskové desky. Druhý snímek ukazuje pozdější stav. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Celý článek</a>",
+  "en": "During printing the flaw was altered by mechanical damage to the printing plate. The second picture shows the later state. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Full article</a>",
+  "fr": "Au cours de l’impression, le défaut a été modifié par un dommage mécanique de la planche. La seconde image montre l’état plus tardif. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Article complet</a>",
+  "de": "Der Fehler wurde während des Drucks durch eine mechanische Beschädigung der Druckplatte verändert. Das zweite Bild zeigt den späteren Zustand. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Zum Artikel</a>",
+  "es": "Durante la impresión el defecto fue alterado por un daño mecánico de la plancha. La segunda imagen muestra el estado posterior. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Artículo completo</a>",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "4819e877f3": {
+  "cs": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Statistika</a> používání: přečteno 19 dvojic z desek V a VI se zoubkováním C, tedy 38 nových datovaných razítek, vesměs z dubna (18 dvojic 1920, jedna 1921). Datovaných razítek je nyní 9 916. Nově je v evidenci i svislá dvojice z desky III (ZP 61 a 71) se zoubkováním A z Litomyšle (<a href=\"15h/assets/cancel_map.html\">mapa</a>); určených známek je tak 24 388. Nová stránka <a href=\"15h/deskove-vady.html\">Monografické deskové vady</a> ukazuje všech 62 vad z desek I–VI, které uvádí Monografie: kde na známce jsou a jak vypadají. V <a href=\"15h/galerie.html\">galerii pozic</a> mají tato pole značku DV. Čtyři z těchto vad jsou označené jako neplatné, protože nejsou stálé na celém nákladu nebo se nepotvrdily. Na stránce <a href=\"15h/nevydana-7n.html\">Nevydaná 7N</a> přibyla rozstřižená svislá třípáska z Rovňan ze 14. srpna 1920 (ZP 80, 90 a 100 desky VI).",
+  "en": "<strong>15h</strong> — Usage <a href=\"15h/statistiky.html\">statistics</a>: 19 pairs from plates V and VI with perforation C have been read, adding 38 dated cancels, all from April (18 pairs in 1920, one in 1921). There are now 9,916 dated cancels. Also new is a vertical pair from plate III (fields 61 and 71) with perforation A used in Litomyšl (<a href=\"15h/assets/cancel_map.html\">map</a>), bringing the identified stamps to 24,388. A new page, <a href=\"15h/deskove-vady.html\">Monograph plate flaws</a>, shows all 62 flaws from plates I–VI listed by the Monograph: where they are on the stamp and what they look like. In the <a href=\"15h/galerie.html\">position gallery</a> these fields carry the marker DV. Four of these flaws are marked as invalid because they are not constant across the whole printing or have not been confirmed. The <a href=\"15h/nevydana-7n.html\">Unissued 7N</a> page now includes a vertical strip of three, cut apart, from Rovňany, 14 August 1920 (fields 80, 90 and 100 of plate VI).",
+  "fr": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Statistiques</a> d’utilisation : 19 paires des planches V et VI à dentelure C ont été lues, soit 38 nouvelles oblitérations datées, toutes d’avril (18 paires en 1920, une en 1921). On compte désormais 9 916 oblitérations datées. S’y ajoute une paire verticale de la planche III (positions 61 et 71) à dentelure A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">carte</a>), ce qui porte le total à 24 388 timbres attribués. Une nouvelle page, <a href=\"15h/deskove-vady.html\">Défauts de planche de la Monographie</a>, montre les 62 défauts des planches I à VI cités par la Monographie : leur emplacement sur le timbre et leur aspect. Dans la <a href=\"15h/galerie.html\">galerie des positions</a>, ces positions portent le repère DV. Quatre de ces défauts sont signalés comme non valables, car ils ne sont pas constants sur tout le tirage ou n’ont pas été confirmés. La page <a href=\"15h/nevydana-7n.html\">7N non émis</a> s’enrichit d’une bande verticale de trois, séparée aux ciseaux, de Rovňany, 14 août 1920 (positions 80, 90 et 100 de la planche VI).",
+  "de": "<strong>15h</strong> — Verwendungs-<a href=\"15h/statistiky.html\">Statistik</a>: 19 Paare der Platten V und VI mit Zähnung C wurden abgelesen, das sind 38 neue datierte Stempel, alle vom April (18 Paare 1920, eines 1921). Damit liegen 9 916 datierte Stempel vor. Neu erfasst ist auch ein senkrechtes Paar von Platte III (Felder 61 und 71) mit Zähnung A aus Litomyšl (<a href=\"15h/assets/cancel_map.html\">Karte</a>); damit sind 24 388 Marken bestimmt. Die neue Seite <a href=\"15h/deskove-vady.html\">Plattenfehler nach der Monographie</a> zeigt alle 62 in der Monographie aufgeführten Fehler der Platten I–VI: wo sie auf der Marke sitzen und wie sie aussehen. In der <a href=\"15h/galerie.html\">Positionsgalerie</a> tragen diese Felder die Markierung DV. Vier dieser Fehler sind als ungültig gekennzeichnet, weil sie nicht über die ganze Auflage konstant sind oder sich nicht bestätigt haben. Auf der Seite <a href=\"15h/nevydana-7n.html\">Nicht verausgabte 7N</a> ist ein auseinandergeschnittener senkrechter Dreierstreifen aus Rovňany vom 14. August 1920 hinzugekommen (Felder 80, 90 und 100 der Platte VI).",
+  "es": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Estadísticas</a> de uso: se han leído 19 parejas de las planchas V y VI con dentado C, es decir, 38 nuevos matasellos fechados, todos de abril (18 parejas de 1920 y una de 1921). Los matasellos fechados son ya 9 916. También es nueva una pareja vertical de la plancha III (posiciones 61 y 71) con dentado A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">mapa</a>), con lo que los sellos atribuidos son 24 388. La nueva página <a href=\"15h/deskove-vady.html\">Defectos de plancha de la Monografía</a> muestra los 62 defectos de las planchas I–VI que recoge la Monografía: dónde están en el sello y qué aspecto tienen. En la <a href=\"15h/galerie.html\">galería de posiciones</a> estas posiciones llevan la marca DV. Cuatro de estos defectos están marcados como no válidos porque no son constantes en toda la tirada o no se han confirmado. En la página <a href=\"15h/nevydana-7n.html\">7N no emitido</a> se ha añadido una tira vertical de tres, cortada, de Rovňany, 14 de agosto de 1920 (posiciones 80, 90 y 100 de la plancha VI).",
+  "files": [
+   "novinky.html"
   ],
   "tag": "span"
  }
