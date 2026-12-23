@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Defectos de plancha — Hradčany 15h</title>
+<link rel="icon" type="image/svg+xml" href="../../15h/assets/favicon.svg">
+<meta property="og:title" content="Defectos de plancha — Hradčany 15h">
+<meta property="og:description" content="Hradčany 15h — sitio especializado: planchas de impresión, galería de posiciones, tipos, estadísticas.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="description" content="Hradčany 15h (POFIS 7) — sitio especializado: planchas de impresión, matices, tipos, dentados, estadísticas.">
+<link rel="stylesheet" href="../../15h/css/style.css">
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3238fffc2414045a9fa85609c50e8e4"}'></script><!-- End Cloudflare Web Analytics -->
+<link rel="alternate" hreflang="cs" href="../../15h/deskove-vady.html">
+<link rel="alternate" hreflang="en" href="../../en/15h/deskove-vady.html">
+<link rel="alternate" hreflang="fr" href="../../fr/15h/deskove-vady.html">
+<link rel="alternate" hreflang="de" href="../../de/15h/deskove-vady.html">
+<link rel="alternate" hreflang="es" href="../../es/15h/deskove-vady.html">
+<link rel="alternate" hreflang="x-default" href="../../15h/deskove-vady.html">
+</head>
+<body class="lang-es">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="badge15">15h</span>
+      <span>
+        <span class="title">Hradčany 15h</span>
+        <span class="subtitle">rojo ladrillo · POFIS 7 · 1919</span>
+      </span>
+    </a>
+    <div class="lang-switch"><a href="../../15h/deskove-vady.html" hreflang="cs">CZ</a><a href="../../en/15h/deskove-vady.html" hreflang="en">EN</a><a href="../../fr/15h/deskove-vady.html" hreflang="fr">FR</a><a href="../../de/15h/deskove-vady.html" hreflang="de">DE</a><span class="active">ES</span></div>
+    <button class="nav-toggle">&#9776;</button>
+  </div>
+  <nav class="site-nav"><div class="nav-inner"><a class="nav-up" href="../index.html">&#8592; Emisión Hradčany</a><a href="index.html">Resumen</a><a href="knihtisk.html">Tipografía</a><a href="zkusebni-tisky.html">Pruebas</a><a href="barvy.html">Colores y matices</a><a href="tiskove-desky.html">Planchas de impresión</a><a href="galerie.html">Galería de posiciones</a><a href="komparator.html">Comparador de posiciones</a><a href="typy.html">Tipos</a><a href="zoubkovani.html" >Dentado</a><a href="deskove-vady.html" class="current">Defectos de plancha</a><a href="vyrobni-vady.html">Defectos de fabricación</a><a href="svetliny.html">Claras</a><a href="statistiky.html">Estadísticas</a><a href="clanky.html">Artículos</a><a href="posta.html">Uso postal</a><a href="zasilky.html">Ejemplos de uso</a><a href="mapa.html">Mapa de matasellos</a><a href="nevydana-7n.html">7N no emitido</a><a href="shanim.html">Busco</a></div></nav>
+</header>
+<main>
+<div class="dv">
+<style>
+.dv-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.dv-tab{font:700 1rem Georgia,"Times New Roman",serif;cursor:pointer;min-height:44px;padding:.35rem .9rem;border:1px solid #cbbfb3;border-radius:8px;background:#fff;color:var(--ink)}
+.dv-tab small{font:400 .8rem "Segoe UI",system-ui,sans-serif;opacity:.8;margin-left:.35rem}
+.dv-tab.on{background:var(--brick-dark);border-color:var(--brick-dark);color:#fff}
+.dv-tab:focus-visible,.dv a.dv-pin:focus-visible,.dv a.dv-cell:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dv-js .dv-plate{display:none}.dv-js .dv-plate.on{display:block}
+.dv-wrap{display:flex;flex-wrap:wrap;gap:1.75rem;align-items:flex-start}
+.dv-schema{flex:1.35 1 420px;min-width:0}
+.dv-map{position:relative;border:1px solid var(--line);border-radius:8px;background:#fbf7f2}
+.dv-map img{display:block;width:100%;height:auto;border:0;border-radius:8px}
+.dv a.dv-pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;box-sizing:border-box;border-radius:50%;border:2px solid #fff;background:var(--brick);color:#fff;font:700 13px/26px "Segoe UI",system-ui,sans-serif;text-align:center;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.dv a.dv-pin.hv,.dv a.dv-pin:hover{background:var(--ink);z-index:2}
+.dv-side{flex:1 1 320px;min-width:0}.dv-side h3{margin:0 0 .6rem}
+.dv-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+.dv-cell{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;border-radius:5px;background:#f4eee8;color:#6b5d52;font:400 13px/1 "Segoe UI",system-ui,sans-serif}
+.dv a.dv-cell{background:var(--brick);color:#fff;font-weight:700;text-decoration:none}
+.dv a.dv-cell.hv,.dv a.dv-cell:hover{background:var(--ink)}
+.dv-opt{display:flex;align-items:center;gap:.6rem;min-height:44px;cursor:pointer;font-size:.92rem}.dv-opt input{width:20px;height:20px;accent-color:var(--brick)}
+.dv-plate h2{margin-top:2rem}
+.dv .dv-list{display:grid;grid-template-columns:repeat(auto-fill,300px);justify-content:space-between;gap:2.2rem 1.5rem}
+.dv-card{min-width:0;scroll-margin-top:9.5rem;border-radius:4px}.dv-card.two{grid-column:span 2}
+.dv-card:target,.dv-card.sel{outline:3px solid var(--accent);outline-offset:9px}
+.dv-card h3{margin:0 0 .4rem;font-size:1.05rem}
+.dv-pics{display:grid;grid-template-columns:repeat(auto-fill,300px);justify-content:space-between;gap:.8rem 1.5rem}
+.dv-det{position:relative;width:300px;max-width:100%;aspect-ratio:1/1}
+.dv-det>img{display:block;width:100%;height:100%;border:1px solid var(--line);border-radius:6px}
+.dv-det i{position:absolute;box-sizing:border-box;border:3px solid #0a3d91;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.85),inset 0 0 0 2px rgba(255,255,255,.85)}
+.dv-det i.bez{border-color:#6f6f6f}.dv-det i.neni{border-color:#6f6f6f;border-style:dashed;box-shadow:none}
+.dv-nomark .dv-det i{display:none}
+.dv-info{display:flex;gap:12px;align-items:flex-start;margin-top:.6rem}
+.dv-info>div:last-child{flex:1 1 0;min-width:0}.dv-info p{margin:0}
+.dv .cell{width:92px}.dv .cell img{aspect-ratio:900/769}
+.dv-ml{display:block;font-size:.72rem;color:var(--muted);margin-top:.15rem;text-align:center}
+.dv .dv-note{font-size:.88rem;color:#5d4f44;margin:.45rem 0 0}
+@media(max-width:760px){.dv .dv-list{justify-content:center}.dv-card.two{grid-column:auto}}
+@media(max-width:640px){.dv a.dv-pin{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:11px;line-height:20px}.dv-cell{font-size:11px}}
+</style>
+<div class="section">
+  <h1>Defectos de plancha</h1>
+  <p>Un defecto de plancha es una desviación constante del dibujo en una posición de una sola plancha. Se repite en cada pliego y por eso permite identificar la posición y la plancha. Casi todas las posiciones tienen alguna pequeña desviación; la Monografía de los sellos checoslovacos seleccionó las más llamativas, que se coleccionan por sí mismas.</p>
+  <p>En el valor de 15h son 62 posiciones de las planchas I–VI. La página las muestra en ejemplares de mi colección. Para la plancha VII la selección no recoge ningún defecto.</p>
+  <p>La mayoría de los defectos son realmente constantes y aparecen en prácticamente todos los ejemplares de la posición. Las excepciones se describen en cada caso. En una impresión muy empastada o, al contrario, débil, un defecto pequeño puede desaparecer.</p>
+</div>
+<div class="section" id="mapa">
+  <h2>Dónde están los defectos en el sello</h2>
+  <p>Elija una plancha. El número es la posición; haga clic en un punto o en una posición para ir al defecto.</p>
+  <div class="dv-tabs"><button type="button" class="dv-tab on" data-td="1">TD I<small>12</small></button><button type="button" class="dv-tab" data-td="2">TD II<small>14</small></button><button type="button" class="dv-tab" data-td="3">TD III<small>7</small></button><button type="button" class="dv-tab" data-td="4">TD IV<small>6</small></button><button type="button" class="dv-tab" data-td="5">TD V<small>13</small></button><button type="button" class="dv-tab" data-td="6">TD VI<small>10</small></button></div>
+  <div class="dv-plate on" data-td="1">
+  <div class="dv-wrap">
+    <div class="dv-schema"><div class="dv-map"><img src="../../15h/assets/img/svetliny/schema-15h.jpg" width="1000" height="865" alt="Esquema del diseño del sello de 15h con los lugares de los defectos de plancha"><a class="dv-pin" href="#td1-zp4" data-f="td1-zp4" style="left:54.0%;top:80.8%">4</a><a class="dv-pin" href="#td1-zp11" data-f="td1-zp11" style="left:52.3%;top:93.9%">11</a><a class="dv-pin" href="#td1-zp18" data-f="td1-zp18" style="left:16.1%;top:97.7%">18</a><a class="dv-pin" href="#td1-zp46" data-f="td1-zp46" style="left:31.4%;top:6.6%">46</a><a class="dv-pin" href="#td1-zp48" data-f="td1-zp48" style="left:93.0%;top:6.3%">48</a><a class="dv-pin" href="#td1-zp49" data-f="td1-zp49" style="left:19.4%;top:7.2%">49</a><a class="dv-pin" href="#td1-zp59" data-f="td1-zp59" style="left:14.8%;top:6.5%">59</a><a class="dv-pin" href="#td1-zp68" data-f="td1-zp68" style="left:4.9%;top:6.6%">68</a><a class="dv-pin" href="#td1-zp79" data-f="td1-zp79" style="left:70.5%;top:6.9%">79</a><a class="dv-pin" href="#td1-zp86" data-f="td1-zp86" style="left:11.0%;top:94.2%">86</a><a class="dv-pin" href="#td1-zp96" data-f="td1-zp96" style="left:61.6%;top:15.5%">96</a><a class="dv-pin" href="#td1-zp100" data-f="td1-zp100" style="left:61.6%;top:90.6%">100</a></div></div>
+    <div class="dv-side"><h3>Posiciones en el pliego</h3><div class="dv-grid"><span class="dv-cell">1</span><span class="dv-cell">2</span><span class="dv-cell">3</span><a class="dv-cell" href="#td1-zp4" data-f="td1-zp4">4</a><span class="dv-cell">5</span><span class="dv-cell">6</span><span class="dv-cell">7</span><span class="dv-cell">8</span><span class="dv-cell">9</span><span class="dv-cell">10</span><a class="dv-cell" href="#td1-zp11" data-f="td1-zp11">11</a><span class="dv-cell">12</span><span class="dv-cell">13</span><span class="dv-cell">14</span><span class="dv-cell">15</span><span class="dv-cell">16</span><span class="dv-cell">17</span><a class="dv-cell" href="#td1-zp18" data-f="td1-zp18">18</a><span class="dv-cell">19</span><span class="dv-cell">20</span><span class="dv-cell">21</span><span class="dv-cell">22</span><span class="dv-cell">23</span><span class="dv-cell">24</span><span class="dv-cell">25</span><span class="dv-cell">26</span><span class="dv-cell">27</span><span class="dv-cell">28</span><span class="dv-cell">29</span><span class="dv-cell">30</span><span class="dv-cell">31</span><span class="dv-cell">32</span><span class="dv-cell">33</span><span class="dv-cell">34</span><span class="dv-cell">35</span><span class="dv-cell">36</span><span class="dv-cell">37</span><span class="dv-cell">38</span><span class="dv-cell">39</span><span class="dv-cell">40</span><span class="dv-cell">41</span><span class="dv-cell">42</span><span class="dv-cell">43</span><span class="dv-cell">44</span><span class="dv-cell">45</span><a class="dv-cell" href="#td1-zp46" data-f="td1-zp46">46</a><span class="dv-cell">47</span><a class="dv-cell" href="#td1-zp48" data-f="td1-zp48">48</a><a class="dv-cell" href="#td1-zp49" data-f="td1-zp49">49</a><span class="dv-cell">50</span><span class="dv-cell">51</span><span class="dv-cell">52</span><span class="dv-cell">53</span><span class="dv-cell">54</span><span class="dv-cell">55</span><span class="dv-cell">56</span><span class="dv-cell">57</span><span class="dv-cell">58</span><a class="dv-cell" href="#td1-zp59" data-f="td1-zp59">59</a><span class="dv-cell">60</span><span class="dv-cell">61</span><span class="dv-cell">62</span><span class="dv-cell">63</span><span class="dv-cell">64</span><span class="dv-cell">65</span><span class="dv-cell">66</span><span class="dv-cell">67</span><a class="dv-cell" href="#td1-zp68" data-f="td1-zp68">68</a><span class="dv-cell">69</span><span class="dv-cell">70</span><span class="dv-cell">71</span><span class="dv-cell">72</span><span class="dv-cell">73</span><span class="dv-cell">74</span><span class="dv-cell">75</span><span class="dv-cell">76</span><span class="dv-cell">77</span><span class="dv-cell">78</span><a class="dv-cell" href="#td1-zp79" data-f="td1-zp79">79</a><span class="dv-cell">80</span><span class="dv-cell">81</span><span class="dv-cell">82</span><span class="dv-cell">83</span><span class="dv-cell">84</span><span class="dv-cell">85</span><a class="dv-cell" href="#td1-zp86" data-f="td1-zp86">86</a><span class="dv-cell">87</span><span class="dv-cell">88</span><span class="dv-cell">89</span><span class="dv-cell">90</span><span class="dv-cell">91</span><span class="dv-cell">92</span><span class="dv-cell">93</span><span class="dv-cell">94</span><span class="dv-cell">95</span><a class="dv-cell" href="#td1-zp96" data-f="td1-zp96">96</a><span class="dv-cell">97</span><span class="dv-cell">98</span><span class="dv-cell">99</span><a class="dv-cell" href="#td1-zp100" data-f="td1-zp100">100</a></div>
+    <label class="dv-opt"><input type="checkbox" checked>Mostrar las marcas en los detalles</label></div>
+  </div>
+  <h2>Defectos de la plancha I</h2>
+  <div class="gallery dv-list">
+  <div class="dv-card" id="td1-zp4">
+    <h3>Posición 4 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp004.jpg" width="300" height="300" alt="Posición 4 / plancha I" loading="lazy"><i style="left:50.0%;top:27.3%;width:18.7%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp004-cela.jpg" data-cap="Posición 4 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp004-mala.jpg" width="260" height="222" alt="Posición 4 / plancha I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El trazo superior de la cifra 5 está alargado.</p></div></div>
+  </div>
+  <div class="dv-card two" id="td1-zp11">
+    <h3>posición 11 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp011.jpg" width="300" height="300" alt="ZP 11 / TD I" loading="lazy"><i style="left:34.7%;top:65.3%;width:16.0%;height:12.0%"></i></div><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp011-2.jpg" width="300" height="300" alt="ZP 11 / TD I" loading="lazy"><i style="left:23.7%;top:70.3%;width:44.0%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp011-cela.jpg" data-cap="posición 11 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp011-mala.jpg" width="260" height="222" alt="ZP 11 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color bajo la cifra 5 une el óvalo del valor con el marco. La firma MUCHA está curvada por abajo.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp18">
+    <h3>posición 18 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp018.jpg" width="300" height="300" alt="ZP 18 / TD I" loading="lazy"><i style="left:51.3%;top:58.7%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp018-cela.jpg" data-cap="posición 18 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp018-mala.jpg" width="260" height="222" alt="ZP 18 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra A de la firma MUCHA está subrayada.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp46">
+    <h3>posición 46 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp046.jpg" width="300" height="300" alt="ZP 46 / TD I" loading="lazy"><i style="left:44.7%;top:30.7%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp046-cela.jpg" data-cap="posición 46 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp046-mala.jpg" width="260" height="222" alt="ZP 46 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco superior está interrumpido sobre la P (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp48">
+    <h3>posición 48 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp048.jpg" width="300" height="300" alt="ZP 48 / TD I" loading="lazy"><i style="left:66.3%;top:29.3%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp048-cela.jpg" data-cap="posición 48 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp048-mala.jpg" width="260" height="222" alt="ZP 48 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco superior está interrumpido junto a la esquina derecha.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp49">
+    <h3>Posición 49 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp049.jpg" width="300" height="300" alt="Posición 49 / plancha I" loading="lazy"><i style="left:63.7%;top:32.0%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp049-cela.jpg" data-cap="Posición 49 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp049-mala.jpg" width="260" height="222" alt="Posición 49 / plancha I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco superior está interrumpido junto a la segunda espiral de la izquierda.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp59">
+    <h3>posición 59 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp059.jpg" width="300" height="300" alt="ZP 59 / TD I" loading="lazy"><i style="left:53.7%;top:30.7%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp059-cela.jpg" data-cap="posición 59 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp059-mala.jpg" width="260" height="222" alt="ZP 59 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco superior está interrumpido entre las espirales de la izquierda.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp68">
+    <h3>posición 68 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp068.jpg" width="300" height="300" alt="ZP 68 / TD I" loading="lazy"><i style="left:20.0%;top:26.0%;width:18.7%;height:16.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp068-cela.jpg" data-cap="posición 68 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp068-mala.jpg" width="260" height="222" alt="ZP 68 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La esquina superior izquierda del marco está interrumpida y la línea superior sobresale hacia la izquierda.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp79">
+    <h3>posición 79 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp079.jpg" width="300" height="300" alt="ZP 79 / TD I" loading="lazy"><i style="left:41.3%;top:31.7%;width:20.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp079-cela.jpg" data-cap="posición 79 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp079-mala.jpg" width="260" height="222" alt="ZP 79 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco superior está dañado sobre la A (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp86">
+    <h3>posición 86 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp086.jpg" width="300" height="300" alt="ZP 86 / TD I" loading="lazy"><i style="left:19.3%;top:45.3%;width:44.0%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp086-cela.jpg" data-cap="posición 86 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp086-mala.jpg" width="260" height="222" alt="ZP 86 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La firma MUCHA está recortada y curvada.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp96">
+    <h3>posición 96 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp096.jpg" width="300" height="300" alt="ZP 96 / TD I" loading="lazy"><i style="left:46.3%;top:48.7%;width:16.0%;height:16.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp096-cela.jpg" data-cap="posición 96 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp096-mala.jpg" width="260" height="222" alt="ZP 96 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra T (POŠTA) tiene un pie en la parte inferior.</p></div></div>
+  </div>
+  <div class="dv-card" id="td1-zp100">
+    <h3>posición 100 / plancha I</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td1-zp100.jpg" width="300" height="300" alt="ZP 100 / TD I" loading="lazy"><i style="left:39.7%;top:59.3%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td1-zp100-cela.jpg" data-cap="posición 100 / plancha I"><img src="../../15h/assets/img/deskove-vady/td1-zp100-mala.jpg" width="260" height="222" alt="ZP 100 / TD I" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido abajo a la derecha.</p></div></div>
+  </div>
+  </div>
+  </div>
+  <div class="dv-plate" data-td="2">
+  <div class="dv-wrap">
+    <div class="dv-schema"><div class="dv-map"><img src="../../15h/assets/img/svetliny/schema-15h.jpg" width="1000" height="865" alt="Esquema del diseño del sello de 15h con los lugares de los defectos de plancha" loading="lazy"><a class="dv-pin" href="#td2-zp11" data-f="td2-zp11" style="left:53.6%;top:92.2%">11</a><a class="dv-pin" href="#td2-zp24" data-f="td2-zp24" style="left:20.4%;top:78.3%">24</a><a class="dv-pin" href="#td2-zp52" data-f="td2-zp52" style="left:47.5%;top:88.1%">52</a><a class="dv-pin" href="#td2-zp62" data-f="td2-zp62" style="left:41.7%;top:7.8%">62</a><a class="dv-pin" href="#td2-zp69" data-f="td2-zp69" style="left:92.6%;top:40.3%">69</a><a class="dv-pin" href="#td2-zp70" data-f="td2-zp70" style="left:58.2%;top:92.5%">70</a><a class="dv-pin" href="#td2-zp72" data-f="td2-zp72" style="left:59.3%;top:79.6%">72</a><a class="dv-pin" href="#td2-zp73" data-f="td2-zp73" style="left:62.4%;top:75.7%">73</a><a class="dv-pin" href="#td2-zp75" data-f="td2-zp75" style="left:5.7%;top:14.5%">75</a><a class="dv-pin" href="#td2-zp78" data-f="td2-zp78" style="left:49.1%;top:93.1%">78</a><a class="dv-pin" href="#td2-zp79" data-f="td2-zp79" style="left:7.0%;top:94.8%">79</a><a class="dv-pin" href="#td2-zp83" data-f="td2-zp83" style="left:39.0%;top:12.1%">83</a><a class="dv-pin" href="#td2-zp87" data-f="td2-zp87" style="left:90.9%;top:74.5%">87</a><a class="dv-pin" href="#td2-zp94" data-f="td2-zp94" style="left:31.3%;top:8.5%">94</a></div></div>
+    <div class="dv-side"><h3>Posiciones en el pliego</h3><div class="dv-grid"><span class="dv-cell">1</span><span class="dv-cell">2</span><span class="dv-cell">3</span><span class="dv-cell">4</span><span class="dv-cell">5</span><span class="dv-cell">6</span><span class="dv-cell">7</span><span class="dv-cell">8</span><span class="dv-cell">9</span><span class="dv-cell">10</span><a class="dv-cell" href="#td2-zp11" data-f="td2-zp11">11</a><span class="dv-cell">12</span><span class="dv-cell">13</span><span class="dv-cell">14</span><span class="dv-cell">15</span><span class="dv-cell">16</span><span class="dv-cell">17</span><span class="dv-cell">18</span><span class="dv-cell">19</span><span class="dv-cell">20</span><span class="dv-cell">21</span><span class="dv-cell">22</span><span class="dv-cell">23</span><a class="dv-cell" href="#td2-zp24" data-f="td2-zp24">24</a><span class="dv-cell">25</span><span class="dv-cell">26</span><span class="dv-cell">27</span><span class="dv-cell">28</span><span class="dv-cell">29</span><span class="dv-cell">30</span><span class="dv-cell">31</span><span class="dv-cell">32</span><span class="dv-cell">33</span><span class="dv-cell">34</span><span class="dv-cell">35</span><span class="dv-cell">36</span><span class="dv-cell">37</span><span class="dv-cell">38</span><span class="dv-cell">39</span><span class="dv-cell">40</span><span class="dv-cell">41</span><span class="dv-cell">42</span><span class="dv-cell">43</span><span class="dv-cell">44</span><span class="dv-cell">45</span><span class="dv-cell">46</span><span class="dv-cell">47</span><span class="dv-cell">48</span><span class="dv-cell">49</span><span class="dv-cell">50</span><span class="dv-cell">51</span><a class="dv-cell" href="#td2-zp52" data-f="td2-zp52">52</a><span class="dv-cell">53</span><span class="dv-cell">54</span><span class="dv-cell">55</span><span class="dv-cell">56</span><span class="dv-cell">57</span><span class="dv-cell">58</span><span class="dv-cell">59</span><span class="dv-cell">60</span><span class="dv-cell">61</span><a class="dv-cell" href="#td2-zp62" data-f="td2-zp62">62</a><span class="dv-cell">63</span><span class="dv-cell">64</span><span class="dv-cell">65</span><span class="dv-cell">66</span><span class="dv-cell">67</span><span class="dv-cell">68</span><a class="dv-cell" href="#td2-zp69" data-f="td2-zp69">69</a><a class="dv-cell" href="#td2-zp70" data-f="td2-zp70">70</a><span class="dv-cell">71</span><a class="dv-cell" href="#td2-zp72" data-f="td2-zp72">72</a><a class="dv-cell" href="#td2-zp73" data-f="td2-zp73">73</a><span class="dv-cell">74</span><a class="dv-cell" href="#td2-zp75" data-f="td2-zp75">75</a><span class="dv-cell">76</span><span class="dv-cell">77</span><a class="dv-cell" href="#td2-zp78" data-f="td2-zp78">78</a><a class="dv-cell" href="#td2-zp79" data-f="td2-zp79">79</a><span class="dv-cell">80</span><span class="dv-cell">81</span><span class="dv-cell">82</span><a class="dv-cell" href="#td2-zp83" data-f="td2-zp83">83</a><span class="dv-cell">84</span><span class="dv-cell">85</span><span class="dv-cell">86</span><a class="dv-cell" href="#td2-zp87" data-f="td2-zp87">87</a><span class="dv-cell">88</span><span class="dv-cell">89</span><span class="dv-cell">90</span><span class="dv-cell">91</span><span class="dv-cell">92</span><span class="dv-cell">93</span><a class="dv-cell" href="#td2-zp94" data-f="td2-zp94">94</a><span class="dv-cell">95</span><span class="dv-cell">96</span><span class="dv-cell">97</span><span class="dv-cell">98</span><span class="dv-cell">99</span><span class="dv-cell">100</span></div>
+    <label class="dv-opt"><input type="checkbox" checked>Mostrar las marcas en los detalles</label></div>
+  </div>
+  <h2>Defectos de la plancha II</h2>
+  <div class="gallery dv-list">
+  <div class="dv-card" id="td2-zp11">
+    <h3>posición 11 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp011.jpg" width="300" height="300" alt="ZP 11 / TD II" loading="lazy"><i style="left:36.7%;top:59.7%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp011-cela.jpg" data-cap="posición 11 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp011-mala.jpg" width="260" height="222" alt="ZP 11 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color bajo la cifra 5 une el óvalo del valor con el marco.</p><p class="dv-note">En la misma posición la plancha se agrietó después. <a href="clanky/15h-praskla-deska.html">Artículo sobre la grieta</a></p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp24">
+    <h3>posición 24 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp024.jpg" width="300" height="300" alt="ZP 24 / TD II" loading="lazy"><i style="left:25.0%;top:33.3%;width:17.3%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp024-cela.jpg" data-cap="posición 24 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp024-mala.jpg" width="260" height="222" alt="ZP 24 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Una mancha blanca en la cabeza de la paloma izquierda.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp52">
+    <h3>posición 52 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp052.jpg" width="300" height="300" alt="ZP 52 / TD II" loading="lazy"><i style="left:43.0%;top:49.7%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp052-cela.jpg" data-cap="posición 52 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp052-mala.jpg" width="260" height="222" alt="ZP 52 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco en la parte inferior de la cifra 1.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp62">
+    <h3>posición 62 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp062.jpg" width="300" height="300" alt="ZP 62 / TD II" loading="lazy"><i style="left:46.0%;top:25.7%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp062-cela.jpg" data-cap="posición 62 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp062-mala.jpg" width="260" height="222" alt="ZP 62 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un trazo blanco en el borde superior de la O (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp69">
+    <h3>posición 69 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp069.jpg" width="300" height="300" alt="ZP 69 / TD II" loading="lazy"><i style="left:58.0%;top:20.3%;width:16.0%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp069-cela.jpg" data-cap="posición 69 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp069-mala.jpg" width="260" height="222" alt="ZP 69 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco en el ornamento derecho.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp70">
+    <h3>posición 70 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp070.jpg" width="300" height="300" alt="ZP 70 / TD II" loading="lazy"><i style="left:25.0%;top:63.3%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp070-cela.jpg" data-cap="posición 70 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp070-mala.jpg" width="260" height="222" alt="ZP 70 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido abajo a la derecha.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp72">
+    <h3>posición 72 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp072.jpg" width="300" height="300" alt="ZP 72 / TD II" loading="lazy"><i style="left:30.3%;top:42.7%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp072-cela.jpg" data-cap="posición 72 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp072-mala.jpg" width="260" height="222" alt="ZP 72 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido arriba a la derecha.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp73">
+    <h3>posición 73 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp073.jpg" width="300" height="300" alt="ZP 73 / TD II" loading="lazy"><i style="left:49.3%;top:45.3%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp073-cela.jpg" data-cap="posición 73 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp073-mala.jpg" width="260" height="222" alt="ZP 73 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco entre la V y la E (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp75">
+    <h3>Posición 75 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp075.jpg" width="300" height="300" alt="Posición 75 / plancha II" loading="lazy"><i style="left:20.7%;top:31.7%;width:17.3%;height:16.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp075-cela.jpg" data-cap="Posición 75 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp075-mala.jpg" width="260" height="222" alt="Posición 75 / plancha II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco izquierdo está interrumpido arriba; en el hueco quedaron puntos de color.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp78">
+    <h3>Posición 78 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp078.jpg" width="300" height="300" alt="Posición 78 / plancha II" loading="lazy"><i style="left:42.0%;top:62.7%;width:18.7%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp078-cela.jpg" data-cap="Posición 78 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp078-mala.jpg" width="260" height="222" alt="Posición 78 / plancha II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está dañado bajo el número 15.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp79">
+    <h3>posición 79 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp079.jpg" width="300" height="300" alt="ZP 79 / TD II" loading="lazy"><i style="left:23.0%;top:50.7%;width:17.3%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp079-cela.jpg" data-cap="posición 79 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp079-mala.jpg" width="260" height="222" alt="ZP 79 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra M de la firma MUCHA tiene una pata alargada.</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp83">
+    <h3>posición 83 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp083.jpg" width="300" height="300" alt="ZP 83 / TD II" loading="lazy"><i style="left:41.0%;top:33.7%;width:14.7%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp083-cela.jpg" data-cap="posición 83 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp083-mala.jpg" width="260" height="222" alt="ZP 83 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco dentro de la O (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp87">
+    <h3>posición 87 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp087.jpg" width="300" height="300" alt="ZP 87 / TD II" loading="lazy"><i style="left:41.7%;top:47.7%;width:21.3%;height:18.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp087-cela.jpg" data-cap="posición 87 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp087-mala.jpg" width="260" height="222" alt="ZP 87 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un gran punto blanco en la espiral junto a la Á (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td2-zp94">
+    <h3>posición 94 / plancha II</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td2-zp094.jpg" width="300" height="300" alt="ZP 94 / TD II" loading="lazy"><i style="left:50.0%;top:26.0%;width:17.3%;height:16.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td2-zp094-cela.jpg" data-cap="posición 94 / plancha II"><img src="../../15h/assets/img/deskove-vady/td2-zp094-mala.jpg" width="260" height="222" alt="ZP 94 / TD II" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra P (POŠTA) está dañada en la parte superior.</p></div></div>
+  </div>
+  </div>
+  </div>
+  <div class="dv-plate" data-td="3">
+  <div class="dv-wrap">
+    <div class="dv-schema"><div class="dv-map"><img src="../../15h/assets/img/svetliny/schema-15h.jpg" width="1000" height="865" alt="Esquema del diseño del sello de 15h con los lugares de los defectos de plancha" loading="lazy"><a class="dv-pin" href="#td3-zp18" data-f="td3-zp18" style="left:17.6%;top:96.2%">18</a><a class="dv-pin" href="#td3-zp52" data-f="td3-zp52" style="left:14.4%;top:11.5%">52</a><a class="dv-pin" href="#td3-zp56" data-f="td3-zp56" style="left:56.8%;top:79.0%">56</a><a class="dv-pin" href="#td3-zp59" data-f="td3-zp59" style="left:13.1%;top:97.4%">59</a><a class="dv-pin" href="#td3-zp60" data-f="td3-zp60" style="left:75.2%;top:15.2%">60</a><a class="dv-pin" href="#td3-zp79" data-f="td3-zp79" style="left:10.8%;top:92.8%">79</a><a class="dv-pin" href="#td3-zp98" data-f="td3-zp98" style="left:37.0%;top:71.4%">98</a></div></div>
+    <div class="dv-side"><h3>Posiciones en el pliego</h3><div class="dv-grid"><span class="dv-cell">1</span><span class="dv-cell">2</span><span class="dv-cell">3</span><span class="dv-cell">4</span><span class="dv-cell">5</span><span class="dv-cell">6</span><span class="dv-cell">7</span><span class="dv-cell">8</span><span class="dv-cell">9</span><span class="dv-cell">10</span><span class="dv-cell">11</span><span class="dv-cell">12</span><span class="dv-cell">13</span><span class="dv-cell">14</span><span class="dv-cell">15</span><span class="dv-cell">16</span><span class="dv-cell">17</span><a class="dv-cell" href="#td3-zp18" data-f="td3-zp18">18</a><span class="dv-cell">19</span><span class="dv-cell">20</span><span class="dv-cell">21</span><span class="dv-cell">22</span><span class="dv-cell">23</span><span class="dv-cell">24</span><span class="dv-cell">25</span><span class="dv-cell">26</span><span class="dv-cell">27</span><span class="dv-cell">28</span><span class="dv-cell">29</span><span class="dv-cell">30</span><span class="dv-cell">31</span><span class="dv-cell">32</span><span class="dv-cell">33</span><span class="dv-cell">34</span><span class="dv-cell">35</span><span class="dv-cell">36</span><span class="dv-cell">37</span><span class="dv-cell">38</span><span class="dv-cell">39</span><span class="dv-cell">40</span><span class="dv-cell">41</span><span class="dv-cell">42</span><span class="dv-cell">43</span><span class="dv-cell">44</span><span class="dv-cell">45</span><span class="dv-cell">46</span><span class="dv-cell">47</span><span class="dv-cell">48</span><span class="dv-cell">49</span><span class="dv-cell">50</span><span class="dv-cell">51</span><a class="dv-cell" href="#td3-zp52" data-f="td3-zp52">52</a><span class="dv-cell">53</span><span class="dv-cell">54</span><span class="dv-cell">55</span><a class="dv-cell" href="#td3-zp56" data-f="td3-zp56">56</a><span class="dv-cell">57</span><span class="dv-cell">58</span><a class="dv-cell" href="#td3-zp59" data-f="td3-zp59">59</a><a class="dv-cell" href="#td3-zp60" data-f="td3-zp60">60</a><span class="dv-cell">61</span><span class="dv-cell">62</span><span class="dv-cell">63</span><span class="dv-cell">64</span><span class="dv-cell">65</span><span class="dv-cell">66</span><span class="dv-cell">67</span><span class="dv-cell">68</span><span class="dv-cell">69</span><span class="dv-cell">70</span><span class="dv-cell">71</span><span class="dv-cell">72</span><span class="dv-cell">73</span><span class="dv-cell">74</span><span class="dv-cell">75</span><span class="dv-cell">76</span><span class="dv-cell">77</span><span class="dv-cell">78</span><a class="dv-cell" href="#td3-zp79" data-f="td3-zp79">79</a><span class="dv-cell">80</span><span class="dv-cell">81</span><span class="dv-cell">82</span><span class="dv-cell">83</span><span class="dv-cell">84</span><span class="dv-cell">85</span><span class="dv-cell">86</span><span class="dv-cell">87</span><span class="dv-cell">88</span><span class="dv-cell">89</span><span class="dv-cell">90</span><span class="dv-cell">91</span><span class="dv-cell">92</span><span class="dv-cell">93</span><span class="dv-cell">94</span><span class="dv-cell">95</span><span class="dv-cell">96</span><span class="dv-cell">97</span><a class="dv-cell" href="#td3-zp98" data-f="td3-zp98">98</a><span class="dv-cell">99</span><span class="dv-cell">100</span></div>
+    <label class="dv-opt"><input type="checkbox" checked>Mostrar las marcas en los detalles</label></div>
+  </div>
+  <h2>Defectos de la plancha III</h2>
+  <div class="gallery dv-list">
+  <div class="dv-card" id="td3-zp18">
+    <h3>posición 18 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp018.jpg" width="300" height="300" alt="ZP 18 / TD III" loading="lazy"><i style="left:50.3%;top:52.7%;width:17.3%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp018-cela.jpg" data-cap="posición 18 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp018-mala.jpg" width="260" height="222" alt="ZP 18 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra A de la firma MUCHA está subrayada.</p></div></div>
+  </div>
+  <div class="dv-card" id="td3-zp52">
+    <h3>posición 52 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp052.jpg" width="300" height="300" alt="ZP 52 / TD III" loading="lazy"><i style="left:54.7%;top:33.3%;width:21.3%;height:17.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp052-cela.jpg" data-cap="posición 52 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp052-mala.jpg" width="260" height="222" alt="ZP 52 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Una mancha blanca en la espiral superior izquierda.</p></div></div>
+  </div>
+  <div class="dv-card" id="td3-zp56">
+    <h3>posición 56 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp056.jpg" width="300" height="300" alt="ZP 56 / TD III" loading="lazy"><i style="left:32.7%;top:44.0%;width:17.3%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp056-cela.jpg" data-cap="posición 56 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp056-mala.jpg" width="260" height="222" alt="ZP 56 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido bajo OV (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td3-zp59">
+    <h3>posición 59 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp059.jpg" width="300" height="300" alt="ZP 59 / TD III" loading="lazy"><i style="left:32.7%;top:51.3%;width:37.3%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp059-cela.jpg" data-cap="posición 59 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp059-mala.jpg" width="260" height="222" alt="ZP 59 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Las letras UCHA de la firma MUCHA están subrayadas.</p></div></div>
+  </div>
+  <div class="dv-card" id="td3-zp60">
+    <h3>posición 60 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp060.jpg" width="300" height="300" alt="ZP 60 / TD III" loading="lazy"><i style="left:62.7%;top:41.3%;width:16.0%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp060-cela.jpg" data-cap="posición 60 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp060-mala.jpg" width="260" height="222" alt="ZP 60 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra A (POŠTA) tiene un pie en la pata derecha.</p></div></div>
+  </div>
+  <div class="dv-card" id="td3-zp79">
+    <h3>posición 79 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp079.jpg" width="300" height="300" alt="ZP 79 / TD III" loading="lazy"><i style="left:23.7%;top:64.0%;width:44.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp079-cela.jpg" data-cap="posición 79 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp079-mala.jpg" width="260" height="222" alt="ZP 79 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La firma MUCHA está muy recortada.</p></div></div>
+  </div>
+  <div class="dv-card two" id="td3-zp98">
+    <h3>posición 98 / plancha III</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp098.jpg" width="300" height="300" alt="ZP 98 / TD III" loading="lazy"><i style="left:44.3%;top:38.0%;width:16.0%;height:14.7%"></i></div><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td3-zp098-2.jpg" width="300" height="300" alt="ZP 98 / TD III" loading="lazy"><i class="bez" style="left:44.3%;top:38.0%;width:16.0%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp098-cela.jpg" data-cap="posición 98 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp098-mala.jpg" width="260" height="222" alt="ZP 98 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td3-zp098-2-cela.jpg" data-cap="posición 98 / plancha III"><img src="../../15h/assets/img/deskove-vady/td3-zp098-2-mala.jpg" width="260" height="222" alt="ZP 98 / TD III" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La letra O (ČESKO) está interrumpida arriba a la derecha.</p><p class="dv-note">6 de los 7 ejemplares legibles tienen el defecto. La segunda imagen muestra un ejemplar sin él.</p></div></div>
+  </div>
+  </div>
+  </div>
+  <div class="dv-plate" data-td="4">
+  <div class="dv-wrap">
+    <div class="dv-schema"><div class="dv-map"><img src="../../15h/assets/img/svetliny/schema-15h.jpg" width="1000" height="865" alt="Esquema del diseño del sello de 15h con los lugares de los defectos de plancha" loading="lazy"><a class="dv-pin" href="#td4-zp4" data-f="td4-zp4" style="left:55.2%;top:16.4%">4</a><a class="dv-pin" href="#td4-zp5" data-f="td4-zp5" style="left:9.7%;top:97.2%">5</a><a class="dv-pin" href="#td4-zp11" data-f="td4-zp11" style="left:52.3%;top:93.1%">11</a><a class="dv-pin" href="#td4-zp59" data-f="td4-zp59" style="left:14.6%;top:97.5%">59</a><a class="dv-pin" href="#td4-zp64" data-f="td4-zp64" style="left:58.4%;top:80.2%">64</a><a class="dv-pin" href="#td4-zp79" data-f="td4-zp79" style="left:12.3%;top:92.9%">79</a></div></div>
+    <div class="dv-side"><h3>Posiciones en el pliego</h3><div class="dv-grid"><span class="dv-cell">1</span><span class="dv-cell">2</span><span class="dv-cell">3</span><a class="dv-cell" href="#td4-zp4" data-f="td4-zp4">4</a><a class="dv-cell" href="#td4-zp5" data-f="td4-zp5">5</a><span class="dv-cell">6</span><span class="dv-cell">7</span><span class="dv-cell">8</span><span class="dv-cell">9</span><span class="dv-cell">10</span><a class="dv-cell" href="#td4-zp11" data-f="td4-zp11">11</a><span class="dv-cell">12</span><span class="dv-cell">13</span><span class="dv-cell">14</span><span class="dv-cell">15</span><span class="dv-cell">16</span><span class="dv-cell">17</span><span class="dv-cell">18</span><span class="dv-cell">19</span><span class="dv-cell">20</span><span class="dv-cell">21</span><span class="dv-cell">22</span><span class="dv-cell">23</span><span class="dv-cell">24</span><span class="dv-cell">25</span><span class="dv-cell">26</span><span class="dv-cell">27</span><span class="dv-cell">28</span><span class="dv-cell">29</span><span class="dv-cell">30</span><span class="dv-cell">31</span><span class="dv-cell">32</span><span class="dv-cell">33</span><span class="dv-cell">34</span><span class="dv-cell">35</span><span class="dv-cell">36</span><span class="dv-cell">37</span><span class="dv-cell">38</span><span class="dv-cell">39</span><span class="dv-cell">40</span><span class="dv-cell">41</span><span class="dv-cell">42</span><span class="dv-cell">43</span><span class="dv-cell">44</span><span class="dv-cell">45</span><span class="dv-cell">46</span><span class="dv-cell">47</span><span class="dv-cell">48</span><span class="dv-cell">49</span><span class="dv-cell">50</span><span class="dv-cell">51</span><span class="dv-cell">52</span><span class="dv-cell">53</span><span class="dv-cell">54</span><span class="dv-cell">55</span><span class="dv-cell">56</span><span class="dv-cell">57</span><span class="dv-cell">58</span><a class="dv-cell" href="#td4-zp59" data-f="td4-zp59">59</a><span class="dv-cell">60</span><span class="dv-cell">61</span><span class="dv-cell">62</span><span class="dv-cell">63</span><a class="dv-cell" href="#td4-zp64" data-f="td4-zp64">64</a><span class="dv-cell">65</span><span class="dv-cell">66</span><span class="dv-cell">67</span><span class="dv-cell">68</span><span class="dv-cell">69</span><span class="dv-cell">70</span><span class="dv-cell">71</span><span class="dv-cell">72</span><span class="dv-cell">73</span><span class="dv-cell">74</span><span class="dv-cell">75</span><span class="dv-cell">76</span><span class="dv-cell">77</span><span class="dv-cell">78</span><a class="dv-cell" href="#td4-zp79" data-f="td4-zp79">79</a><span class="dv-cell">80</span><span class="dv-cell">81</span><span class="dv-cell">82</span><span class="dv-cell">83</span><span class="dv-cell">84</span><span class="dv-cell">85</span><span class="dv-cell">86</span><span class="dv-cell">87</span><span class="dv-cell">88</span><span class="dv-cell">89</span><span class="dv-cell">90</span><span class="dv-cell">91</span><span class="dv-cell">92</span><span class="dv-cell">93</span><span class="dv-cell">94</span><span class="dv-cell">95</span><span class="dv-cell">96</span><span class="dv-cell">97</span><span class="dv-cell">98</span><span class="dv-cell">99</span><span class="dv-cell">100</span></div>
+    <label class="dv-opt"><input type="checkbox" checked>Mostrar las marcas en los detalles</label></div>
+  </div>
+  <h2>Defectos de la plancha IV</h2>
+  <div class="gallery dv-list">
+  <div class="dv-card" id="td4-zp4">
+    <h3>posición 4 / plancha IV</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td4-zp004.jpg" width="300" height="300" alt="ZP 4 / TD IV" loading="lazy"><i style="left:50.3%;top:43.3%;width:14.7%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td4-zp004-cela.jpg" data-cap="posición 4 / plancha IV"><img src="../../15h/assets/img/deskove-vady/td4-zp004-mala.jpg" width="260" height="222" alt="ZP 4 / TD IV" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco después de la Š (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td4-zp5">
+    <h3>posición 5 / plancha IV</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td4-zp005.jpg" width="300" height="300" alt="ZP 5 / TD IV" loading="lazy"><i style="left:28.3%;top:53.3%;width:30.7%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td4-zp005-cela.jpg" data-cap="posición 5 / plancha IV"><img src="../../15h/assets/img/deskove-vady/td4-zp005-mala.jpg" width="260" height="222" alt="ZP 5 / TD IV" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Las letras UCH de la firma MUCHA están subrayadas.</p></div></div>
+  </div>
+  <div class="dv-card" id="td4-zp11">
+    <h3>posición 11 / plancha IV</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td4-zp011.jpg" width="300" height="300" alt="ZP 11 / TD IV" loading="lazy"><i style="left:33.7%;top:62.7%;width:17.3%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td4-zp011-cela.jpg" data-cap="posición 11 / plancha IV"><img src="../../15h/assets/img/deskove-vady/td4-zp011-mala.jpg" width="260" height="222" alt="ZP 11 / TD IV" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color bajo la cifra 5 une el óvalo del valor con el marco.</p></div></div>
+  </div>
+  <div class="dv-card" id="td4-zp59">
+    <h3>posición 59 / plancha IV</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td4-zp059.jpg" width="300" height="300" alt="ZP 59 / TD IV" loading="lazy"><i style="left:32.7%;top:54.7%;width:36.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td4-zp059-cela.jpg" data-cap="posición 59 / plancha IV"><img src="../../15h/assets/img/deskove-vady/td4-zp059-mala.jpg" width="260" height="222" alt="ZP 59 / TD IV" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Las letras UCHA de la firma MUCHA están subrayadas.</p></div></div>
+  </div>
+  <div class="dv-card" id="td4-zp64">
+    <h3>posición 64 / plancha IV</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td4-zp064.jpg" width="300" height="300" alt="ZP 64 / TD IV" loading="lazy"><i class="neni" style="left:39.7%;top:41.0%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td4-zp064-cela.jpg" data-cap="posición 64 / plancha IV"><img src="../../15h/assets/img/deskove-vady/td4-zp064-mala.jpg" width="260" height="222" alt="ZP 64 / TD IV" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color en el óvalo del valor bajo la V (SLOVENSKÁ).</p><p class="dv-note">Ninguno de los 7 ejemplares legibles de la colección muestra el punto. La marca discontinua indica dónde debería estar.</p></div></div>
+  </div>
+  <div class="dv-card" id="td4-zp79">
+    <h3>posición 79 / plancha IV</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td4-zp079.jpg" width="300" height="300" alt="ZP 79 / TD IV" loading="lazy"><i style="left:22.7%;top:48.0%;width:44.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td4-zp079-cela.jpg" data-cap="posición 79 / plancha IV"><img src="../../15h/assets/img/deskove-vady/td4-zp079-mala.jpg" width="260" height="222" alt="ZP 79 / TD IV" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La firma MUCHA está recortada.</p></div></div>
+  </div>
+  </div>
+  </div>
+  <div class="dv-plate" data-td="5">
+  <div class="dv-wrap">
+    <div class="dv-schema"><div class="dv-map"><img src="../../15h/assets/img/svetliny/schema-15h.jpg" width="1000" height="865" alt="Esquema del diseño del sello de 15h con los lugares de los defectos de plancha" loading="lazy"><a class="dv-pin" href="#td5-zp1" data-f="td5-zp1" style="left:5.0%;top:58.3%">1</a><a class="dv-pin" href="#td5-zp11" data-f="td5-zp11" style="left:54.0%;top:92.3%">11</a><a class="dv-pin" href="#td5-zp19" data-f="td5-zp19" style="left:79.9%;top:6.3%">19</a><a class="dv-pin" href="#td5-zp20" data-f="td5-zp20" style="left:73.1%;top:6.3%">20</a><a class="dv-pin" href="#td5-zp26" data-f="td5-zp26" style="left:94.3%;top:91.4%">26</a><a class="dv-pin" href="#td5-zp40" data-f="td5-zp40" style="left:49.9%;top:79.4%">40</a><a class="dv-pin" href="#td5-zp59" data-f="td5-zp59" style="left:12.7%;top:96.9%">59</a><a class="dv-pin" href="#td5-zp71" data-f="td5-zp71" style="left:7.0%;top:24.0%">71</a><a class="dv-pin" href="#td5-zp78" data-f="td5-zp78" style="left:44.9%;top:91.0%">78</a><a class="dv-pin" href="#td5-zp79" data-f="td5-zp79" style="left:27.1%;top:13.9%">79</a><a class="dv-pin" href="#td5-zp87" data-f="td5-zp87" style="left:73.3%;top:73.5%">87</a><a class="dv-pin" href="#td5-zp99" data-f="td5-zp99" style="left:76.6%;top:9.9%">99</a><a class="dv-pin" href="#td5-zp100" data-f="td5-zp100" style="left:19.8%;top:7.2%">100</a></div></div>
+    <div class="dv-side"><h3>Posiciones en el pliego</h3><div class="dv-grid"><a class="dv-cell" href="#td5-zp1" data-f="td5-zp1">1</a><span class="dv-cell">2</span><span class="dv-cell">3</span><span class="dv-cell">4</span><span class="dv-cell">5</span><span class="dv-cell">6</span><span class="dv-cell">7</span><span class="dv-cell">8</span><span class="dv-cell">9</span><span class="dv-cell">10</span><a class="dv-cell" href="#td5-zp11" data-f="td5-zp11">11</a><span class="dv-cell">12</span><span class="dv-cell">13</span><span class="dv-cell">14</span><span class="dv-cell">15</span><span class="dv-cell">16</span><span class="dv-cell">17</span><span class="dv-cell">18</span><a class="dv-cell" href="#td5-zp19" data-f="td5-zp19">19</a><a class="dv-cell" href="#td5-zp20" data-f="td5-zp20">20</a><span class="dv-cell">21</span><span class="dv-cell">22</span><span class="dv-cell">23</span><span class="dv-cell">24</span><span class="dv-cell">25</span><a class="dv-cell" href="#td5-zp26" data-f="td5-zp26">26</a><span class="dv-cell">27</span><span class="dv-cell">28</span><span class="dv-cell">29</span><span class="dv-cell">30</span><span class="dv-cell">31</span><span class="dv-cell">32</span><span class="dv-cell">33</span><span class="dv-cell">34</span><span class="dv-cell">35</span><span class="dv-cell">36</span><span class="dv-cell">37</span><span class="dv-cell">38</span><span class="dv-cell">39</span><a class="dv-cell" href="#td5-zp40" data-f="td5-zp40">40</a><span class="dv-cell">41</span><span class="dv-cell">42</span><span class="dv-cell">43</span><span class="dv-cell">44</span><span class="dv-cell">45</span><span class="dv-cell">46</span><span class="dv-cell">47</span><span class="dv-cell">48</span><span class="dv-cell">49</span><span class="dv-cell">50</span><span class="dv-cell">51</span><span class="dv-cell">52</span><span class="dv-cell">53</span><span class="dv-cell">54</span><span class="dv-cell">55</span><span class="dv-cell">56</span><span class="dv-cell">57</span><span class="dv-cell">58</span><a class="dv-cell" href="#td5-zp59" data-f="td5-zp59">59</a><span class="dv-cell">60</span><span class="dv-cell">61</span><span class="dv-cell">62</span><span class="dv-cell">63</span><span class="dv-cell">64</span><span class="dv-cell">65</span><span class="dv-cell">66</span><span class="dv-cell">67</span><span class="dv-cell">68</span><span class="dv-cell">69</span><span class="dv-cell">70</span><a class="dv-cell" href="#td5-zp71" data-f="td5-zp71">71</a><span class="dv-cell">72</span><span class="dv-cell">73</span><span class="dv-cell">74</span><span class="dv-cell">75</span><span class="dv-cell">76</span><span class="dv-cell">77</span><a class="dv-cell" href="#td5-zp78" data-f="td5-zp78">78</a><a class="dv-cell" href="#td5-zp79" data-f="td5-zp79">79</a><span class="dv-cell">80</span><span class="dv-cell">81</span><span class="dv-cell">82</span><span class="dv-cell">83</span><span class="dv-cell">84</span><span class="dv-cell">85</span><span class="dv-cell">86</span><a class="dv-cell" href="#td5-zp87" data-f="td5-zp87">87</a><span class="dv-cell">88</span><span class="dv-cell">89</span><span class="dv-cell">90</span><span class="dv-cell">91</span><span class="dv-cell">92</span><span class="dv-cell">93</span><span class="dv-cell">94</span><span class="dv-cell">95</span><span class="dv-cell">96</span><span class="dv-cell">97</span><span class="dv-cell">98</span><a class="dv-cell" href="#td5-zp99" data-f="td5-zp99">99</a><a class="dv-cell" href="#td5-zp100" data-f="td5-zp100">100</a></div>
+    <label class="dv-opt"><input type="checkbox" checked>Mostrar las marcas en los detalles</label></div>
+  </div>
+  <h2>Defectos de la plancha V</h2>
+  <div class="gallery dv-list">
+  <div class="dv-card" id="td5-zp1">
+    <h3>posición 1 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp001.jpg" width="300" height="300" alt="ZP 1 / TD V" loading="lazy"><i style="left:21.3%;top:22.7%;width:17.3%;height:16.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp001-cela.jpg" data-cap="posición 1 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp001-mala.jpg" width="260" height="222" alt="ZP 1 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco izquierdo está interrumpido sobre las espirales inferiores.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp11">
+    <h3>posición 11 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp011.jpg" width="300" height="300" alt="ZP 11 / TD V" loading="lazy"><i style="left:40.7%;top:59.7%;width:17.3%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp011-cela.jpg" data-cap="posición 11 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp011-mala.jpg" width="260" height="222" alt="ZP 11 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color bajo la cifra 5 une el óvalo del valor con el marco.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp19">
+    <h3>posición 19 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp019.jpg" width="300" height="300" alt="ZP 19 / TD V" loading="lazy"><i style="left:38.7%;top:30.3%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp019-cela.jpg" data-cap="posición 19 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp019-mala.jpg" width="260" height="222" alt="ZP 19 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color en el marco superior, sobre la espiral de la derecha.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp20">
+    <h3>posición 20 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp020.jpg" width="300" height="300" alt="ZP 20 / TD V" loading="lazy"><i style="left:54.0%;top:22.7%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp020-cela.jpg" data-cap="posición 20 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp020-mala.jpg" width="260" height="222" alt="ZP 20 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color en el marco superior, sobre la A (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp26">
+    <h3>posición 26 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp026.jpg" width="300" height="300" alt="ZP 26 / TD V" loading="lazy"><i style="left:58.0%;top:41.0%;width:17.3%;height:22.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp026-cela.jpg" data-cap="posición 26 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp026-mala.jpg" width="260" height="222" alt="ZP 26 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>La esquina inferior derecha del marco está dañada.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp40">
+    <h3>posición 40 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp040.jpg" width="300" height="300" alt="ZP 40 / TD V" loading="lazy"><i style="left:29.3%;top:42.0%;width:13.3%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp040-cela.jpg" data-cap="posición 40 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp040-mala.jpg" width="260" height="222" alt="ZP 40 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Sobre la cifra 5 hay un trazo de color que llega al óvalo del valor.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp59">
+    <h3>posición 59 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp059.jpg" width="300" height="300" alt="ZP 59 / TD V" loading="lazy"><i style="left:30.7%;top:56.0%;width:36.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp059-cela.jpg" data-cap="posición 59 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp059-mala.jpg" width="260" height="222" alt="ZP 59 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Las letras UCHA de la firma MUCHA están subrayadas.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp71">
+    <h3>posición 71 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp071.jpg" width="300" height="300" alt="ZP 71 / TD V" loading="lazy"><i style="left:27.0%;top:52.0%;width:22.7%;height:18.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp071-cela.jpg" data-cap="posición 71 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp071-mala.jpg" width="260" height="222" alt="ZP 71 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco izquierdo está interrumpido junto a las espirales superiores y la rotura llega hasta el dibujo.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp78">
+    <h3>posición 78 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp078.jpg" width="300" height="300" alt="ZP 78 / TD V" loading="lazy"><i style="left:17.7%;top:58.3%;width:14.7%;height:12.0%"></i><i style="left:50.0%;top:60.7%;width:14.7%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp078-cela.jpg" data-cap="posición 78 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp078-mala.jpg" width="260" height="222" alt="ZP 78 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido dos veces por abajo.</p></div></div>
+  </div>
+  <div class="dv-card two" id="td5-zp79">
+    <h3>posición 79 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp079.jpg" width="300" height="300" alt="ZP 79 / TD V" loading="lazy"><i style="left:34.0%;top:42.7%;width:14.7%;height:16.0%"></i></div><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp079-2.jpg" width="300" height="300" alt="ZP 79 / TD V" loading="lazy"><i style="left:22.7%;top:46.7%;width:44.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp079-cela.jpg" data-cap="posición 79 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp079-mala.jpg" width="260" height="222" alt="ZP 79 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp079-2-cela.jpg" data-cap="posición 79 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp079-2-mala.jpg" width="260" height="222" alt="ZP 79 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El asta de la P (POŠTA) está estrechada. La firma MUCHA está recortada.</p><p class="dv-note">El estrechamiento de la P varía, desde un indicio hasta la interrupción completa.</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp87">
+    <h3>posición 87 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp087.jpg" width="300" height="300" alt="ZP 87 / TD V" loading="lazy"><i style="left:60.0%;top:44.0%;width:12.0%;height:18.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp087-cela.jpg" data-cap="posición 87 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp087-mala.jpg" width="260" height="222" alt="ZP 87 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Dos puntos blancos entre la N y la S (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp99">
+    <h3>posición 99 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp099.jpg" width="300" height="300" alt="ZP 99 / TD V" loading="lazy"><i style="left:35.3%;top:32.3%;width:16.0%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp099-cela.jpg" data-cap="posición 99 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp099-mala.jpg" width="260" height="222" alt="ZP 99 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco junto a la espiral superior, al lado de la A (POŠTA).</p></div></div>
+  </div>
+  <div class="dv-card" id="td5-zp100">
+    <h3>posición 100 / plancha V</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td5-zp100.jpg" width="300" height="300" alt="ZP 100 / TD V" loading="lazy"><i style="left:22.7%;top:32.7%;width:30.7%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td5-zp100-cela.jpg" data-cap="posición 100 / plancha V"><img src="../../15h/assets/img/deskove-vady/td5-zp100-mala.jpg" width="260" height="222" alt="ZP 100 / TD V" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco superior está interrumpido en varios puntos a la izquierda.</p></div></div>
+  </div>
+  </div>
+  </div>
+  <div class="dv-plate" data-td="6">
+  <div class="dv-wrap">
+    <div class="dv-schema"><div class="dv-map"><img src="../../15h/assets/img/svetliny/schema-15h.jpg" width="1000" height="865" alt="Esquema del diseño del sello de 15h con los lugares de los defectos de plancha" loading="lazy"><a class="dv-pin" href="#td6-zp1" data-f="td6-zp1" style="left:47.4%;top:73.2%">1</a><a class="dv-pin" href="#td6-zp5" data-f="td6-zp5" style="left:45.5%;top:78.1%">5</a><a class="dv-pin" href="#td6-zp11" data-f="td6-zp11" style="left:48.6%;top:89.5%">11</a><a class="dv-pin" href="#td6-zp28" data-f="td6-zp28" style="left:49.6%;top:12.9%">28</a><a class="dv-pin" href="#td6-zp60" data-f="td6-zp60" style="left:96.0%;top:26.0%">60</a><a class="dv-pin" href="#td6-zp78" data-f="td6-zp78" style="left:44.2%;top:91.3%">78</a><a class="dv-pin" href="#td6-zp79" data-f="td6-zp79" style="left:72.1%;top:76.8%">79</a><a class="dv-pin" href="#td6-zp89" data-f="td6-zp89" style="left:64.1%;top:76.3%">89</a><a class="dv-pin" href="#td6-zp91" data-f="td6-zp91" style="left:39.6%;top:91.6%">91</a><a class="dv-pin" href="#td6-zp92" data-f="td6-zp92" style="left:5.8%;top:90.8%">92</a></div></div>
+    <div class="dv-side"><h3>Posiciones en el pliego</h3><div class="dv-grid"><a class="dv-cell" href="#td6-zp1" data-f="td6-zp1">1</a><span class="dv-cell">2</span><span class="dv-cell">3</span><span class="dv-cell">4</span><a class="dv-cell" href="#td6-zp5" data-f="td6-zp5">5</a><span class="dv-cell">6</span><span class="dv-cell">7</span><span class="dv-cell">8</span><span class="dv-cell">9</span><span class="dv-cell">10</span><a class="dv-cell" href="#td6-zp11" data-f="td6-zp11">11</a><span class="dv-cell">12</span><span class="dv-cell">13</span><span class="dv-cell">14</span><span class="dv-cell">15</span><span class="dv-cell">16</span><span class="dv-cell">17</span><span class="dv-cell">18</span><span class="dv-cell">19</span><span class="dv-cell">20</span><span class="dv-cell">21</span><span class="dv-cell">22</span><span class="dv-cell">23</span><span class="dv-cell">24</span><span class="dv-cell">25</span><span class="dv-cell">26</span><span class="dv-cell">27</span><a class="dv-cell" href="#td6-zp28" data-f="td6-zp28">28</a><span class="dv-cell">29</span><span class="dv-cell">30</span><span class="dv-cell">31</span><span class="dv-cell">32</span><span class="dv-cell">33</span><span class="dv-cell">34</span><span class="dv-cell">35</span><span class="dv-cell">36</span><span class="dv-cell">37</span><span class="dv-cell">38</span><span class="dv-cell">39</span><span class="dv-cell">40</span><span class="dv-cell">41</span><span class="dv-cell">42</span><span class="dv-cell">43</span><span class="dv-cell">44</span><span class="dv-cell">45</span><span class="dv-cell">46</span><span class="dv-cell">47</span><span class="dv-cell">48</span><span class="dv-cell">49</span><span class="dv-cell">50</span><span class="dv-cell">51</span><span class="dv-cell">52</span><span class="dv-cell">53</span><span class="dv-cell">54</span><span class="dv-cell">55</span><span class="dv-cell">56</span><span class="dv-cell">57</span><span class="dv-cell">58</span><span class="dv-cell">59</span><a class="dv-cell" href="#td6-zp60" data-f="td6-zp60">60</a><span class="dv-cell">61</span><span class="dv-cell">62</span><span class="dv-cell">63</span><span class="dv-cell">64</span><span class="dv-cell">65</span><span class="dv-cell">66</span><span class="dv-cell">67</span><span class="dv-cell">68</span><span class="dv-cell">69</span><span class="dv-cell">70</span><span class="dv-cell">71</span><span class="dv-cell">72</span><span class="dv-cell">73</span><span class="dv-cell">74</span><span class="dv-cell">75</span><span class="dv-cell">76</span><span class="dv-cell">77</span><a class="dv-cell" href="#td6-zp78" data-f="td6-zp78">78</a><a class="dv-cell" href="#td6-zp79" data-f="td6-zp79">79</a><span class="dv-cell">80</span><span class="dv-cell">81</span><span class="dv-cell">82</span><span class="dv-cell">83</span><span class="dv-cell">84</span><span class="dv-cell">85</span><span class="dv-cell">86</span><span class="dv-cell">87</span><span class="dv-cell">88</span><a class="dv-cell" href="#td6-zp89" data-f="td6-zp89">89</a><span class="dv-cell">90</span><a class="dv-cell" href="#td6-zp91" data-f="td6-zp91">91</a><a class="dv-cell" href="#td6-zp92" data-f="td6-zp92">92</a><span class="dv-cell">93</span><span class="dv-cell">94</span><span class="dv-cell">95</span><span class="dv-cell">96</span><span class="dv-cell">97</span><span class="dv-cell">98</span><span class="dv-cell">99</span><span class="dv-cell">100</span></div>
+    <label class="dv-opt"><input type="checkbox" checked>Mostrar las marcas en los detalles</label></div>
+  </div>
+  <h2>Defectos de la plancha VI</h2>
+  <div class="gallery dv-list">
+  <div class="dv-card" id="td6-zp1">
+    <h3>posición 1 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp001.jpg" width="300" height="300" alt="ZP 1 / TD VI" loading="lazy"><i style="left:44.0%;top:48.0%;width:13.3%;height:14.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp001-cela.jpg" data-cap="posición 1 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp001-mala.jpg" width="260" height="222" alt="ZP 1 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto blanco en la L (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td6-zp5">
+    <h3>posición 5 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp005.jpg" width="300" height="300" alt="ZP 5 / TD VI" loading="lazy"><i style="left:41.0%;top:34.3%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp005-cela.jpg" data-cap="posición 5 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp005-mala.jpg" width="260" height="222" alt="ZP 5 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido sobre la cifra 1.</p></div></div>
+  </div>
+  <div class="dv-card" id="td6-zp11">
+    <h3>posición 11 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp011.jpg" width="300" height="300" alt="ZP 11 / TD VI" loading="lazy"><i style="left:42.0%;top:57.3%;width:16.0%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp011-cela.jpg" data-cap="posición 11 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp011-mala.jpg" width="260" height="222" alt="ZP 11 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El pie de la cifra 1 está recortado a la derecha.</p></div></div>
+  </div>
+  <div class="dv-card two" id="td6-zp28">
+    <h3>posición 28 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp028.jpg" width="300" height="300" alt="ZP 28 / TD VI" loading="lazy"><i style="left:44.0%;top:40.3%;width:14.7%;height:13.3%"></i></div><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp028-2.jpg" width="300" height="300" alt="ZP 28 / TD VI" loading="lazy"><i class="bez" style="left:45.3%;top:40.3%;width:14.7%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp028-cela.jpg" data-cap="posición 28 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp028-mala.jpg" width="260" height="222" alt="ZP 28 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp028-2-cela.jpg" data-cap="posición 28 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp028-2-mala.jpg" width="260" height="222" alt="ZP 28 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color en la letra Š (POŠTA).</p><p class="dv-note">El defecto no es constante: solo lo tienen 3 de los 14 ejemplares legibles. La segunda imagen muestra un ejemplar sin él.</p></div></div>
+  </div>
+  <div class="dv-card two" id="td6-zp60">
+    <h3>posición 60 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp060.jpg" width="300" height="300" alt="ZP 60 / TD VI" loading="lazy"><i style="left:63.0%;top:58.0%;width:14.7%;height:14.7%"></i></div><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp060-2.jpg" width="300" height="300" alt="ZP 60 / TD VI" loading="lazy"><i style="left:57.0%;top:50.0%;width:18.7%;height:26.7%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp060-cela.jpg" data-cap="posición 60 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp060-mala.jpg" width="260" height="222" alt="ZP 60 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp060-2-cela.jpg" data-cap="posición 60 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp060-2-mala.jpg" width="260" height="222" alt="ZP 60 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Un punto de color en el marco derecho, arriba.</p><p class="dv-note">El defecto evolucionó; la segunda imagen muestra un estado posterior. <a href="clanky/15h-poskozeny-ram-60-6.html">Artículo completo</a></p></div></div>
+  </div>
+  <div class="dv-card" id="td6-zp78">
+    <h3>posición 78 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp078.jpg" width="300" height="300" alt="ZP 78 / TD VI" loading="lazy"><i style="left:14.7%;top:58.3%;width:14.7%;height:12.0%"></i><i style="left:49.0%;top:59.7%;width:14.7%;height:12.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp078-cela.jpg" data-cap="posición 78 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp078-mala.jpg" width="260" height="222" alt="ZP 78 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El óvalo del valor está interrumpido dos veces por abajo.</p></div></div>
+  </div>
+  <div class="dv-card" id="td6-zp79">
+    <h3>posición 79 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp079.jpg" width="300" height="300" alt="ZP 79 / TD VI" loading="lazy"><i style="left:51.7%;top:45.3%;width:18.7%;height:20.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp079-cela.jpg" data-cap="posición 79 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp079-mala.jpg" width="260" height="222" alt="ZP 79 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Una mancha blanca entre la N y la S (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td6-zp89">
+    <h3>posición 89 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp089.jpg" width="300" height="300" alt="ZP 89 / TD VI" loading="lazy"><i style="left:50.0%;top:41.3%;width:16.0%;height:17.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp089-cela.jpg" data-cap="posición 89 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp089-mala.jpg" width="260" height="222" alt="ZP 89 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Una mancha blanca bajo la E (SLOVENSKÁ).</p></div></div>
+  </div>
+  <div class="dv-card" id="td6-zp91">
+    <h3>posición 91 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp091.jpg" width="300" height="300" alt="ZP 91 / TD VI" loading="lazy"><i style="left:15.3%;top:56.0%;width:30.7%;height:13.3%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp091-cela.jpg" data-cap="posición 91 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp091-mala.jpg" width="260" height="222" alt="ZP 91 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>Tanto el óvalo del valor como el marco están dañados abajo a la izquierda.</p></div></div>
+  </div>
+  <div class="dv-card two" id="td6-zp92">
+    <h3>posición 92 / plancha VI</h3>
+    <div class="dv-pics"><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp092.jpg" width="300" height="300" alt="ZP 92 / TD VI" loading="lazy"><i style="left:21.3%;top:42.0%;width:17.3%;height:16.0%"></i></div><div class="dv-det"><img src="../../15h/assets/img/deskove-vady/td6-zp092-2.jpg" width="300" height="300" alt="ZP 92 / TD VI" loading="lazy"><i style="left:40.7%;top:44.3%;width:17.3%;height:16.0%"></i></div></div>
+    <div class="dv-info"><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp092-cela.jpg" data-cap="posición 92 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp092-mala.jpg" width="260" height="222" alt="ZP 92 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><div class="cell" data-full="../../15h/assets/img/deskove-vady/td6-zp092-2-cela.jpg" data-cap="posición 92 / plancha VI"><img src="../../15h/assets/img/deskove-vady/td6-zp092-2-mala.jpg" width="260" height="222" alt="ZP 92 / TD VI" loading="lazy"></div><span class="dv-ml">sello entero</span></div><div><p>El marco está dañado en las dos esquinas inferiores.</p></div></div>
+  </div>
+  </div>
+  </div>
+</div>
+<script>
+(function(){
+  var r=document.querySelector('.dv'); if(!r) return; r.classList.add('dv-js');
+  function all(s){return Array.prototype.slice.call(r.querySelectorAll(s));}
+  function plate(td){all('.dv-tab').forEach(function(b){var on=b.getAttribute('data-td')===td;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});all('.dv-plate').forEach(function(p){p.classList.toggle('on',p.getAttribute('data-td')===td);});}
+  function go(id,jump){var c=id&&document.getElementById(id);if(!c||!c.classList.contains('dv-card')) return false;plate(id.slice(2,3));all('.dv-card.sel').forEach(function(x){x.classList.remove('sel');});c.classList.add('sel');if(jump) c.scrollIntoView({block:'start',behavior:'instant'});return true;}
+  all('.dv-tab').forEach(function(b){b.addEventListener('click',function(){plate(b.getAttribute('data-td'));});});
+  all('a[data-f]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var f=a.getAttribute('data-f');try{history.replaceState(null,'','#'+f);}catch(x){}go(f,true);});});
+  function hv(e,on){var a=e.target.closest?e.target.closest('a[data-f]'):null;if(!a)return;all('a[data-f="'+a.getAttribute('data-f')+'"]').forEach(function(x){x.classList.toggle('hv',on);});}
+  r.addEventListener('mouseover',function(e){hv(e,true);});r.addEventListener('mouseout',function(e){hv(e,false);});
+  var ck=all('.dv-opt input');ck.forEach(function(c){c.addEventListener('change',function(){r.classList.toggle('dv-nomark',!c.checked);ck.forEach(function(x){x.checked=c.checked;});});});
+  if(!go((location.hash||'').slice(1),true)) plate('1');
+  window.addEventListener('hashchange',function(){go(location.hash.slice(1),true);});
+})();
+</script>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© 2026 Josef Matoušek — Filatelista y especialista en Hradčany, miembro del club filatélico <a href="https://www.filatelie-liberec.cz/" target="_blank" rel="noopener">Klub filatelistů 04-01 Liberec</a></div>
+    <div>Fuentes: Monografía de los sellos checoslovacos n.º 1 · reconstrucciones y estadísticas propias</div>
+  <div><a href="o-sbirce.html">La colección y el método</a> · <a href="mapa-stranek.html">Mapa del sitio</a></div>
+  </div>
+</footer>
+<script src="../../15h/js/main.js"></script>
+</body>
+</html>

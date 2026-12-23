@@ -27009,5 +27009,841 @@
    "novinky.html"
   ],
   "tag": "span"
+ },
+ "9a427497cd": {
+  "cs": "Schéma obrazu známky 15h s místy deskových vad",
+  "en": "Diagram of the 15h stamp design with the places of the plate flaws",
+  "fr": "Schéma du dessin du timbre de 15h avec les emplacements des défauts de planche",
+  "de": "Schema des Markenbildes der 15h mit den Stellen der Plattenfehler",
+  "es": "Esquema del diseño del sello de 15h con los lugares de los defectos de plancha",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "attr"
+ },
+ "63b9482282": {
+  "cs": "Deskové vady — Hradčany 15h",
+  "en": "Plate flaws — 15h Hradčany",
+  "fr": "Défauts de planche — Hradčany 15h",
+  "de": "Plattenfehler — Hradschin 15h",
+  "es": "Defectos de plancha — Hradčany 15h",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "attr"
+ },
+ "405057f8b2": {
+  "cs": "Deskové vady",
+  "en": "Plate flaws",
+  "fr": "Défauts de planche",
+  "de": "Plattenfehler",
+  "es": "Defectos de plancha",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "1a60baf54a": {
+  "cs": "Desková vada je stálá odchylka kresby na jednom známkovém poli jedné tiskové desky. Opakuje se na každém archu, a proto podle ní lze určit pole i desku. Drobnou odchylku má prakticky každé pole; Monografie československých známek z nich vybrala ty nápadné, které se sbírají samostatně.",
+  "en": "A plate flaw is a constant deviation in the design on one field of one printing plate. It recurs on every sheet, so it identifies both the field and the plate. Practically every field has some small deviation; the Monograph of Czechoslovak Stamps singled out the conspicuous ones, which are collected in their own right.",
+  "fr": "Un défaut de planche est une anomalie constante du dessin sur une position d’une seule planche. Il se répète sur chaque feuille et permet donc d’identifier la position et la planche. Presque chaque position présente une petite anomalie ; la Monographie des timbres tchécoslovaques en a retenu les plus visibles, qui se collectionnent pour elles-mêmes.",
+  "de": "Ein Plattenfehler ist eine konstante Abweichung der Zeichnung auf einem Feld einer einzigen Druckplatte. Er wiederholt sich auf jedem Bogen, deshalb lassen sich danach Feld und Platte bestimmen. Eine kleine Abweichung hat praktisch jedes Feld; die Monographie der tschechoslowakischen Marken hat die auffälligen ausgewählt, die eigens gesammelt werden.",
+  "es": "Un defecto de plancha es una desviación constante del dibujo en una posición de una sola plancha. Se repite en cada pliego y por eso permite identificar la posición y la plancha. Casi todas las posiciones tienen alguna pequeña desviación; la Monografía de los sellos checoslovacos seleccionó las más llamativas, que se coleccionan por sí mismas.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "1af70556a3": {
+  "cs": "Na hodnotě 15h jde o 62 polí na deskách I–VI. Stránka je ukazuje na kusech z mé sbírky. Pro desku VII výběr žádnou vadu neuvádí.",
+  "en": "On the 15h value these are 62 fields on plates I–VI. This page shows them on copies from my collection. The selection lists no flaw for plate VII.",
+  "fr": "Pour la valeur de 15h, il s’agit de 62 positions sur les planches I à VI. Cette page les montre sur des exemplaires de ma collection. La sélection ne mentionne aucun défaut pour la planche VII.",
+  "de": "Beim Wert 15h sind es 62 Felder auf den Platten I–VI. Die Seite zeigt sie an Stücken aus meiner Sammlung. Für die Platte VII nennt die Auswahl keinen Fehler.",
+  "es": "En el valor de 15h son 62 posiciones de las planchas I–VI. La página las muestra en ejemplares de mi colección. Para la plancha VII la selección no recoge ningún defecto.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "0a8dec8763": {
+  "cs": "Většina vad je opravdu stálá a najdete ji prakticky na každém kusu daného pole. Výjimky jsou popsány přímo u nich. U silně zalitého nebo naopak slabého tisku může drobná vada zaniknout.",
+  "en": "Most of the flaws are truly constant and appear on practically every copy of the field. Exceptions are described at each flaw. On a heavily filled-in or, conversely, weak print a small flaw may disappear.",
+  "fr": "La plupart des défauts sont vraiment constants et se retrouvent sur presque chaque exemplaire de la position. Les exceptions sont décrites à leur place. Sur une impression très empâtée ou au contraire faible, un petit défaut peut disparaître.",
+  "de": "Die meisten Fehler sind wirklich konstant und finden sich praktisch auf jedem Stück des Feldes. Ausnahmen sind direkt dort beschrieben. Bei stark zugelaufenem oder umgekehrt schwachem Druck kann ein kleiner Fehler verschwinden.",
+  "es": "La mayoría de los defectos son realmente constantes y aparecen en prácticamente todos los ejemplares de la posición. Las excepciones se describen en cada caso. En una impresión muy empastada o, al contrario, débil, un defecto pequeño puede desaparecer.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "b82c14dec1": {
+  "cs": "Kde na známce vady jsou",
+  "en": "Where the flaws are on the stamp",
+  "fr": "Où se trouvent les défauts sur le timbre",
+  "de": "Wo die Fehler auf der Marke sitzen",
+  "es": "Dónde están los defectos en el sello",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "9fdfe05abb": {
+  "cs": "Vyberte tiskovou desku. Číslo je známkové pole; kliknutím na bod nebo na pole přejdete na vadu.",
+  "en": "Choose a printing plate. The number is the stamp field; click a point or a field to go to the flaw.",
+  "fr": "Choisissez une planche. Le numéro est celui de la position ; cliquez sur un point ou sur une position pour aller au défaut.",
+  "de": "Wählen Sie eine Druckplatte. Die Zahl ist das Markenfeld; ein Klick auf einen Punkt oder ein Feld führt zum Fehler.",
+  "es": "Elija una plancha. El número es la posición; haga clic en un punto o en una posición para ir al defecto.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "df8abb5aaf": {
+  "cs": "Známková pole v archu",
+  "en": "Stamp fields in the sheet",
+  "fr": "Positions dans la feuille",
+  "de": "Markenfelder im Bogen",
+  "es": "Posiciones en el pliego",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "b54cfbbde4": {
+  "cs": "Zobrazit značky ve výřezech",
+  "en": "Show the markers in the details",
+  "fr": "Afficher les repères sur les détails",
+  "de": "Markierungen in den Ausschnitten anzeigen",
+  "es": "Mostrar las marcas en los detalles",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "4f489bdee6": {
+  "cs": "Vady na desce",
+  "en": "Flaws on plate",
+  "fr": "Défauts de la planche",
+  "de": "Fehler auf Platte",
+  "es": "Defectos de la plancha",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "0c1134c64f": {
+  "cs": "celá známka",
+  "en": "whole stamp",
+  "fr": "timbre entier",
+  "de": "ganze Marke",
+  "es": "sello entero",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "37fdd1e38d": {
+  "cs": "Číslice 5 má prodloužený praporek.",
+  "en": "The flag of the figure 5 is extended.",
+  "fr": "Le drapeau du chiffre 5 est allongé.",
+  "de": "Die Fahne der Ziffer 5 ist verlängert.",
+  "es": "El trazo superior de la cifra 5 está alargado.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "b5a2fb4c66": {
+  "cs": "Barevný bod pod číslicí 5 spojuje hodnotový ovál s rámem.",
+  "en": "A coloured dot under the figure 5 joins the value oval to the frame.",
+  "fr": "Un point coloré sous le chiffre 5 relie l’ovale de valeur au cadre.",
+  "de": "Ein Farbpunkt unter der Ziffer 5 verbindet das Wertoval mit dem Rahmen.",
+  "es": "Un punto de color bajo la cifra 5 une el óvalo del valor con el marco.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "967092deac": {
+  "cs": "Podpis MUCHA je dole prohnutý do oblouku.",
+  "en": "The MUCHA signature is curved at the bottom.",
+  "fr": "La signature MUCHA est incurvée en bas.",
+  "de": "Die Signatur MUCHA ist unten bogenförmig.",
+  "es": "La firma MUCHA está curvada por abajo.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "b60c78badc": {
+  "cs": "Písmeno A v podpisu MUCHA je podtržené.",
+  "en": "The letter A in the MUCHA signature is underlined.",
+  "fr": "La lettre A de la signature MUCHA est soulignée.",
+  "de": "Der Buchstabe A in der Signatur MUCHA ist unterstrichen.",
+  "es": "La letra A de la firma MUCHA está subrayada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "dc3932ad33": {
+  "cs": "Horní rám je přerušený nad P (POŠTA).",
+  "en": "The upper frame is broken above the P (POŠTA).",
+  "fr": "Le cadre supérieur est interrompu au-dessus du P (POŠTA).",
+  "de": "Der obere Rahmen ist über dem P (POŠTA) unterbrochen.",
+  "es": "El marco superior está interrumpido sobre la P (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "6bca1cce4c": {
+  "cs": "Horní rám je přerušený těsně u pravého rohu.",
+  "en": "The upper frame is broken right by the right corner.",
+  "fr": "Le cadre supérieur est interrompu tout près du coin droit.",
+  "de": "Der obere Rahmen ist knapp vor der rechten Ecke unterbrochen.",
+  "es": "El marco superior está interrumpido junto a la esquina derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "a9b32fcd8a": {
+  "cs": "Horní rám je přerušený u druhé spirály vlevo.",
+  "en": "The upper frame is broken by the second spiral on the left.",
+  "fr": "Le cadre supérieur est interrompu près de la deuxième spirale à gauche.",
+  "de": "Der obere Rahmen ist bei der zweiten Spirale links unterbrochen.",
+  "es": "El marco superior está interrumpido junto a la segunda espiral de la izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "a70582994b": {
+  "cs": "Horní rám je přerušený mezi spirálami vlevo.",
+  "en": "The upper frame is broken between the spirals on the left.",
+  "fr": "Le cadre supérieur est interrompu entre les spirales de gauche.",
+  "de": "Der obere Rahmen ist zwischen den Spiralen links unterbrochen.",
+  "es": "El marco superior está interrumpido entre las espirales de la izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "4d826bea4c": {
+  "cs": "Levý horní roh rámu je přerušený, horní linka přečnívá doleva.",
+  "en": "The upper left corner of the frame is broken and the top line projects to the left.",
+  "fr": "Le coin supérieur gauche du cadre est interrompu et la ligne du haut dépasse vers la gauche.",
+  "de": "Die linke obere Rahmenecke ist unterbrochen, die obere Linie ragt nach links hinaus.",
+  "es": "La esquina superior izquierda del marco está interrumpida y la línea superior sobresale hacia la izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "0537802194": {
+  "cs": "Horní rám je porušený nad A (POŠTA).",
+  "en": "The upper frame is damaged above the A (POŠTA).",
+  "fr": "Le cadre supérieur est endommagé au-dessus du A (POŠTA).",
+  "de": "Der obere Rahmen ist über dem A (POŠTA) beschädigt.",
+  "es": "El marco superior está dañado sobre la A (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "84308423dc": {
+  "cs": "Podpis MUCHA je seříznutý a prohnutý do oblouku.",
+  "en": "The MUCHA signature is trimmed and curved.",
+  "fr": "La signature MUCHA est rognée et incurvée.",
+  "de": "Die Signatur MUCHA ist beschnitten und bogenförmig.",
+  "es": "La firma MUCHA está recortada y curvada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "dfc38f237a": {
+  "cs": "Písmeno T (POŠTA) má dole patku.",
+  "en": "The letter T (POŠTA) has a foot at the bottom.",
+  "fr": "La lettre T (POŠTA) porte un empattement en bas.",
+  "de": "Der Buchstabe T (POŠTA) hat unten einen Fuß.",
+  "es": "La letra T (POŠTA) tiene un pie en la parte inferior.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "7fa22d7c8c": {
+  "cs": "Hodnotový ovál je přerušený vpravo dole.",
+  "en": "The value oval is broken at the lower right.",
+  "fr": "L’ovale de valeur est interrompu en bas à droite.",
+  "de": "Das Wertoval ist rechts unten unterbrochen.",
+  "es": "El óvalo del valor está interrumpido abajo a la derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "754a6d6bb0": {
+  "cs": "Na stejném poli deska později praskla. <a href=\"clanky/15h-praskla-deska.html\">Článek o prasklině</a>",
+  "en": "The plate later cracked on the same field. <a href=\"clanky/15h-praskla-deska.html\">Article on the crack</a>",
+  "fr": "La planche s’est ensuite fissurée sur cette même position. <a href=\"clanky/15h-praskla-deska.html\">Article sur la fissure</a>",
+  "de": "Auf demselben Feld bekam die Platte später einen Riss. <a href=\"clanky/15h-praskla-deska.html\">Artikel über den Riss</a>",
+  "es": "En la misma posición la plancha se agrietó después. <a href=\"clanky/15h-praskla-deska.html\">Artículo sobre la grieta</a>",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "344f3b4b6c": {
+  "cs": "Bílá skvrna na hlavě levé holubice.",
+  "en": "A white blotch on the head of the left dove.",
+  "fr": "Une tache blanche sur la tête de la colombe de gauche.",
+  "de": "Ein weißer Fleck am Kopf der linken Taube.",
+  "es": "Una mancha blanca en la cabeza de la paloma izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "cc724f126c": {
+  "cs": "Bílý bod v dolní části číslice 1.",
+  "en": "A white dot in the lower part of the figure 1.",
+  "fr": "Un point blanc dans la partie inférieure du chiffre 1.",
+  "de": "Ein weißer Punkt im unteren Teil der Ziffer 1.",
+  "es": "Un punto blanco en la parte inferior de la cifra 1.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "561103d366": {
+  "cs": "Bílá čárka na horním okraji O (POŠTA).",
+  "en": "A white stroke at the top edge of the O (POŠTA).",
+  "fr": "Un trait blanc au bord supérieur du O (POŠTA).",
+  "de": "Ein weißer Strich am oberen Rand des O (POŠTA).",
+  "es": "Un trazo blanco en el borde superior de la O (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "c7cea9ab96": {
+  "cs": "Bílý bod v pravé výzdobě.",
+  "en": "A white dot in the right-hand ornament.",
+  "fr": "Un point blanc dans l’ornement de droite.",
+  "de": "Ein weißer Punkt in der rechten Verzierung.",
+  "es": "Un punto blanco en el ornamento derecho.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "43dfb081b9": {
+  "cs": "Hodnotový ovál je přerušený vpravo nahoře.",
+  "en": "The value oval is broken at the upper right.",
+  "fr": "L’ovale de valeur est interrompu en haut à droite.",
+  "de": "Das Wertoval ist rechts oben unterbrochen.",
+  "es": "El óvalo del valor está interrumpido arriba a la derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "c8032a1189": {
+  "cs": "Bílý bod mezi V a E (SLOVENSKÁ).",
+  "en": "A white dot between the V and the E (SLOVENSKÁ).",
+  "fr": "Un point blanc entre le V et le E (SLOVENSKÁ).",
+  "de": "Ein weißer Punkt zwischen V und E (SLOVENSKÁ).",
+  "es": "Un punto blanco entre la V y la E (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "4df6b4a496": {
+  "cs": "Levý rám je nahoře přerušený, v mezeře zůstaly barevné body.",
+  "en": "The left frame is broken near the top, with coloured dots left in the gap.",
+  "fr": "Le cadre gauche est interrompu en haut ; des points colorés subsistent dans l’intervalle.",
+  "de": "Der linke Rahmen ist oben unterbrochen, in der Lücke blieben Farbpunkte stehen.",
+  "es": "El marco izquierdo está interrumpido arriba; en el hueco quedaron puntos de color.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "09810fc876": {
+  "cs": "Hodnotový ovál je poškozený pod číslem 15.",
+  "en": "The value oval is damaged below the numeral 15.",
+  "fr": "L’ovale de valeur est endommagé sous le nombre 15.",
+  "de": "Das Wertoval ist unter der Zahl 15 beschädigt.",
+  "es": "El óvalo del valor está dañado bajo el número 15.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "7634db4209": {
+  "cs": "Písmeno M v podpisu MUCHA má prodlouženou nožku.",
+  "en": "The letter M in the MUCHA signature has an extended leg.",
+  "fr": "La lettre M de la signature MUCHA a un jambage allongé.",
+  "de": "Der Buchstabe M in der Signatur MUCHA hat ein verlängertes Bein.",
+  "es": "La letra M de la firma MUCHA tiene una pata alargada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "8aac1914b7": {
+  "cs": "Bílý bod uvnitř O (POŠTA).",
+  "en": "A white dot inside the O (POŠTA).",
+  "fr": "Un point blanc à l’intérieur du O (POŠTA).",
+  "de": "Ein weißer Punkt im Inneren des O (POŠTA).",
+  "es": "Un punto blanco dentro de la O (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "3d74d060e2": {
+  "cs": "Velký bílý bod ve spirále vedle Á (SLOVENSKÁ).",
+  "en": "A large white dot in the spiral next to the Á (SLOVENSKÁ).",
+  "fr": "Un gros point blanc dans la spirale à côté du Á (SLOVENSKÁ).",
+  "de": "Ein großer weißer Punkt in der Spirale neben dem Á (SLOVENSKÁ).",
+  "es": "Un gran punto blanco en la espiral junto a la Á (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "1eb0271815": {
+  "cs": "Písmeno P (POŠTA) je nahoře poškozené.",
+  "en": "The letter P (POŠTA) is damaged at the top.",
+  "fr": "La lettre P (POŠTA) est endommagée en haut.",
+  "de": "Der Buchstabe P (POŠTA) ist oben beschädigt.",
+  "es": "La letra P (POŠTA) está dañada en la parte superior.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "d1da96ce5d": {
+  "cs": "Bílá skvrna v levé horní spirále.",
+  "en": "A white blotch in the upper left spiral.",
+  "fr": "Une tache blanche dans la spirale supérieure gauche.",
+  "de": "Ein weißer Fleck in der linken oberen Spirale.",
+  "es": "Una mancha blanca en la espiral superior izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "60b9fced26": {
+  "cs": "Hodnotový ovál je přerušený pod OV (SLOVENSKÁ).",
+  "en": "The value oval is broken below the OV (SLOVENSKÁ).",
+  "fr": "L’ovale de valeur est interrompu sous OV (SLOVENSKÁ).",
+  "de": "Das Wertoval ist unter OV (SLOVENSKÁ) unterbrochen.",
+  "es": "El óvalo del valor está interrumpido bajo OV (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "08aa2104bb": {
+  "cs": "Písmena UCHA v podpisu MUCHA jsou podtržená.",
+  "en": "The letters UCHA in the MUCHA signature are underlined.",
+  "fr": "Les lettres UCHA de la signature MUCHA sont soulignées.",
+  "de": "Die Buchstaben UCHA in der Signatur MUCHA sind unterstrichen.",
+  "es": "Las letras UCHA de la firma MUCHA están subrayadas.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "7c5cae85b1": {
+  "cs": "Písmeno A (POŠTA) má na pravé noze patku.",
+  "en": "The letter A (POŠTA) has a foot on its right leg.",
+  "fr": "La lettre A (POŠTA) porte un empattement sur son jambage droit.",
+  "de": "Der Buchstabe A (POŠTA) hat am rechten Bein einen Fuß.",
+  "es": "La letra A (POŠTA) tiene un pie en la pata derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "594b813043": {
+  "cs": "Podpis MUCHA je výrazně seříznutý.",
+  "en": "The MUCHA signature is heavily trimmed.",
+  "fr": "La signature MUCHA est fortement rognée.",
+  "de": "Die Signatur MUCHA ist stark beschnitten.",
+  "es": "La firma MUCHA está muy recortada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "a9384c64aa": {
+  "cs": "Písmeno O (ČESKO) je vpravo nahoře přerušené.",
+  "en": "The letter O (ČESKO) is broken at the upper right.",
+  "fr": "La lettre O (ČESKO) est interrompue en haut à droite.",
+  "de": "Der Buchstabe O (ČESKO) ist rechts oben unterbrochen.",
+  "es": "La letra O (ČESKO) está interrumpida arriba a la derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "78b6a06818": {
+  "cs": "Vadu má 6 ze 7 čitelných kusů. Druhý snímek ukazuje kus bez vady.",
+  "en": "6 of the 7 legible copies have the flaw. The second picture shows a copy without it.",
+  "fr": "6 des 7 exemplaires lisibles présentent le défaut. La seconde image montre un exemplaire sans défaut.",
+  "de": "6 von 7 lesbaren Stücken haben den Fehler. Das zweite Bild zeigt ein Stück ohne Fehler.",
+  "es": "6 de los 7 ejemplares legibles tienen el defecto. La segunda imagen muestra un ejemplar sin él.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "28af4c2293": {
+  "cs": "Bílý bod za Š (POŠTA).",
+  "en": "A white dot after the Š (POŠTA).",
+  "fr": "Un point blanc après le Š (POŠTA).",
+  "de": "Ein weißer Punkt hinter dem Š (POŠTA).",
+  "es": "Un punto blanco después de la Š (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "68e6504e1d": {
+  "cs": "Písmena UCH v podpisu MUCHA jsou podtržená.",
+  "en": "The letters UCH in the MUCHA signature are underlined.",
+  "fr": "Les lettres UCH de la signature MUCHA sont soulignées.",
+  "de": "Die Buchstaben UCH in der Signatur MUCHA sind unterstrichen.",
+  "es": "Las letras UCH de la firma MUCHA están subrayadas.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "6a8b17c83e": {
+  "cs": "Barevný bod v hodnotovém oválu pod V (SLOVENSKÁ).",
+  "en": "A coloured dot in the value oval below the V (SLOVENSKÁ).",
+  "fr": "Un point coloré dans l’ovale de valeur sous le V (SLOVENSKÁ).",
+  "de": "Ein Farbpunkt im Wertoval unter dem V (SLOVENSKÁ).",
+  "es": "Un punto de color en el óvalo del valor bajo la V (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "ca56590237": {
+  "cs": "Na žádném ze 7 čitelných kusů ve sbírce bod není. Čárkovaná značka ukazuje, kde má být.",
+  "en": "None of the 7 legible copies in the collection shows the dot. The dashed marker shows where it should be.",
+  "fr": "Aucun des 7 exemplaires lisibles de la collection ne présente ce point. Le repère en pointillé indique où il devrait se trouver.",
+  "de": "Keines der 7 lesbaren Stücke der Sammlung zeigt den Punkt. Die gestrichelte Markierung zeigt, wo er sein sollte.",
+  "es": "Ninguno de los 7 ejemplares legibles de la colección muestra el punto. La marca discontinua indica dónde debería estar.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "be1c8f4457": {
+  "cs": "Podpis MUCHA je seříznutý.",
+  "en": "The MUCHA signature is trimmed.",
+  "fr": "La signature MUCHA est rognée.",
+  "de": "Die Signatur MUCHA ist beschnitten.",
+  "es": "La firma MUCHA está recortada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "5eab5b72a1": {
+  "cs": "Levý rám je přerušený nad dolními spirálami.",
+  "en": "The left frame is broken above the lower spirals.",
+  "fr": "Le cadre gauche est interrompu au-dessus des spirales du bas.",
+  "de": "Der linke Rahmen ist über den unteren Spiralen unterbrochen.",
+  "es": "El marco izquierdo está interrumpido sobre las espirales inferiores.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "50118389de": {
+  "cs": "Barevný bod na horním rámu nad spirálou vpravo.",
+  "en": "A coloured dot on the upper frame above the spiral on the right.",
+  "fr": "Un point coloré sur le cadre supérieur, au-dessus de la spirale de droite.",
+  "de": "Ein Farbpunkt am oberen Rahmen über der Spirale rechts.",
+  "es": "Un punto de color en el marco superior, sobre la espiral de la derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "61a0bc871a": {
+  "cs": "Barevný bod na horním rámu nad A (POŠTA).",
+  "en": "A coloured dot on the upper frame above the A (POŠTA).",
+  "fr": "Un point coloré sur le cadre supérieur, au-dessus du A (POŠTA).",
+  "de": "Ein Farbpunkt am oberen Rahmen über dem A (POŠTA).",
+  "es": "Un punto de color en el marco superior, sobre la A (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "0ec4b63442": {
+  "cs": "Pravý dolní roh rámu je poškozený.",
+  "en": "The lower right corner of the frame is damaged.",
+  "fr": "Le coin inférieur droit du cadre est endommagé.",
+  "de": "Die rechte untere Rahmenecke ist beschädigt.",
+  "es": "La esquina inferior derecha del marco está dañada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "124be5b2bc": {
+  "cs": "Nad číslicí 5 je barevná čárka, která sahá k hodnotovému oválu.",
+  "en": "Above the figure 5 there is a coloured stroke reaching the value oval.",
+  "fr": "Au-dessus du chiffre 5, un trait coloré atteint l’ovale de valeur.",
+  "de": "Über der Ziffer 5 steht ein Farbstrich, der bis zum Wertoval reicht.",
+  "es": "Sobre la cifra 5 hay un trazo de color que llega al óvalo del valor.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "22456b49c8": {
+  "cs": "Levý rám je u horních spirál přerušený, výlom sahá až do kresby.",
+  "en": "The left frame is broken by the upper spirals and the gap runs into the design.",
+  "fr": "Le cadre gauche est interrompu près des spirales du haut et la brèche pénètre dans le dessin.",
+  "de": "Der linke Rahmen ist bei den oberen Spiralen unterbrochen, der Ausbruch reicht bis in die Zeichnung.",
+  "es": "El marco izquierdo está interrumpido junto a las espirales superiores y la rotura llega hasta el dibujo.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "16efd587cf": {
+  "cs": "Hodnotový ovál je dole dvakrát přerušený.",
+  "en": "The value oval is broken twice at the bottom.",
+  "fr": "L’ovale de valeur est interrompu deux fois en bas.",
+  "de": "Das Wertoval ist unten zweimal unterbrochen.",
+  "es": "El óvalo del valor está interrumpido dos veces por abajo.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "1bf7163905": {
+  "cs": "Nožka P (POŠTA) je zúžená.",
+  "en": "The stem of the P (POŠTA) is narrowed.",
+  "fr": "Le jambage du P (POŠTA) est rétréci.",
+  "de": "Der Stamm des P (POŠTA) ist verengt.",
+  "es": "El asta de la P (POŠTA) está estrechada.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "03e0420764": {
+  "cs": "Zúžení nožky P je různě silné, od náznaku po úplné přerušení.",
+  "en": "The narrowing of the P varies in strength, from a hint to a complete break.",
+  "fr": "Le rétrécissement du P est plus ou moins marqué, de la simple trace à l’interruption complète.",
+  "de": "Die Verengung des P ist unterschiedlich stark, von der Andeutung bis zur völligen Unterbrechung.",
+  "es": "El estrechamiento de la P varía, desde un indicio hasta la interrupción completa.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "326934304b": {
+  "cs": "Dva bílé body mezi N a S (SLOVENSKÁ).",
+  "en": "Two white dots between the N and the S (SLOVENSKÁ).",
+  "fr": "Deux points blancs entre le N et le S (SLOVENSKÁ).",
+  "de": "Zwei weiße Punkte zwischen N und S (SLOVENSKÁ).",
+  "es": "Dos puntos blancos entre la N y la S (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "87d9009c13": {
+  "cs": "Bílý bod u horní spirály vedle A (POŠTA).",
+  "en": "A white dot by the upper spiral next to the A (POŠTA).",
+  "fr": "Un point blanc près de la spirale du haut, à côté du A (POŠTA).",
+  "de": "Ein weißer Punkt an der oberen Spirale neben dem A (POŠTA).",
+  "es": "Un punto blanco junto a la espiral superior, al lado de la A (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "9d3aaeab06": {
+  "cs": "Horní rám je vlevo nahoře několikrát přerušený.",
+  "en": "The upper frame is broken in several places on the left.",
+  "fr": "Le cadre supérieur est interrompu à plusieurs endroits à gauche.",
+  "de": "Der obere Rahmen ist links mehrfach unterbrochen.",
+  "es": "El marco superior está interrumpido en varios puntos a la izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "2e57da97ef": {
+  "cs": "Bílý bod na L (SLOVENSKÁ).",
+  "en": "A white dot on the L (SLOVENSKÁ).",
+  "fr": "Un point blanc sur le L (SLOVENSKÁ).",
+  "de": "Ein weißer Punkt am L (SLOVENSKÁ).",
+  "es": "Un punto blanco en la L (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "ff21e0cdb2": {
+  "cs": "Hodnotový ovál je přerušený nad číslicí 1.",
+  "en": "The value oval is broken above the figure 1.",
+  "fr": "L’ovale de valeur est interrompu au-dessus du chiffre 1.",
+  "de": "Das Wertoval ist über der Ziffer 1 unterbrochen.",
+  "es": "El óvalo del valor está interrumpido sobre la cifra 1.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "d71eca347a": {
+  "cs": "Patka číslice 1 je vpravo seříznutá.",
+  "en": "The foot of the figure 1 is trimmed on the right.",
+  "fr": "Le pied du chiffre 1 est rogné à droite.",
+  "de": "Der Fuß der Ziffer 1 ist rechts beschnitten.",
+  "es": "El pie de la cifra 1 está recortado a la derecha.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "527eea8808": {
+  "cs": "Barevný bod v písmenu Š (POŠTA).",
+  "en": "A coloured dot in the letter Š (POŠTA).",
+  "fr": "Un point coloré dans la lettre Š (POŠTA).",
+  "de": "Ein Farbpunkt im Buchstaben Š (POŠTA).",
+  "es": "Un punto de color en la letra Š (POŠTA).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "a21d3aa54c": {
+  "cs": "Vada není stálá: má ji jen 3 ze 14 čitelných kusů. Druhý snímek ukazuje kus bez vady.",
+  "en": "The flaw is not constant: only 3 of the 14 legible copies have it. The second picture shows a copy without it.",
+  "fr": "Le défaut n’est pas constant : seuls 3 des 14 exemplaires lisibles le présentent. La seconde image montre un exemplaire sans défaut.",
+  "de": "Der Fehler ist nicht konstant: nur 3 von 14 lesbaren Stücken haben ihn. Das zweite Bild zeigt ein Stück ohne Fehler.",
+  "es": "El defecto no es constante: solo lo tienen 3 de los 14 ejemplares legibles. La segunda imagen muestra un ejemplar sin él.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "9080c8e195": {
+  "cs": "Barevný bod na pravém rámu nahoře.",
+  "en": "A coloured dot on the right frame near the top.",
+  "fr": "Un point coloré sur le cadre droit, en haut.",
+  "de": "Ein Farbpunkt am rechten Rahmen oben.",
+  "es": "Un punto de color en el marco derecho, arriba.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "f21f09c9b3": {
+  "cs": "Vada se vyvíjela, druhý snímek ukazuje pozdější stav. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Celý článek</a>",
+  "en": "The flaw developed; the second picture shows a later state. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Full article</a>",
+  "fr": "Le défaut a évolué ; la seconde image montre un état plus tardif. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Article complet</a>",
+  "de": "Der Fehler hat sich entwickelt, das zweite Bild zeigt einen späteren Zustand. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Zum Artikel</a>",
+  "es": "El defecto evolucionó; la segunda imagen muestra un estado posterior. <a href=\"clanky/15h-poskozeny-ram-60-6.html\">Artículo completo</a>",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "4604bac292": {
+  "cs": "Bílá skvrna mezi N a S (SLOVENSKÁ).",
+  "en": "A white blotch between the N and the S (SLOVENSKÁ).",
+  "fr": "Une tache blanche entre le N et le S (SLOVENSKÁ).",
+  "de": "Ein weißer Fleck zwischen N und S (SLOVENSKÁ).",
+  "es": "Una mancha blanca entre la N y la S (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "1a06db6b58": {
+  "cs": "Bílá skvrna pod E (SLOVENSKÁ).",
+  "en": "A white blotch below the E (SLOVENSKÁ).",
+  "fr": "Une tache blanche sous le E (SLOVENSKÁ).",
+  "de": "Ein weißer Fleck unter dem E (SLOVENSKÁ).",
+  "es": "Una mancha blanca bajo la E (SLOVENSKÁ).",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "3f42891988": {
+  "cs": "Hodnotový ovál i rám jsou vlevo dole porušené.",
+  "en": "Both the value oval and the frame are damaged at the lower left.",
+  "fr": "L’ovale de valeur et le cadre sont endommagés en bas à gauche.",
+  "de": "Wertoval und Rahmen sind links unten beschädigt.",
+  "es": "Tanto el óvalo del valor como el marco están dañados abajo a la izquierda.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "aad44e3cfd": {
+  "cs": "Rám je porušený v obou dolních rozích.",
+  "en": "The frame is damaged in both lower corners.",
+  "fr": "Le cadre est endommagé aux deux coins inférieurs.",
+  "de": "Der Rahmen ist in beiden unteren Ecken beschädigt.",
+  "es": "El marco está dañado en las dos esquinas inferiores.",
+  "files": [
+   "15h/deskove-vady.html"
+  ],
+  "tag": "span"
+ },
+ "5e7dc50dca": {
+  "cs": "Šedesát dva nápadných vad z desek I–VI, které vybrala Monografie — kde na známce jsou a jak vypadají.",
+  "en": "Sixty-two conspicuous flaws from plates I–VI singled out by the Monograph — where they are on the stamp and what they look like.",
+  "fr": "Soixante-deux défauts bien visibles des planches I à VI retenus par la Monographie — où ils se trouvent sur le timbre et à quoi ils ressemblent.",
+  "de": "Zweiundsechzig auffällige Fehler der Platten I–VI, die die Monographie ausgewählt hat — wo sie auf der Marke sitzen und wie sie aussehen.",
+  "es": "Sesenta y dos defectos llamativos de las planchas I–VI seleccionados por la Monografía — dónde están en el sello y qué aspecto tienen.",
+  "files": [
+   "15h/index.html"
+  ],
+  "tag": "span"
+ },
+ "2624171087": {
+  "cs": "Nápadné vady vybrané Monografií mají vlastní stránku <a href=\"deskove-vady.html\">Deskové vady</a>.",
+  "en": "The conspicuous ones singled out by the Monograph have their own page, <a href=\"deskove-vady.html\">Plate flaws</a>.",
+  "fr": "Les plus visibles, retenus par la Monographie, ont leur propre page : <a href=\"deskove-vady.html\">Défauts de planche</a>.",
+  "de": "Die auffälligen, von der Monographie ausgewählten haben eine eigene Seite: <a href=\"deskove-vady.html\">Plattenfehler</a>.",
+  "es": "Los más llamativos, seleccionados por la Monografía, tienen su propia página: <a href=\"deskove-vady.html\">Defectos de plancha</a>.",
+  "files": [
+   "15h/vyrobni-vady.html"
+  ],
+  "tag": "span"
+ },
+ "2ea0656214": {
+  "cs": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Statistika</a> používání: přečteno 19 dvojic z desek V a VI se zoubkováním C, tedy 38 nových datovaných razítek, vesměs z dubna (18 dvojic 1920, jedna 1921). Datovaných razítek je nyní 9 916. Nově je v evidenci i svislá dvojice z desky III (ZP 61 a 71) se zoubkováním A z Litomyšle (<a href=\"15h/assets/cancel_map.html\">mapa</a>); určených známek je tak 24 388. Nová stránka <a href=\"15h/deskove-vady.html\">Deskové vady</a> ukazuje všech 62 vad z desek I–VI, které vybrala Monografie: kde na známce jsou a jak vypadají na skutečných kusech.",
+  "en": "<strong>15h</strong> — Usage <a href=\"15h/statistiky.html\">statistics</a>: 19 pairs from plates V and VI with perforation C have been read, adding 38 dated cancels, all from April (18 pairs in 1920, one in 1921). There are now 9,916 dated cancels. Also new is a vertical pair from plate III (fields 61 and 71) with perforation A used in Litomyšl (<a href=\"15h/assets/cancel_map.html\">map</a>), bringing the identified stamps to 24,388. A new page, <a href=\"15h/deskove-vady.html\">Plate flaws</a>, shows all 62 flaws from plates I–VI singled out by the Monograph: where they are on the stamp and what they look like on actual copies.",
+  "fr": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Statistiques</a> d’utilisation : 19 paires des planches V et VI à dentelure C ont été lues, soit 38 nouvelles oblitérations datées, toutes d’avril (18 paires en 1920, une en 1921). On compte désormais 9 916 oblitérations datées. S’y ajoute une paire verticale de la planche III (positions 61 et 71) à dentelure A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">carte</a>), ce qui porte le total à 24 388 timbres attribués. Une nouvelle page, <a href=\"15h/deskove-vady.html\">Défauts de planche</a>, montre les 62 défauts des planches I à VI retenus par la Monographie : leur emplacement sur le timbre et leur aspect sur de vrais exemplaires.",
+  "de": "<strong>15h</strong> — Verwendungs-<a href=\"15h/statistiky.html\">Statistik</a>: 19 Paare der Platten V und VI mit Zähnung C wurden abgelesen, das sind 38 neue datierte Stempel, alle vom April (18 Paare 1920, eines 1921). Damit liegen 9 916 datierte Stempel vor. Neu erfasst ist auch ein senkrechtes Paar von Platte III (Felder 61 und 71) mit Zähnung A aus Litomyšl (<a href=\"15h/assets/cancel_map.html\">Karte</a>); damit sind 24 388 Marken bestimmt. Die neue Seite <a href=\"15h/deskove-vady.html\">Plattenfehler</a> zeigt alle 62 von der Monographie ausgewählten Fehler der Platten I–VI: wo sie auf der Marke sitzen und wie sie an echten Stücken aussehen.",
+  "es": "<strong>15h</strong> — <a href=\"15h/statistiky.html\">Estadísticas</a> de uso: se han leído 19 parejas de las planchas V y VI con dentado C, es decir, 38 nuevos matasellos fechados, todos de abril (18 parejas de 1920 y una de 1921). Los matasellos fechados son ya 9 916. También es nueva una pareja vertical de la plancha III (posiciones 61 y 71) con dentado A de Litomyšl (<a href=\"15h/assets/cancel_map.html\">mapa</a>), con lo que los sellos atribuidos son 24 388. La nueva página <a href=\"15h/deskove-vady.html\">Defectos de plancha</a> muestra los 62 defectos de las planchas I–VI seleccionados por la Monografía: dónde están en el sello y qué aspecto tienen en ejemplares reales.",
+  "files": [
+   "novinky.html"
+  ],
+  "tag": "span"
  }
 }
