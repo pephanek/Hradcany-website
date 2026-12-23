@@ -294,6 +294,7 @@ a.t7:hover{filter:brightness(1.12);text-decoration:none}
 .mk i.m-sv,.gal-legend i.m-sv{background:#a63a24;padding:0}.m-sv::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
 .mk i.m-dmg,.gal-legend i.m-dmg{background:#2b2420;padding:0 2px}
 .mk i.m-zan,.gal-legend i.m-zan{background:#fff;padding:0;box-shadow:0 0 0 1.5px #a63a24}.m-zan::before{content:"";width:7px;height:7px;border-radius:50%;background:#a63a24}
+.mk i.m-dv,.gal-legend i.m-dv{background:#0a3d91;color:#fff}
 .gal-legend{display:flex;flex-wrap:wrap;gap:.45rem .7rem;margin:.2rem 0 .9rem;align-items:center;font-size:.86rem}
 .gal-legend button{font:inherit;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;padding:.2rem .6rem;border:1px solid var(--line);border-radius:99px;background:#fff}
 .gal-legend button:hover{border-color:var(--brick)}
